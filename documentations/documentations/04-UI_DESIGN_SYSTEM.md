@@ -186,7 +186,6 @@ dropped anywhere; `Card*` leans on the `.dungeon-card` and gradient-text utiliti
 | `input.tsx` | Styled input: slate border/bg, `focus-visible:border-torch-400` + `.glow-torch`. |
 | `textarea.tsx` | Same treatment as `input`. |
 | `label.tsx` | `text-text-secondary` label. |
-| `toast.tsx` | Radix Toast primitives (`ToastProvider`, `ToastViewport`, `Toast`, `ToastTitle`, `ToastDescription`, `ToastClose`, `ToastAction`) with 4 variants: `default`, `success`, `error`, `warning`. |
 | `error-page-shell.tsx` | Shared error layout, `role="alert"`, radial accent backdrop, title/message + primary (`gradient`) / secondary (`glass`) actions. |
 
 ---
@@ -253,6 +252,7 @@ These reuse the same primitives (`FittedImage`, `bg-glass`, `border-border`,
 - `fit`: `"cover" | "contain" | "fill"` → module classes (`styles.cover`/`.contain`/`.fill`).
 - `showOverlay` → `styles.overlay` gradient overlay.
 - `priority` / `quality` (default 85) passed through.
+- `tinyImageUrl` → a blurred cover preview underneath the full image while it loads.
 
 ### Error & Notification System
 
@@ -269,12 +269,13 @@ exceptions/
 └── (notifications live under ui/notifications/, see below)
 ```
 
-### Toast System (Radix)
+### Toast System (Sonner)
 
-- `ui/primitives/toast.tsx` — Radix primitives + 4 variants.
-- `ui/notifications/use-toast.ts` — `useToast()` hook, `toast()`, `successToast()`,
-  `errorToast()`, `warningToast()`; auto-dismiss 5s, `TOAST_LIMIT = 5`.
-- `ui/notifications/toaster.tsx` — drop-in `<Toaster />`.
+- `ui/notifications/use-toast.ts` — Sonner-backed API-compatible `useToast()`,
+  `toast()`, `successToast()`, `errorToast()`, and `warningToast()` helpers.
+- `ui/notifications/toaster.tsx` — Sonner `<Toaster />`, dark theme, bottom-right,
+  maximum five visible toasts, five-second default duration.
+- The old `ui/primitives/toast.tsx` Radix primitives have been removed.
 - `ui/notifications/index.ts` — barrel re-export.
 
 > Note: the `exceptions/notifications/success.tsx` file referenced in older docs no
@@ -332,7 +333,7 @@ background-image:
 | `app/layout.tsx` | Font config (Cormorant Garamond + DM Sans), root layout |
 | `lib/utils.ts` | `cn()` (clsx + tailwind-merge) |
 | `styles/*.module.css` | CSS module files (structural styles) |
-| `ui/primitives/` | Button, Card, Input, Textarea, Label, Toast, ErrorPageShell |
+| `ui/primitives/` | Button, Card, Input, Textarea, Label, ErrorPageShell |
 | `ui/notifications/` | Toast system (`use-toast`, `toaster`, `index`) |
 | `exceptions/errorPages/` | 404/500/403/503/400/general/redis error components |
 | `components/background/slidebar.tsx` | Sticky collapsible glass sidebar |

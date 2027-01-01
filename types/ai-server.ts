@@ -62,6 +62,14 @@ export interface AiQueueItem {
   [key: string]: unknown;
 }
 
+export interface AiExtraDesc {
+  /** "matrix" renders as a table instead of raw text/JSON. */
+  style?: string;
+  title?: string;
+  headers?: string[];
+  rows?: string[][];
+}
+
 export interface AiOutput {
   story?: string;
   game_data?: Record<string, unknown>;
@@ -69,6 +77,8 @@ export interface AiOutput {
   narrative_context?: string;
   quest_updates?: AiQuest[];
   combat_result?: AiCombatResult;
+  /** Structured extra info from a read script (e.g. an inventory matrix). */
+  Extra_desc?: AiExtraDesc;
   /** Server-side write time (engine per-turn). Primary turn-change marker. */
   timestamp?: number;
   [key: string]: unknown;

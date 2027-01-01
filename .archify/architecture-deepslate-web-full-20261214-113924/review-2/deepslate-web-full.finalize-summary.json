@@ -1,0 +1,352 @@
+{
+  "schemaVersion": 1,
+  "ok": false,
+  "command": "finalize",
+  "status": "fail",
+  "type": "architecture",
+  "quality": "showcase",
+  "specification": {
+    "path": "D:\\deepslate dungeons\\.archify\\architecture-deepslate-web-full-20261214-113924\\candidate.json",
+    "sha256": "f87633469b883b1eb51549a8e2a05f1cdca8c52a1b5cbd00d6f3d25eb813aea8",
+    "bytes": 9098
+  },
+  "artifact": {
+    "path": "D:\\deepslate dungeons\\.archify\\architecture-deepslate-web-full-20261214-113924\\deepslate-web-full.html",
+    "sha256": "cdcaa5a4245cbf09ff2b5e002f0a2bf0d51c854acdfbf9d270cc41d9694d30be",
+    "bytes": 984657
+  },
+  "gates": {
+    "validate": "fail",
+    "deliver": "not-run",
+    "check": "not-run",
+    "browser-check": "not-run"
+  },
+  "failedStage": "validate",
+  "diagnostics": [
+    {
+      "code": "clean-flow/edge-through-node",
+      "severity": "error",
+      "message": "[clean-flow/edge-through-node] architecture connections[8] id \"play-api\" \"play\" -> \"api\" crosses component \"clerk\" (unrelated to this relationship) on segment 1 [1069, 183] -> [183, 183] (2px clearance) — adjust fromSide/toSide, set route/via, or move the component.",
+      "subject": {
+        "diagramType": "architecture",
+        "collection": "connections",
+        "index": 8,
+        "id": "play-api",
+        "from": "play",
+        "to": "api"
+      },
+      "evidence": {
+        "obstacleKind": "component",
+        "obstacleId": "clerk",
+        "segmentIndex": 1,
+        "from": [
+          1068.5,
+          183
+        ],
+        "to": [
+          183,
+          183
+        ],
+        "clearancePx": 2
+      },
+      "supportedFixes": [
+        "adjust fromSide/toSide, set route/via, or move the component"
+      ]
+    },
+    {
+      "code": "composition/micro-segment",
+      "severity": "error",
+      "message": "[composition/micro-segment] showcase architecture connections[24] id \"deploy-ui\" \"deploy\" -> \"browser-ui\" has a 3.7px interior segment 1 [752.5, 77] -> [752.5, 73.3] that is below the 8px micro-segment floor — move route/via points into a wider corridor or move the component so every turn has room to read.",
+      "subject": {
+        "diagramType": "architecture",
+        "collection": "connections",
+        "index": 24,
+        "id": "deploy-ui",
+        "from": "deploy",
+        "to": "browser-ui"
+      },
+      "evidence": {
+        "segmentIndex": 1,
+        "position": "interior",
+        "lengthPx": 3.7,
+        "minimumPx": 8,
+        "from": [
+          752.5,
+          77
+        ],
+        "to": [
+          752.5,
+          73.33333333333333
+        ]
+      },
+      "supportedFixes": [
+        "move route/via points into a wider corridor or move the component so every turn has room to read"
+      ]
+    },
+    {
+      "code": "architecture/connection-label-overlap",
+      "severity": "error",
+      "message": "Label \"push x3 - idempotent keys\" overlaps component \"clerk\". Adjust labelDx/labelDy/labelSegment or set labelAt.\n  label rect: [406, 123, 130, 14]\n  component \"clerk\" rect: [291, 132, 160, 72]\n  Suggested fix: move the label to an open area with labelAt and revalidate, shorten the label, move the component, or enlarge meta.viewBox",
+      "subject": {
+        "diagramType": "architecture",
+        "collection": "connections",
+        "index": 5,
+        "id": "wizard-api",
+        "from": "wizard",
+        "to": "api",
+        "path": "/connections/5"
+      },
+      "evidence": {
+        "labelRect": {
+          "x": 405.5,
+          "y": 122.5,
+          "width": 130,
+          "height": 14
+        },
+        "obstacle": {
+          "id": "clerk",
+          "type": "security",
+          "label": "Clerk",
+          "x": 290.50000000000006,
+          "y": 132,
+          "width": 160,
+          "height": 72
+        }
+      }
+    },
+    {
+      "code": "composition/label-route-clearance",
+      "severity": "error",
+      "message": "[composition/label-route-clearance] showcase architecture label \"push x3 - idempotent keys\" on connections[5] id \"wizard-api\" \"wizard\" -> \"api\" label \"push x3 - idempotent keys\" is 2.5px from connections[23] id \"ui-convex\" \"browser-ui\" -> \"convex\" label \"auth state only - no data queries\" segment 1 [176.5, 120] -> [607, 120] (label rect [406, 123, 130, 14]; minimum 4px) — adjust labelAt, labelDx, labelDy, or labelSegment; otherwise adjust the other relationship route/via/channel.",
+      "subject": {
+        "diagramType": "architecture",
+        "collection": "connections",
+        "index": 5,
+        "id": "wizard-api",
+        "from": "wizard",
+        "to": "api"
+      },
+      "evidence": {
+        "label": "push x3 - idempotent keys",
+        "otherRelationship": {
+          "diagramType": "architecture",
+          "collection": "connections",
+          "index": 23,
+          "id": "ui-convex",
+          "from": "browser-ui",
+          "to": "convex"
+        },
+        "segmentIndex": 1,
+        "clearancePx": 2.5,
+        "minimumPx": 4,
+        "labelRect": {
+          "relation": {
+            "id": "wizard-api",
+            "from": "wizard",
+            "to": "api",
+            "label": "push x3 - idempotent keys",
+            "variant": "emphasis"
+          },
+          "relationIndex": 5,
+          "label": "push x3 - idempotent keys",
+          "x": 405.5,
+          "y": 122.5,
+          "width": 130,
+          "height": 14,
+          "lx": 470.5,
+          "ly": 132.5
+        },
+        "from": [
+          176.50000000000006,
+          120
+        ],
+        "to": [
+          607,
+          120
+        ]
+      },
+      "supportedFixes": [
+        "adjust labelAt, labelDx, labelDy, or labelSegment; otherwise adjust the other relationship route/via/channel"
+      ]
+    },
+    {
+      "code": "clean-flow/edge-through-node",
+      "severity": "error",
+      "message": "[clean-flow/edge-through-node] architecture connections[13] id \"api-supabase\" \"api\" -> \"supabase\" crosses component \"relay\" (unrelated to this relationship) on segment 0 [270, 293] -> [770, 293] (2px clearance) — adjust fromSide/toSide, set route/via, or move the component.",
+      "subject": {
+        "diagramType": "architecture",
+        "collection": "connections",
+        "index": 13,
+        "id": "api-supabase",
+        "from": "api",
+        "to": "supabase"
+      },
+      "evidence": {
+        "obstacleKind": "component",
+        "obstacleId": "relay",
+        "segmentIndex": 0,
+        "from": [
+          270,
+          292.6666666666667
+        ],
+        "to": [
+          770,
+          292.6666666666667
+        ],
+        "clearancePx": 2
+      },
+      "supportedFixes": [
+        "adjust fromSide/toSide, set route/via, or move the component"
+      ]
+    },
+    {
+      "code": "clean-flow/edge-through-node",
+      "severity": "error",
+      "message": "[clean-flow/edge-through-node] architecture connections[24] id \"deploy-ui\" \"deploy\" -> \"browser-ui\" crosses component \"player\" (unrelated to this relationship) on segment 2 [753, 73] -> [287, 73] (2px clearance) — adjust fromSide/toSide, set route/via, or move the component.",
+      "subject": {
+        "diagramType": "architecture",
+        "collection": "connections",
+        "index": 24,
+        "id": "deploy-ui",
+        "from": "deploy",
+        "to": "browser-ui"
+      },
+      "evidence": {
+        "obstacleKind": "component",
+        "obstacleId": "player",
+        "segmentIndex": 2,
+        "from": [
+          752.5,
+          73.33333333333333
+        ],
+        "to": [
+          286.50000000000006,
+          73.33333333333333
+        ],
+        "clearancePx": 2
+      },
+      "supportedFixes": [
+        "adjust fromSide/toSide, set route/via, or move the component"
+      ]
+    },
+    {
+      "code": "composition/label-route-clearance",
+      "severity": "error",
+      "message": "[composition/label-route-clearance] showcase architecture label \"wakeWorkers on push (in-process)\" on connections[14] id \"api-workers\" \"api\" -> \"workers\" label \"wakeWorkers on push (in-process)\" is 1.6px from connections[8] id \"play-api\" \"play\" -> \"api\" label \"memory export/restore/clear\" segment 2 [183, 183] -> [183, 258] (label rect [185, 214, 164, 14]; minimum 4px) — adjust labelAt, labelDx, labelDy, or labelSegment; otherwise adjust the other relationship route/via/channel.",
+      "subject": {
+        "diagramType": "architecture",
+        "collection": "connections",
+        "index": 14,
+        "id": "api-workers",
+        "from": "api",
+        "to": "workers"
+      },
+      "evidence": {
+        "label": "wakeWorkers on push (in-process)",
+        "otherRelationship": {
+          "diagramType": "architecture",
+          "collection": "connections",
+          "index": 8,
+          "id": "play-api",
+          "from": "play",
+          "to": "api"
+        },
+        "segmentIndex": 2,
+        "clearancePx": 1.6,
+        "minimumPx": 4,
+        "labelRect": {
+          "relation": {
+            "id": "api-workers",
+            "from": "api",
+            "to": "workers",
+            "label": "wakeWorkers on push (in-process)"
+          },
+          "relationIndex": 14,
+          "label": "wakeWorkers on push (in-process)",
+          "x": 184.60000000000002,
+          "y": 214,
+          "width": 163.6,
+          "height": 14,
+          "lx": 266.40000000000003,
+          "ly": 224
+        },
+        "from": [
+          183,
+          183
+        ],
+        "to": [
+          183,
+          258
+        ]
+      },
+      "supportedFixes": [
+        "adjust labelAt, labelDx, labelDy, or labelSegment; otherwise adjust the other relationship route/via/channel"
+      ]
+    },
+    {
+      "code": "clean-flow/edge-through-node",
+      "severity": "error",
+      "message": "[clean-flow/edge-through-node] architecture connections[8] id \"play-api\" \"play\" -> \"api\" crosses component \"convex\" (unrelated to this relationship) on segment 1 [1069, 183] -> [183, 183] (2px clearance) — adjust fromSide/toSide, set route/via, or move the component.",
+      "subject": {
+        "diagramType": "architecture",
+        "collection": "connections",
+        "index": 8,
+        "id": "play-api",
+        "from": "play",
+        "to": "api"
+      },
+      "evidence": {
+        "obstacleKind": "component",
+        "obstacleId": "convex",
+        "segmentIndex": 1,
+        "from": [
+          1068.5,
+          183
+        ],
+        "to": [
+          183,
+          183
+        ],
+        "clearancePx": 2
+      },
+      "supportedFixes": [
+        "adjust fromSide/toSide, set route/via, or move the component"
+      ]
+    }
+  ],
+  "diagnosticSummary": {
+    "total": 15,
+    "shown": 8,
+    "truncated": true,
+    "omittedByCode": {
+      "clean-flow/edge-through-node": 5,
+      "architecture/connection-label-overlap": 2
+    }
+  },
+  "evidence": {
+    "receipt": "D:\\deepslate dungeons\\.archify\\architecture-deepslate-web-full-20261214-113924\\review-2\\deepslate-web-full.finalize.json",
+    "summaryReceipt": "D:\\deepslate dungeons\\.archify\\architecture-deepslate-web-full-20261214-113924\\review-2\\deepslate-web-full.finalize-summary.json"
+  },
+  "update": {
+    "status": "current",
+    "installedVersion": "3.3.5",
+    "availableVersion": "3.3.5",
+    "releaseNotes": null,
+    "checkedAt": "2026-12-14T08:21:16.553Z",
+    "source": "cache",
+    "noticeRequired": false,
+    "noticeText": null
+  },
+  "visualReview": "not-requested",
+  "durationMs": 4566,
+  "browserCheck": {
+    "requested": true,
+    "ran": false
+  },
+  "nextAction": {
+    "action": "edit-in-place",
+    "candidate": "D:\\deepslate dungeons\\.archify\\architecture-deepslate-web-full-20261214-113924\\candidate.json",
+    "constraint": "Preserve all semantics and user-fixed geometry. Use references/architecture-layout-repair.md to choose a local repair or connected-scene reflow; edit the existing candidate.",
+    "then": "finalize-once"
+  }
+}

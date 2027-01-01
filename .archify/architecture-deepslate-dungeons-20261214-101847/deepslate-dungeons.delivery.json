@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "receiptId": "51b0d981-c8a3-4e47-a11f-ac1cd3e64bd5",
+  "status": "current",
+  "command": "deliver",
+  "type": "architecture",
+  "input": "D:\\deepslate dungeons\\.archify\\architecture-deepslate-dungeons-20261214-101847\\candidate.json",
+  "output": "D:\\deepslate dungeons\\.archify\\architecture-deepslate-dungeons-20261214-101847\\deepslate-dungeons.html",
+  "specification": {
+    "sha256": "3623bad089703bc700bc28f3fbb9159c478afaac28a32dddf1d101717cb296bc",
+    "bytes": 6617
+  },
+  "artifact": {
+    "sha256": "f010758c01c5e3e55d2a1d2e041dd48c602a2eacbea7250e711f4a8deb05116d",
+    "bytes": 966819
+  }
+}

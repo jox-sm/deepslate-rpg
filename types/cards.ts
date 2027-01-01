@@ -5,6 +5,8 @@ type CardProps = {
   likes_count: number;
   tags: string[];
   image: string;
+  /** Supabase URL of the ~10KB WebP sibling shown while the cover loads. */
+  tiny_image?: string | null;
 };
 export type { CardProps };
 
@@ -27,6 +29,7 @@ export interface ApiGameResponse {
   name: string;
   description: string;
   image?: string;
+  tiny_image?: string | null;
   tags?: string[];
   status?: string;
   createdAt?: string;

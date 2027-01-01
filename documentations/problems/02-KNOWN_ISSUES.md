@@ -530,7 +530,7 @@ const urls = fetchMock.mock.calls.map((c) => String(c[0]));  // TS2493
 `mock.calls` as `[]`. The tests then inspect arguments `fetch` actually received —
 present at runtime, invisible to the type system.
 
-**Risk:** Type-check is not fully green; no runtime impact (Vitest passes all 113 tests).
+**Risk:** Type-check is not fully green. The test count recorded in this audit is historical; run the current `npm test` suite for a fresh result.
 Can mask genuine typing regressions in these mocks.
 
 **Solution (one line per mock):**

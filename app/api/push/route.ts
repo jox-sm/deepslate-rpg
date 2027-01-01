@@ -1,6 +1,7 @@
 import { NextRequest, NextResponse } from "next/server";
 import { enqueue } from "@/utilities/queue";
 import { redis } from "@/lib/queue";
+import { wakeWorkers } from "@/lib/workers";
 import { retry } from "@/lib/retry";
 import { withIdempotency } from "@/utilities/idempotency";
 import { validateJWTMiddleware } from "@/lib/jwt-validate";
@@ -65,6 +66,7 @@ export async function POST(request: NextRequest) {
 
          console.log('[POST /api/push] enqueuing game...');
          await retry(() => enqueue("neon", "games", gameData), 3, 500);
+         wakeWorkers(); // on-demand pool must be awake to drain this queue
          console.log('[POST /api/push] game enqueued OK');
          return { success: true, message: "Game added to queue", data: gameData };
        }
@@ -93,6 +95,7 @@ export async function POST(request: NextRequest) {
            await redis.decrby(`likes:${likeData.id}`, likeData.likesDelta).catch(() => undefined);
            throw error;
          });
+         wakeWorkers(); // keep the pool alive until this like is drained
          console.log('[POST /api/push] like enqueued OK');
          return { success: true, message: "Like registered", data: likeData };
        }

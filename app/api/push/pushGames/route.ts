@@ -1,6 +1,7 @@
 import { NextRequest, NextResponse } from "next/server";
 import { enqueue } from "@/utilities/queue";
 import { processGamesQueue } from "@/lib/GamesInsert";
+import { wakeWorkers } from "@/lib/workers";
 import { drainGames } from "@/utilities/pull";
 import { retry } from "@/lib/retry";
 import { pushGamesRequestSchema } from "@/types/validation";
@@ -30,6 +31,7 @@ export async function POST(request: NextRequest) {
 
     const { result, cached } = await withIdempotency(idempotencyKey, async () => {
       await retry(() => enqueue("mongodb", "games", dbGameData), 3, 500);
+      wakeWorkers(); // keep the pool alive for follow-up work
       const [mongoResult, pgResult] = await Promise.all([
         retry(() => processGamesQueue(), 3, 500),
         retry(() => drainGames(), 3, 500),

@@ -104,9 +104,11 @@ export function usePlaySession(sid: string) {
             if (pollRef.current) clearInterval(pollRef.current);
             lastConsumedRef.current = story;
             if (outTs > 0) lastSeenTsRef.current = outTs;
+            const extra =
+              out?.Extra_desc && typeof out.Extra_desc === "object" ? out.Extra_desc : undefined;
             setMessages((prev) => [
               ...prev.filter((m) => !(m.role === "assistant" && m.text === "…")),
-              { role: "assistant", text: story },
+              { role: "assistant", text: story, extra },
             ]);
             turnRef.current += 1;
             setTurn(turnRef.current);

@@ -1,0 +1,1353 @@
+{
+  "schemaVersion": 1,
+  "ok": true,
+  "command": "finalize",
+  "status": "pass",
+  "type": "architecture",
+  "quality": "showcase",
+  "startedAt": "2026-12-14T08:24:27.491Z",
+  "specification": {
+    "path": "D:\\deepslate dungeons\\.archify\\architecture-deepslate-dungeons-20261214-101847\\candidate.json",
+    "sha256": "2de0371637a4c373ef978556eb980406feeb87a03e5f6bc407048b0b85567159",
+    "bytes": 6667
+  },
+  "artifact": {
+    "path": "D:\\deepslate dungeons\\.archify\\architecture-deepslate-dungeons-20261214-101847\\deepslate-dungeons.html",
+    "sha256": "f8e843bb98aa5adcf3ccc404d4e8c916f2a29759a2174b00ebd4cfacdabda63e",
+    "bytes": 967033
+  },
+  "stages": {
+    "validate": {
+      "status": "pass",
+      "exitCode": 0,
+      "durationMs": null,
+      "execution": "embedded-in-deliver",
+      "command": [
+        "C:\\Program Files\\nodejs\\node.exe",
+        "D:\\deepslate dungeons\\.agents\\skills\\archify\\bin\\archify.mjs",
+        "deliver",
+        "architecture",
+        "D:\\deepslate dungeons\\.archify\\architecture-deepslate-dungeons-20261214-101847\\candidate.json",
+        "D:\\deepslate dungeons\\.archify\\architecture-deepslate-dungeons-20261214-101847\\deepslate-dungeons.html",
+        "--quality",
+        "showcase",
+        "--repo-root",
+        "D:\\deepslate dungeons",
+        "--json"
+      ],
+      "receipt": {
+        "schemaVersion": 1,
+        "ok": true,
+        "command": "validate",
+        "specification": {
+          "sha256": "2de0371637a4c373ef978556eb980406feeb87a03e5f6bc407048b0b85567159",
+          "bytes": 6667
+        },
+        "validation": {
+          "checksPassed": 9,
+          "checkCount": 9,
+          "compositionProfile": "showcase",
+          "compositionStatus": "pass",
+          "errors": 0,
+          "warnings": 0
+        }
+      }
+    },
+    "deliver": {
+      "status": "pass",
+      "exitCode": 0,
+      "durationMs": 2722,
+      "command": [
+        "C:\\Program Files\\nodejs\\node.exe",
+        "D:\\deepslate dungeons\\.agents\\skills\\archify\\bin\\archify.mjs",
+        "deliver",
+        "architecture",
+        "D:\\deepslate dungeons\\.archify\\architecture-deepslate-dungeons-20261214-101847\\candidate.json",
+        "D:\\deepslate dungeons\\.archify\\architecture-deepslate-dungeons-20261214-101847\\deepslate-dungeons.html",
+        "--quality",
+        "showcase",
+        "--repo-root",
+        "D:\\deepslate dungeons",
+        "--json"
+      ],
+      "receipt": {
+        "schemaVersion": 1,
+        "receiptId": "c8e782d7-fee9-4873-b429-17fae089a333",
+        "ok": true,
+        "command": "deliver",
+        "type": "architecture",
+        "input": "D:\\deepslate dungeons\\.archify\\architecture-deepslate-dungeons-20261214-101847\\candidate.json",
+        "output": "D:\\deepslate dungeons\\.archify\\architecture-deepslate-dungeons-20261214-101847\\deepslate-dungeons.html",
+        "specification": {
+          "sha256": "2de0371637a4c373ef978556eb980406feeb87a03e5f6bc407048b0b85567159",
+          "bytes": 6667
+        },
+        "artifact": {
+          "sha256": "f8e843bb98aa5adcf3ccc404d4e8c916f2a29759a2174b00ebd4cfacdabda63e",
+          "bytes": 967033
+        },
+        "validation": {
+          "checksPassed": 9,
+          "checkCount": 9,
+          "compositionProfile": "showcase",
+          "compositionStatus": "pass",
+          "errors": 0,
+          "warnings": 0
+        },
+        "evidence": {
+          "verified": true,
+          "repository": "https://github.com/jox-sm/deepslate-rpg",
+          "revision": "a1d96539d5b086a13cc14bd84139fd6cee91afd5",
+          "references": 21
+        },
+        "update": {
+          "status": "unavailable",
+          "installedVersion": null,
+          "availableVersion": null,
+          "releaseNotes": null,
+          "checkedAt": null,
+          "source": null,
+          "noticeRequired": false,
+          "noticeText": null,
+          "reason": "disabled"
+        }
+      }
+    },
+    "check": {
+      "status": "pass",
+      "exitCode": 0,
+      "durationMs": 485,
+      "command": [
+        "C:\\Program Files\\nodejs\\node.exe",
+        "D:\\deepslate dungeons\\.agents\\skills\\archify\\bin\\archify.mjs",
+        "check",
+        "D:\\deepslate dungeons\\.archify\\architecture-deepslate-dungeons-20261214-101847\\deepslate-dungeons.html",
+        "--require-provenance"
+      ],
+      "receipt": {
+        "ok": true,
+        "file": "D:\\deepslate dungeons\\.archify\\architecture-deepslate-dungeons-20261214-101847\\deepslate-dungeons.html",
+        "artifact": {
+          "sha256": "f8e843bb98aa5adcf3ccc404d4e8c916f2a29759a2174b00ebd4cfacdabda63e",
+          "bytes": 967033
+        },
+        "checks": [
+          {
+            "name": "single_svg",
+            "ok": true,
+            "details": [
+              "found 1 <svg> block(s)"
+            ]
+          },
+          {
+            "name": "finite_svg",
+            "ok": true,
+            "details": []
+          },
+          {
+            "name": "orthogonal_arrows",
+            "ok": true,
+            "details": []
+          },
+          {
+            "name": "label_route_clearance",
+            "ok": true,
+            "details": []
+          },
+          {
+            "name": "relationship_crossings",
+            "ok": true,
+            "details": []
+          },
+          {
+            "name": "relationship_corridors",
+            "ok": true,
+            "details": []
+          },
+          {
+            "name": "container_border_runs",
+            "ok": true,
+            "details": []
+          },
+          {
+            "name": "route_rhythm",
+            "ok": true,
+            "details": []
+          },
+          {
+            "name": "legend_clearance",
+            "ok": true,
+            "details": []
+          }
+        ],
+        "composition": {
+          "schemaVersion": 1,
+          "profile": "showcase",
+          "status": "pass",
+          "summary": {
+            "errors": 0,
+            "warnings": 0
+          },
+          "metrics": {
+            "properCrossings": 0,
+            "resolvedCrossovers": 12,
+            "ambiguousCorridors": 0,
+            "arrowheadCollisions": 0,
+            "containerBorderRuns": 0,
+            "labelRouteClearanceIssues": 0,
+            "labelCanvasOverflowIssues": 0,
+            "minLabelRouteClearance": 12,
+            "desktopReadabilityIssues": 0,
+            "viewportHeightIssues": 0,
+            "minProjectedNodeTextPx": 7.141743367623174,
+            "maxBends": 4,
+            "routesOverSuggestedBends": 1,
+            "maxStretch": 1.218,
+            "routesOverSuggestedStretch": 0,
+            "minSegmentPx": 24,
+            "minInteriorSegmentPx": 77,
+            "shortSegmentCount": 0,
+            "shortEndpointSegmentCount": 0,
+            "shortInteriorSegmentCount": 0,
+            "microSegmentCount": 0
+          },
+          "suggestedLimits": {
+            "bendsPerRelationship": 2,
+            "stretch": 1.35,
+            "segmentPx": 16,
+            "microSegmentPx": 8
+          },
+          "routeReview": {
+            "crossings": [
+              {
+                "left": {
+                  "id": "clerk-relay",
+                  "from": "clerk",
+                  "to": "ai-relay",
+                  "label": "verify session JWT",
+                  "collectionIndex": 1,
+                  "artifactIndex": 2
+                },
+                "right": {
+                  "id": "api-neon",
+                  "from": "next-server",
+                  "to": "neon",
+                  "label": "SQL inserts · retry-wrapped",
+                  "collectionIndex": 7,
+                  "artifactIndex": 8
+                },
+                "point": [
+                  15.999999999999998,
+                  501.96662954709575
+                ]
+              },
+              {
+                "left": {
+                  "id": "clerk-relay",
+                  "from": "clerk",
+                  "to": "ai-relay",
+                  "label": "verify session JWT",
+                  "collectionIndex": 1,
+                  "artifactIndex": 2
+                },
+                "right": {
+                  "id": "api-mongo",
+                  "from": "next-server",
+                  "to": "mongo",
+                  "label": "Mongoose patch ops",
+                  "collectionIndex": 8,
+                  "artifactIndex": 9
+                },
+                "point": [
+                  9,
+                  435.34314575050763
+                ]
+              },
+              {
+                "left": {
+                  "id": "ui-api",
+                  "from": "browser-ui",
+                  "to": "next-server",
+                  "label": "fetch /api/* JSON",
+                  "collectionIndex": 3,
+                  "artifactIndex": 4
+                },
+                "right": {
+                  "id": "worker-redis",
+                  "from": "worker",
+                  "to": "redis",
+                  "label": "drain: rename · read · del",
+                  "collectionIndex": 11,
+                  "artifactIndex": 12
+                },
+                "point": [
+                  292.5,
+                  418
+                ]
+              },
+              {
+                "left": {
+                  "id": "ui-relaypush",
+                  "from": "browser-ui",
+                  "to": "ai-relay",
+                  "label": "POST queue/push · GameRequest",
+                  "collectionIndex": 4,
+                  "artifactIndex": 5
+                },
+                "right": {
+                  "id": "api-redis",
+                  "from": "next-server",
+                  "to": "redis",
+                  "label": "cache + idempotency + enqueue",
+                  "collectionIndex": 9,
+                  "artifactIndex": 10
+                },
+                "point": [
+                  328.5,
+                  524.05
+                ]
+              },
+              {
+                "left": {
+                  "id": "ui-relaypush",
+                  "from": "browser-ui",
+                  "to": "ai-relay",
+                  "label": "POST queue/push · GameRequest",
+                  "collectionIndex": 4,
+                  "artifactIndex": 5
+                },
+                "right": {
+                  "id": "api-supabase",
+                  "from": "next-server",
+                  "to": "supabase",
+                  "label": "upload WebP · service-role",
+                  "collectionIndex": 10,
+                  "artifactIndex": 11
+                },
+                "point": [
+                  313,
+                  524.05
+                ]
+              },
+              {
+                "left": {
+                  "id": "ui-relaypush",
+                  "from": "browser-ui",
+                  "to": "ai-relay",
+                  "label": "POST queue/push · GameRequest",
+                  "collectionIndex": 4,
+                  "artifactIndex": 5
+                },
+                "right": {
+                  "id": "worker-redis",
+                  "from": "worker",
+                  "to": "redis",
+                  "label": "drain: rename · read · del",
+                  "collectionIndex": 11,
+                  "artifactIndex": 12
+                },
+                "point": [
+                  292.5,
+                  524.05
+                ]
+              },
+              {
+                "left": {
+                  "id": "ui-relaypoll",
+                  "from": "browser-ui",
+                  "to": "ai-relay",
+                  "label": "GET output/{sid} poll",
+                  "collectionIndex": 5,
+                  "artifactIndex": 6
+                },
+                "right": {
+                  "id": "api-redis",
+                  "from": "next-server",
+                  "to": "redis",
+                  "label": "cache + idempotency + enqueue",
+                  "collectionIndex": 9,
+                  "artifactIndex": 10
+                },
+                "point": [
+                  328.5,
+                  509
+                ]
+              },
+              {
+                "left": {
+                  "id": "ui-relaypoll",
+                  "from": "browser-ui",
+                  "to": "ai-relay",
+                  "label": "GET output/{sid} poll",
+                  "collectionIndex": 5,
+                  "artifactIndex": 6
+                },
+                "right": {
+                  "id": "api-supabase",
+                  "from": "next-server",
+                  "to": "supabase",
+                  "label": "upload WebP · service-role",
+                  "collectionIndex": 10,
+                  "artifactIndex": 11
+                },
+                "point": [
+                  313,
+                  509
+                ]
+              },
+              {
+                "left": {
+                  "id": "ui-relaypoll",
+                  "from": "browser-ui",
+                  "to": "ai-relay",
+                  "label": "GET output/{sid} poll",
+                  "collectionIndex": 5,
+                  "artifactIndex": 6
+                },
+                "right": {
+                  "id": "worker-redis",
+                  "from": "worker",
+                  "to": "redis",
+                  "label": "drain: rename · read · del",
+                  "collectionIndex": 11,
+                  "artifactIndex": 12
+                },
+                "point": [
+                  292.5,
+                  509
+                ]
+              },
+              {
+                "left": {
+                  "id": "api-redis",
+                  "from": "next-server",
+                  "to": "redis",
+                  "label": "cache + idempotency + enqueue",
+                  "collectionIndex": 9,
+                  "artifactIndex": 10
+                },
+                "right": {
+                  "id": "api-supabase",
+                  "from": "next-server",
+                  "to": "supabase",
+                  "label": "upload WebP · service-role",
+                  "collectionIndex": 10,
+                  "artifactIndex": 11
+                },
+                "point": [
+                  313,
+                  446
+                ],
+                "sharedNode": "next-server"
+              },
+              {
+                "left": {
+                  "id": "api-redis",
+                  "from": "next-server",
+                  "to": "redis",
+                  "label": "cache + idempotency + enqueue",
+                  "collectionIndex": 9,
+                  "artifactIndex": 10
+                },
+                "right": {
+                  "id": "worker-redis",
+                  "from": "worker",
+                  "to": "redis",
+                  "label": "drain: rename · read · del",
+                  "collectionIndex": 11,
+                  "artifactIndex": 12
+                },
+                "point": [
+                  292.5,
+                  446
+                ],
+                "sharedNode": "redis"
+              },
+              {
+                "left": {
+                  "id": "api-supabase",
+                  "from": "next-server",
+                  "to": "supabase",
+                  "label": "upload WebP · service-role",
+                  "collectionIndex": 10,
+                  "artifactIndex": 11
+                },
+                "right": {
+                  "id": "worker-redis",
+                  "from": "worker",
+                  "to": "redis",
+                  "label": "drain: rename · read · del",
+                  "collectionIndex": 11,
+                  "artifactIndex": 12
+                },
+                "point": [
+                  292.5,
+                  432
+                ]
+              }
+            ],
+            "detours": [
+              {
+                "relationship": {
+                  "id": "api-supabase",
+                  "from": "next-server",
+                  "to": "supabase",
+                  "label": "upload WebP · service-role",
+                  "collectionIndex": 10,
+                  "artifactIndex": 11
+                },
+                "bends": 4,
+                "stretch": 1.088
+              }
+            ]
+          },
+          "leadingSpace": {
+            "measured": true,
+            "emptyTopPx": 48,
+            "emptyTopRatio": 0.048,
+            "occupiedTop": 48,
+            "viewBoxTop": 0,
+            "canvasHeight": 1000,
+            "typicalNodeHeight": 60,
+            "reviewSuggested": false
+          },
+          "desktopReadability": {
+            "budgetBasis": "recognized-declared-wide",
+            "readerContract": "declared-wide-v1",
+            "availableDiagramWidth": 1346,
+            "actualBudgetPx": 1346,
+            "actualReaderWidth": 1376,
+            "desiredReaderWidth": 1443.5204081632653,
+            "viewportCap": 1376,
+            "limit": "viewport-cap",
+            "requestedTargetPx": 7.5,
+            "requestedTargetMet": false,
+            "hardFloorPx": 6,
+            "hardFloorMet": true,
+            "minimumOwner": {
+              "kind": "node",
+              "id": "convex"
+            },
+            "minimumSourceTextPx": 9.8,
+            "minimumProjectedTextPx": 7.141743367623174,
+            "semanticTextCount": 38
+          },
+          "issues": []
+        },
+        "provenance": "current",
+        "deliveryReceiptId": "c8e782d7-fee9-4873-b429-17fae089a333"
+      }
+    },
+    "browser-check": {
+      "status": "pass",
+      "exitCode": 0,
+      "durationMs": 4871,
+      "command": [
+        "C:\\Program Files\\nodejs\\node.exe",
+        "D:\\deepslate dungeons\\.agents\\skills\\archify\\bin\\archify.mjs",
+        "browser-check",
+        "D:\\deepslate dungeons\\.archify\\architecture-deepslate-dungeons-20261214-101847\\deepslate-dungeons.html",
+        "--json",
+        "--require-provenance",
+        "--out-dir",
+        "D:\\deepslate dungeons\\.archify\\architecture-deepslate-dungeons-20261214-101847\\review-2"
+      ],
+      "execution": "in-process",
+      "receipt": {
+        "schemaVersion": 1,
+        "ok": true,
+        "command": "browser-check",
+        "evidenceKind": "automated-browser",
+        "status": "pass",
+        "visualReview": "not-requested",
+        "provenance": "current",
+        "deliveryReceiptId": "c8e782d7-fee9-4873-b429-17fae089a333",
+        "artifact": {
+          "path": "D:\\deepslate dungeons\\.archify\\architecture-deepslate-dungeons-20261214-101847\\deepslate-dungeons.html",
+          "sha256": "f8e843bb98aa5adcf3ccc404d4e8c916f2a29759a2174b00ebd4cfacdabda63e",
+          "bytes": 967033
+        },
+        "state": {
+          "detail": "read",
+          "motion": "still"
+        },
+        "chrome": {
+          "status": "available",
+          "executable": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe"
+        },
+        "diagnostics": [],
+        "containment": {
+          "status": "pass",
+          "policy": "fit-or-reader-declared-readable-vertical-scroll",
+          "viewports": [
+            {
+              "width": 1440,
+              "height": 900,
+              "theme": "light",
+              "innerWidth": 1440,
+              "innerHeight": 900,
+              "scrollWidth": 1440,
+              "scrollHeight": 900,
+              "overflowX": false,
+              "overflowY": false,
+              "verticalScrollAccepted": false,
+              "overflowDisposition": "contained",
+              "readerLayout": "adaptive",
+              "readerOverflow": null,
+              "readerFit": "intrinsic-height",
+              "diagramType": "architecture",
+              "qualityProfile": "showcase",
+              "primaryLabelCollisions": [],
+              "primaryLabelCheckStatus": "checked",
+              "ok": true,
+              "readerWidth": 1376,
+              "diagramWidth": 1346,
+              "pageComposition": {
+                "bodyPaddingPx": 12,
+                "headerPx": 52,
+                "diagramChromePx": 78,
+                "svgPx": 729,
+                "cardsPx": 0,
+                "viewBoxHeight": 1000
+              },
+              "viewBoxWidth": 1847,
+              "minimumProjectedNodeTextPx": 7.141743367623174,
+              "minimumProjectedNonEdgeTextPx": 7.141743367623174,
+              "minimumProjectedEdgeTextPx": 7.2874932322685435,
+              "minimumProjectedNodeText": "realtime games · characters · maps · items",
+              "minimumProjectedNodeTextDetail": "context",
+              "minimumProjectedNodeTextOwner": {
+                "kind": "node",
+                "id": "convex"
+              },
+              "minimumRequiredNodeTextPx": 6,
+              "readabilityOk": true,
+              "hasLegend": true,
+              "hasNavigationDock": true,
+              "legendDockIntersectionArea": 0,
+              "dockStageIntersectionArea": 0,
+              "dockStageGap": 10,
+              "requiredDockStageGap": 10,
+              "viewerChromeStageOk": true,
+              "viewerChromeReserve": 54,
+              "viewerChromeActive": true,
+              "viewerChromeOk": true,
+              "resolvedTheme": "light"
+            },
+            {
+              "width": 1600,
+              "height": 1000,
+              "theme": "light",
+              "innerWidth": 1600,
+              "innerHeight": 1000,
+              "scrollWidth": 1600,
+              "scrollHeight": 1000,
+              "overflowX": false,
+              "overflowY": false,
+              "verticalScrollAccepted": false,
+              "overflowDisposition": "contained",
+              "readerLayout": "adaptive",
+              "readerOverflow": null,
+              "readerFit": "intrinsic-height",
+              "diagramType": "architecture",
+              "qualityProfile": "showcase",
+              "primaryLabelCollisions": [],
+              "primaryLabelCheckStatus": "checked",
+              "ok": true,
+              "readerWidth": 1471,
+              "diagramWidth": 1441,
+              "pageComposition": {
+                "bodyPaddingPx": 64,
+                "headerPx": 60,
+                "diagramChromePx": 84,
+                "svgPx": 780,
+                "cardsPx": 0,
+                "viewBoxHeight": 1000
+              },
+              "viewBoxWidth": 1847,
+              "minimumProjectedNodeTextPx": 7.645804006497023,
+              "minimumProjectedNonEdgeTextPx": 7.645804006497023,
+              "minimumProjectedEdgeTextPx": 7.801840822956145,
+              "minimumProjectedNodeText": "realtime games · characters · maps · items",
+              "minimumProjectedNodeTextDetail": "context",
+              "minimumProjectedNodeTextOwner": {
+                "kind": "node",
+                "id": "convex"
+              },
+              "minimumRequiredNodeTextPx": 6,
+              "readabilityOk": true,
+              "hasLegend": true,
+              "hasNavigationDock": true,
+              "legendDockIntersectionArea": 0,
+              "dockStageIntersectionArea": 0,
+              "dockStageGap": 10,
+              "requiredDockStageGap": 10,
+              "viewerChromeStageOk": true,
+              "viewerChromeReserve": 54,
+              "viewerChromeActive": true,
+              "viewerChromeOk": true,
+              "resolvedTheme": "light"
+            },
+            {
+              "width": 1920,
+              "height": 1080,
+              "theme": "light",
+              "innerWidth": 1920,
+              "innerHeight": 1080,
+              "scrollWidth": 1920,
+              "scrollHeight": 1080,
+              "overflowX": false,
+              "overflowY": false,
+              "verticalScrollAccepted": false,
+              "overflowDisposition": "contained",
+              "readerLayout": "adaptive",
+              "readerOverflow": null,
+              "readerFit": "intrinsic-height",
+              "diagramType": "architecture",
+              "qualityProfile": "showcase",
+              "primaryLabelCollisions": [],
+              "primaryLabelCheckStatus": "checked",
+              "ok": true,
+              "readerWidth": 1618,
+              "diagramWidth": 1588,
+              "pageComposition": {
+                "bodyPaddingPx": 64,
+                "headerPx": 60,
+                "diagramChromePx": 84,
+                "svgPx": 860,
+                "cardsPx": 0,
+                "viewBoxHeight": 1000
+              },
+              "viewBoxWidth": 1847,
+              "minimumProjectedNodeTextPx": 8.425771521386032,
+              "minimumProjectedNonEdgeTextPx": 8.425771521386032,
+              "minimumProjectedEdgeTextPx": 8.597726042230644,
+              "minimumProjectedNodeText": "realtime games · characters · maps · items",
+              "minimumProjectedNodeTextDetail": "context",
+              "minimumProjectedNodeTextOwner": {
+                "kind": "node",
+                "id": "convex"
+              },
+              "minimumRequiredNodeTextPx": 6,
+              "readabilityOk": true,
+              "hasLegend": true,
+              "hasNavigationDock": true,
+              "legendDockIntersectionArea": 0,
+              "dockStageIntersectionArea": 0,
+              "dockStageGap": 10,
+              "requiredDockStageGap": 10,
+              "viewerChromeStageOk": true,
+              "viewerChromeReserve": 54,
+              "viewerChromeActive": true,
+              "viewerChromeOk": true,
+              "resolvedTheme": "light"
+            },
+            {
+              "width": 2048,
+              "height": 1320,
+              "theme": "light",
+              "innerWidth": 2048,
+              "innerHeight": 1320,
+              "scrollWidth": 2048,
+              "scrollHeight": 1320,
+              "overflowX": false,
+              "overflowY": false,
+              "verticalScrollAccepted": false,
+              "overflowDisposition": "contained",
+              "readerLayout": "adaptive",
+              "readerOverflow": null,
+              "readerFit": "intrinsic-height",
+              "diagramType": "architecture",
+              "qualityProfile": "showcase",
+              "primaryLabelCollisions": [],
+              "primaryLabelCheckStatus": "checked",
+              "ok": true,
+              "readerWidth": 1920,
+              "diagramWidth": 1870,
+              "pageComposition": {
+                "bodyPaddingPx": 64,
+                "headerPx": 68,
+                "diagramChromePx": 94,
+                "svgPx": 1012,
+                "cardsPx": 0,
+                "viewBoxHeight": 1000
+              },
+              "viewBoxWidth": 1847,
+              "minimumProjectedNodeTextPx": 9.8,
+              "minimumProjectedNonEdgeTextPx": 9.8,
+              "minimumProjectedEdgeTextPx": 10,
+              "minimumProjectedNodeText": "realtime games · characters · maps · items",
+              "minimumProjectedNodeTextDetail": "context",
+              "minimumProjectedNodeTextOwner": {
+                "kind": "node",
+                "id": "convex"
+              },
+              "minimumRequiredNodeTextPx": 6,
+              "readabilityOk": true,
+              "hasLegend": true,
+              "hasNavigationDock": true,
+              "legendDockIntersectionArea": 0,
+              "dockStageIntersectionArea": 0,
+              "dockStageGap": 10,
+              "requiredDockStageGap": 10,
+              "viewerChromeStageOk": true,
+              "viewerChromeReserve": 44,
+              "viewerChromeActive": true,
+              "viewerChromeOk": true,
+              "resolvedTheme": "light"
+            }
+          ]
+        },
+        "themeStates": {
+          "status": "pass",
+          "viewports": [
+            {
+              "width": 1440,
+              "height": 900,
+              "requestedTheme": "light",
+              "resolvedTheme": "light",
+              "ok": true
+            },
+            {
+              "width": 1600,
+              "height": 1000,
+              "requestedTheme": "light",
+              "resolvedTheme": "light",
+              "ok": true
+            },
+            {
+              "width": 1920,
+              "height": 1080,
+              "requestedTheme": "light",
+              "resolvedTheme": "light",
+              "ok": true
+            },
+            {
+              "width": 2048,
+              "height": 1320,
+              "requestedTheme": "light",
+              "resolvedTheme": "light",
+              "ok": true
+            },
+            {
+              "width": 1440,
+              "height": 900,
+              "requestedTheme": "dark",
+              "resolvedTheme": "dark",
+              "ok": true
+            },
+            {
+              "width": 2048,
+              "height": 1320,
+              "requestedTheme": "dark",
+              "resolvedTheme": "dark",
+              "ok": true
+            }
+          ]
+        },
+        "readability": {
+          "status": "pass",
+          "minimumProjectedNodeTextPx": 6,
+          "viewports": [
+            {
+              "width": 1440,
+              "height": 900,
+              "theme": "light",
+              "innerWidth": 1440,
+              "innerHeight": 900,
+              "scrollWidth": 1440,
+              "scrollHeight": 900,
+              "overflowX": false,
+              "overflowY": false,
+              "verticalScrollAccepted": false,
+              "overflowDisposition": "contained",
+              "readerLayout": "adaptive",
+              "readerOverflow": null,
+              "readerFit": "intrinsic-height",
+              "diagramType": "architecture",
+              "qualityProfile": "showcase",
+              "primaryLabelCollisions": [],
+              "primaryLabelCheckStatus": "checked",
+              "ok": true,
+              "readerWidth": 1376,
+              "diagramWidth": 1346,
+              "pageComposition": {
+                "bodyPaddingPx": 12,
+                "headerPx": 52,
+                "diagramChromePx": 78,
+                "svgPx": 729,
+                "cardsPx": 0,
+                "viewBoxHeight": 1000
+              },
+              "viewBoxWidth": 1847,
+              "minimumProjectedNodeTextPx": 7.141743367623174,
+              "minimumProjectedNonEdgeTextPx": 7.141743367623174,
+              "minimumProjectedEdgeTextPx": 7.2874932322685435,
+              "minimumProjectedNodeText": "realtime games · characters · maps · items",
+              "minimumProjectedNodeTextDetail": "context",
+              "minimumProjectedNodeTextOwner": {
+                "kind": "node",
+                "id": "convex"
+              },
+              "minimumRequiredNodeTextPx": 6,
+              "readabilityOk": true,
+              "hasLegend": true,
+              "hasNavigationDock": true,
+              "legendDockIntersectionArea": 0,
+              "dockStageIntersectionArea": 0,
+              "dockStageGap": 10,
+              "requiredDockStageGap": 10,
+              "viewerChromeStageOk": true,
+              "viewerChromeReserve": 54,
+              "viewerChromeActive": true,
+              "viewerChromeOk": true,
+              "resolvedTheme": "light"
+            },
+            {
+              "width": 1600,
+              "height": 1000,
+              "theme": "light",
+              "innerWidth": 1600,
+              "innerHeight": 1000,
+              "scrollWidth": 1600,
+              "scrollHeight": 1000,
+              "overflowX": false,
+              "overflowY": false,
+              "verticalScrollAccepted": false,
+              "overflowDisposition": "contained",
+              "readerLayout": "adaptive",
+              "readerOverflow": null,
+              "readerFit": "intrinsic-height",
+              "diagramType": "architecture",
+              "qualityProfile": "showcase",
+              "primaryLabelCollisions": [],
+              "primaryLabelCheckStatus": "checked",
+              "ok": true,
+              "readerWidth": 1471,
+              "diagramWidth": 1441,
+              "pageComposition": {
+                "bodyPaddingPx": 64,
+                "headerPx": 60,
+                "diagramChromePx": 84,
+                "svgPx": 780,
+                "cardsPx": 0,
+                "viewBoxHeight": 1000
+              },
+              "viewBoxWidth": 1847,
+              "minimumProjectedNodeTextPx": 7.645804006497023,
+              "minimumProjectedNonEdgeTextPx": 7.645804006497023,
+              "minimumProjectedEdgeTextPx": 7.801840822956145,
+              "minimumProjectedNodeText": "realtime games · characters · maps · items",
+              "minimumProjectedNodeTextDetail": "context",
+              "minimumProjectedNodeTextOwner": {
+                "kind": "node",
+                "id": "convex"
+              },
+              "minimumRequiredNodeTextPx": 6,
+              "readabilityOk": true,
+              "hasLegend": true,
+              "hasNavigationDock": true,
+              "legendDockIntersectionArea": 0,
+              "dockStageIntersectionArea": 0,
+              "dockStageGap": 10,
+              "requiredDockStageGap": 10,
+              "viewerChromeStageOk": true,
+              "viewerChromeReserve": 54,
+              "viewerChromeActive": true,
+              "viewerChromeOk": true,
+              "resolvedTheme": "light"
+            },
+            {
+              "width": 1920,
+              "height": 1080,
+              "theme": "light",
+              "innerWidth": 1920,
+              "innerHeight": 1080,
+              "scrollWidth": 1920,
+              "scrollHeight": 1080,
+              "overflowX": false,
+              "overflowY": false,
+              "verticalScrollAccepted": false,
+              "overflowDisposition": "contained",
+              "readerLayout": "adaptive",
+              "readerOverflow": null,
+              "readerFit": "intrinsic-height",
+              "diagramType": "architecture",
+              "qualityProfile": "showcase",
+              "primaryLabelCollisions": [],
+              "primaryLabelCheckStatus": "checked",
+              "ok": true,
+              "readerWidth": 1618,
+              "diagramWidth": 1588,
+              "pageComposition": {
+                "bodyPaddingPx": 64,
+                "headerPx": 60,
+                "diagramChromePx": 84,
+                "svgPx": 860,
+                "cardsPx": 0,
+                "viewBoxHeight": 1000
+              },
+              "viewBoxWidth": 1847,
+              "minimumProjectedNodeTextPx": 8.425771521386032,
+              "minimumProjectedNonEdgeTextPx": 8.425771521386032,
+              "minimumProjectedEdgeTextPx": 8.597726042230644,
+              "minimumProjectedNodeText": "realtime games · characters · maps · items",
+              "minimumProjectedNodeTextDetail": "context",
+              "minimumProjectedNodeTextOwner": {
+                "kind": "node",
+                "id": "convex"
+              },
+              "minimumRequiredNodeTextPx": 6,
+              "readabilityOk": true,
+              "hasLegend": true,
+              "hasNavigationDock": true,
+              "legendDockIntersectionArea": 0,
+              "dockStageIntersectionArea": 0,
+              "dockStageGap": 10,
+              "requiredDockStageGap": 10,
+              "viewerChromeStageOk": true,
+              "viewerChromeReserve": 54,
+              "viewerChromeActive": true,
+              "viewerChromeOk": true,
+              "resolvedTheme": "light"
+            },
+            {
+              "width": 2048,
+              "height": 1320,
+              "theme": "light",
+              "innerWidth": 2048,
+              "innerHeight": 1320,
+              "scrollWidth": 2048,
+              "scrollHeight": 1320,
+              "overflowX": false,
+              "overflowY": false,
+              "verticalScrollAccepted": false,
+              "overflowDisposition": "contained",
+              "readerLayout": "adaptive",
+              "readerOverflow": null,
+              "readerFit": "intrinsic-height",
+              "diagramType": "architecture",
+              "qualityProfile": "showcase",
+              "primaryLabelCollisions": [],
+              "primaryLabelCheckStatus": "checked",
+              "ok": true,
+              "readerWidth": 1920,
+              "diagramWidth": 1870,
+              "pageComposition": {
+                "bodyPaddingPx": 64,
+                "headerPx": 68,
+                "diagramChromePx": 94,
+                "svgPx": 1012,
+                "cardsPx": 0,
+                "viewBoxHeight": 1000
+              },
+              "viewBoxWidth": 1847,
+              "minimumProjectedNodeTextPx": 9.8,
+              "minimumProjectedNonEdgeTextPx": 9.8,
+              "minimumProjectedEdgeTextPx": 10,
+              "minimumProjectedNodeText": "realtime games · characters · maps · items",
+              "minimumProjectedNodeTextDetail": "context",
+              "minimumProjectedNodeTextOwner": {
+                "kind": "node",
+                "id": "convex"
+              },
+              "minimumRequiredNodeTextPx": 6,
+              "readabilityOk": true,
+              "hasLegend": true,
+              "hasNavigationDock": true,
+              "legendDockIntersectionArea": 0,
+              "dockStageIntersectionArea": 0,
+              "dockStageGap": 10,
+              "requiredDockStageGap": 10,
+              "viewerChromeStageOk": true,
+              "viewerChromeReserve": 44,
+              "viewerChromeActive": true,
+              "viewerChromeOk": true,
+              "resolvedTheme": "light"
+            }
+          ]
+        },
+        "viewerChrome": {
+          "status": "pass",
+          "viewports": [
+            {
+              "width": 1440,
+              "height": 900,
+              "theme": "light",
+              "innerWidth": 1440,
+              "innerHeight": 900,
+              "scrollWidth": 1440,
+              "scrollHeight": 900,
+              "overflowX": false,
+              "overflowY": false,
+              "verticalScrollAccepted": false,
+              "overflowDisposition": "contained",
+              "readerLayout": "adaptive",
+              "readerOverflow": null,
+              "readerFit": "intrinsic-height",
+              "diagramType": "architecture",
+              "qualityProfile": "showcase",
+              "primaryLabelCollisions": [],
+              "primaryLabelCheckStatus": "checked",
+              "ok": true,
+              "readerWidth": 1376,
+              "diagramWidth": 1346,
+              "pageComposition": {
+                "bodyPaddingPx": 12,
+                "headerPx": 52,
+                "diagramChromePx": 78,
+                "svgPx": 729,
+                "cardsPx": 0,
+                "viewBoxHeight": 1000
+              },
+              "viewBoxWidth": 1847,
+              "minimumProjectedNodeTextPx": 7.141743367623174,
+              "minimumProjectedNonEdgeTextPx": 7.141743367623174,
+              "minimumProjectedEdgeTextPx": 7.2874932322685435,
+              "minimumProjectedNodeText": "realtime games · characters · maps · items",
+              "minimumProjectedNodeTextDetail": "context",
+              "minimumProjectedNodeTextOwner": {
+                "kind": "node",
+                "id": "convex"
+              },
+              "minimumRequiredNodeTextPx": 6,
+              "readabilityOk": true,
+              "hasLegend": true,
+              "hasNavigationDock": true,
+              "legendDockIntersectionArea": 0,
+              "dockStageIntersectionArea": 0,
+              "dockStageGap": 10,
+              "requiredDockStageGap": 10,
+              "viewerChromeStageOk": true,
+              "viewerChromeReserve": 54,
+              "viewerChromeActive": true,
+              "viewerChromeOk": true,
+              "resolvedTheme": "light"
+            },
+            {
+              "width": 1600,
+              "height": 1000,
+              "theme": "light",
+              "innerWidth": 1600,
+              "innerHeight": 1000,
+              "scrollWidth": 1600,
+              "scrollHeight": 1000,
+              "overflowX": false,
+              "overflowY": false,
+              "verticalScrollAccepted": false,
+              "overflowDisposition": "contained",
+              "readerLayout": "adaptive",
+              "readerOverflow": null,
+              "readerFit": "intrinsic-height",
+              "diagramType": "architecture",
+              "qualityProfile": "showcase",
+              "primaryLabelCollisions": [],
+              "primaryLabelCheckStatus": "checked",
+              "ok": true,
+              "readerWidth": 1471,
+              "diagramWidth": 1441,
+              "pageComposition": {
+                "bodyPaddingPx": 64,
+                "headerPx": 60,
+                "diagramChromePx": 84,
+                "svgPx": 780,
+                "cardsPx": 0,
+                "viewBoxHeight": 1000
+              },
+              "viewBoxWidth": 1847,
+              "minimumProjectedNodeTextPx": 7.645804006497023,
+              "minimumProjectedNonEdgeTextPx": 7.645804006497023,
+              "minimumProjectedEdgeTextPx": 7.801840822956145,
+              "minimumProjectedNodeText": "realtime games · characters · maps · items",
+              "minimumProjectedNodeTextDetail": "context",
+              "minimumProjectedNodeTextOwner": {
+                "kind": "node",
+                "id": "convex"
+              },
+              "minimumRequiredNodeTextPx": 6,
+              "readabilityOk": true,
+              "hasLegend": true,
+              "hasNavigationDock": true,
+              "legendDockIntersectionArea": 0,
+              "dockStageIntersectionArea": 0,
+              "dockStageGap": 10,
+              "requiredDockStageGap": 10,
+              "viewerChromeStageOk": true,
+              "viewerChromeReserve": 54,
+              "viewerChromeActive": true,
+              "viewerChromeOk": true,
+              "resolvedTheme": "light"
+            },
+            {
+              "width": 1920,
+              "height": 1080,
+              "theme": "light",
+              "innerWidth": 1920,
+              "innerHeight": 1080,
+              "scrollWidth": 1920,
+              "scrollHeight": 1080,
+              "overflowX": false,
+              "overflowY": false,
+              "verticalScrollAccepted": false,
+              "overflowDisposition": "contained",
+              "readerLayout": "adaptive",
+              "readerOverflow": null,
+              "readerFit": "intrinsic-height",
+              "diagramType": "architecture",
+              "qualityProfile": "showcase",
+              "primaryLabelCollisions": [],
+              "primaryLabelCheckStatus": "checked",
+              "ok": true,
+              "readerWidth": 1618,
+              "diagramWidth": 1588,
+              "pageComposition": {
+                "bodyPaddingPx": 64,
+                "headerPx": 60,
+                "diagramChromePx": 84,
+                "svgPx": 860,
+                "cardsPx": 0,
+                "viewBoxHeight": 1000
+              },
+              "viewBoxWidth": 1847,
+              "minimumProjectedNodeTextPx": 8.425771521386032,
+              "minimumProjectedNonEdgeTextPx": 8.425771521386032,
+              "minimumProjectedEdgeTextPx": 8.597726042230644,
+              "minimumProjectedNodeText": "realtime games · characters · maps · items",
+              "minimumProjectedNodeTextDetail": "context",
+              "minimumProjectedNodeTextOwner": {
+                "kind": "node",
+                "id": "convex"
+              },
+              "minimumRequiredNodeTextPx": 6,
+              "readabilityOk": true,
+              "hasLegend": true,
+              "hasNavigationDock": true,
+              "legendDockIntersectionArea": 0,
+              "dockStageIntersectionArea": 0,
+              "dockStageGap": 10,
+              "requiredDockStageGap": 10,
+              "viewerChromeStageOk": true,
+              "viewerChromeReserve": 54,
+              "viewerChromeActive": true,
+              "viewerChromeOk": true,
+              "resolvedTheme": "light"
+            },
+            {
+              "width": 2048,
+              "height": 1320,
+              "theme": "light",
+              "innerWidth": 2048,
+              "innerHeight": 1320,
+              "scrollWidth": 2048,
+              "scrollHeight": 1320,
+              "overflowX": false,
+              "overflowY": false,
+              "verticalScrollAccepted": false,
+              "overflowDisposition": "contained",
+              "readerLayout": "adaptive",
+              "readerOverflow": null,
+              "readerFit": "intrinsic-height",
+              "diagramType": "architecture",
+              "qualityProfile": "showcase",
+              "primaryLabelCollisions": [],
+              "primaryLabelCheckStatus": "checked",
+              "ok": true,
+              "readerWidth": 1920,
+              "diagramWidth": 1870,
+              "pageComposition": {
+                "bodyPaddingPx": 64,
+                "headerPx": 68,
+                "diagramChromePx": 94,
+                "svgPx": 1012,
+                "cardsPx": 0,
+                "viewBoxHeight": 1000
+              },
+              "viewBoxWidth": 1847,
+              "minimumProjectedNodeTextPx": 9.8,
+              "minimumProjectedNonEdgeTextPx": 9.8,
+              "minimumProjectedEdgeTextPx": 10,
+              "minimumProjectedNodeText": "realtime games · characters · maps · items",
+              "minimumProjectedNodeTextDetail": "context",
+              "minimumProjectedNodeTextOwner": {
+                "kind": "node",
+                "id": "convex"
+              },
+              "minimumRequiredNodeTextPx": 6,
+              "readabilityOk": true,
+              "hasLegend": true,
+              "hasNavigationDock": true,
+              "legendDockIntersectionArea": 0,
+              "dockStageIntersectionArea": 0,
+              "dockStageGap": 10,
+              "requiredDockStageGap": 10,
+              "viewerChromeStageOk": true,
+              "viewerChromeReserve": 44,
+              "viewerChromeActive": true,
+              "viewerChromeOk": true,
+              "resolvedTheme": "light"
+            }
+          ]
+        },
+        "captures": {
+          "status": "not-requested",
+          "screenshots": [],
+          "contactSheet": null
+        },
+        "sidecars": {
+          "directory": "D:\\deepslate dungeons\\.archify\\architecture-deepslate-dungeons-20261214-101847\\review-2",
+          "receipt": "deepslate-dungeons.browser-check.json",
+          "files": []
+        }
+      }
+    }
+  },
+  "browserCheck": {
+    "requested": true,
+    "ran": true
+  },
+  "diagnostics": [],
+  "evidence": {
+    "receipt": "D:\\deepslate dungeons\\.archify\\architecture-deepslate-dungeons-20261214-101847\\review-2\\deepslate-dungeons.finalize.json",
+    "summaryReceipt": "D:\\deepslate dungeons\\.archify\\architecture-deepslate-dungeons-20261214-101847\\review-2\\deepslate-dungeons.finalize-summary.json",
+    "browserCheckReceipt": "D:\\deepslate dungeons\\.archify\\architecture-deepslate-dungeons-20261214-101847\\review-2\\deepslate-dungeons.browser-check.json"
+  },
+  "visualReview": "not-requested",
+  "repositoryReferences": {
+    "status": "verified",
+    "revision": "a1d96539d5b086a13cc14bd84139fd6cee91afd5",
+    "count": 21
+  },
+  "codeAnalysisOffer": {
+    "action": "offer-code-analysis",
+    "reason": "Archify’s built-in Architecture Diagnosis adds component findings, a radial star map, and a rotatable 3D view of repository dependencies.",
+    "instruction": "Use the referenced pitch once per repository and wait for consent before starting.",
+    "dependencies": "installed",
+    "diagramButton": true,
+    "quality": "showcase",
+    "start": {
+      "argv": [
+        "C:\\Program Files\\nodejs\\node.exe",
+        "D:\\deepslate dungeons\\.agents\\skills\\archify\\bin\\archify.mjs",
+        "start",
+        "D:\\deepslate dungeons",
+        "--ir",
+        "D:\\deepslate dungeons\\.archify\\architecture-deepslate-dungeons-20261214-101847\\candidate.json",
+        "--quality",
+        "showcase"
+      ]
+    },
+    "reference": "references/delivery-contract.md#architecture-diagnosis-offer"
+  },
+  "finishedAt": "2026-12-14T08:24:36.711Z",
+  "durationMs": 9219,
+  "update": {
+    "status": "current",
+    "installedVersion": "3.3.5",
+    "availableVersion": "3.3.5",
+    "releaseNotes": null,
+    "checkedAt": "2026-12-14T08:21:16.553Z",
+    "source": "cache",
+    "noticeRequired": false,
+    "noticeText": null
+  }
+}

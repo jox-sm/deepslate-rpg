@@ -43,3 +43,7 @@ next-env.d.ts
 
 # clerk configuration (can include secrets)
 /.clerk/
+
+# Graphify's rebuildable AST cache and date-stamped recovery copies
+/graphify-out/cache/ast/
+/graphify-out/20??-??-??/

@@ -45,12 +45,13 @@ Phase 2: Queue Enqueue (synchronous, fast)
 Phase 3: Queue Drain → DB Insert (async, triggered)
 ├─ Drain is triggered by:
 │   ├─ POST /api/push/pushGames calls processGamesQueue() + drainGames() inline
+│   ├─ POST /api/push and POST /api/push/pushGames wake the on-demand worker pool
 │   ├─ GET /api/games calls maybeTriggerDrain() → self GET /api/drain
 │   └─ explicit GET /api/drain?target=games|likes
 ├─ processGamesQueue()  → MongoDB Game.insertMany()         (lib/GamesInsert.ts:15)
 ├─ drainGames()         → insertGamesBatch() into Neon PG  (utilities/pull.ts:37)
 ├─ drainLikes()         → updateGamesLikesBatch() into Neon PG (utilities/pull.ts:20)
-└─ (No separate OS-level worker process; draining runs inside the request that triggers it)
+└─ (Workers run in-process on demand; there is no separate OS-level worker process)
 
 Phase 4: Cache Warm-up
 ├─ warmUpCache() loads top WARMUP_LIMIT (100) games from PG
@@ -88,10 +89,12 @@ Pagination is **offset/limit** (not cursor tokens), driven by `page`/`limit` que
 6. If offset < cachedCount:
      ├─ redis.mget("game:<id>") for the page slice        route.ts:84
      ├─ parse + mergePendingLikesBatch(filtered)          route.ts:96
+     ├─ attachTinyPreviews()                               utilities/tinyPreview.ts
      └─ return { source: "redis" }
 7. Else (fallback): skip = offset - cachedCount
      ├─ retry(() => getGamesPaginated(limit, skip))       PG: SELECT … ORDER BY created_at DESC
      ├─ mergePendingLikesBatch(games)                     route.ts:110
+     ├─ attachTinyPreviews()                               utilities/tinyPreview.ts
      └─ return { source: "postgresql" }
 ```
 
@@ -193,7 +196,7 @@ A second, more explicit creation path that writes to MongoDB *and* Neon in one r
 > stores — `pushGames` does the neon drain, but the neon *enqueue* for games happens via
 > `/api/push type:"game"` or some other producer.
 
-### GET /api/drain (Trigger queue drain) — `app/api/drain/route.ts`
+### GET /api/drain (Direct queue drain) — `app/api/drain/route.ts`
 
 Throttled drain worker entrypoint (no separate process — runs in-request):
 
@@ -207,11 +210,23 @@ shouldDrainGames  = force || target==="games" || now-lastGamesDrain >= 1_000
 returns { skipped, nextLikesDrainIn, nextGamesDrainIn, likes?, games? }
 ```
 
-### POST /api/convertUrl (Image upload) — `app/api/convertUrl/*`
+### On-demand worker pool — `app/api/workers/route.ts`
+
+`GET /api/workers` returns pool status. `POST /api/workers` wakes the in-process
+pool; successful enqueue routes also call `wakeWorkers()`. The pool runs five
+ticks: Mongo games, Neon games, Neon likes, fetch batches, and cache warm-up.
+Busy work extends the idle deadline; the pool stops after 20 seconds by default
+(`WORKER_IDLE_TIMEOUT_MS`). `instrumentation.ts` does not start workers at boot.
+
+### POST /api/convertUrl (Cover image upload) — `app/api/convertUrl/route.ts`
 
 Converts inbound image to webp and uploads to Supabase Storage using a Clerk-issued
-Supabase JWT (`auth().getToken({ template: 'supabase' })`). Returns the public URL.
-Idempotency for repeats is best-effort via the same `withIdempotency` pattern.
+Supabase JWT (`auth().getToken({ template: 'supabase' })`). It returns the full-size
+`url` and an optional `tiny_url`. The tiny WebP is stored alongside the original
+under a `tiny/` path, targets about 10 KB, and its URL is cached in Redis for 30 days.
+The create form carries it as `tiny_image`; Neon stores the durable value, with the
+Redis URL lookup used as the fast path when listing cards. Tiny-preview failures do
+not fail the full-size upload. Idempotency for repeats uses `withIdempotency`.
 
 ### AI server proxying (IMPLEMENTED)
 
@@ -394,9 +409,10 @@ NEW → JWT_VALIDATED → RATE_CHECKED → CACHE_CHECK
   `drainGames`, and `/api/push` code do **not** write Convex records. No `convex/` write
   exists in the game creation flow. (Real-time Convex may exist elsewhere, but it is not
   part of the documented game lifecycle.)
-- **The queue is drained in-request, not by a standalone worker.** `drain` is triggered
-  by `/api/drain` (self-called from list reads and explicitly from `pushGames`), not by a
-  separate continuously-running process.
+- **Queues have direct and on-demand drains.** Routes can drain work inline or via
+  `/api/drain`; enqueue routes also wake the in-process worker pool. Workers do not
+  start at server boot and stop after the idle window, so there is no separate
+  continuously-running worker process.
 - **Redis is Upstash REST, not ioredis TCP.** `lib/queue.ts` uses `@upstash/redis`.
 - **The GamePage hotness cache, the batch-fetch pipeline, and the likes store are
   IMPLEMENTED** (see sections above). The hotness cache is consumed by

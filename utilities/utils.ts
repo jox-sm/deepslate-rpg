@@ -20,8 +20,7 @@ export function prepareGameCards(cards: CardProps[]): GameCardProps[] {
   return cards.map(prepareGameCard);
 }
 
-export async function fetchGamesFromApi(offset: number): Promise<CardProps[]> {
-  const limit = 6;
+export async function fetchGamesFromApi(offset: number, limit = 6): Promise<CardProps[]> {
   const page = Math.floor(offset / limit) + 1;
 
   const result = await tryOrError(async () => {
@@ -44,6 +43,7 @@ export async function fetchGamesFromApi(offset: number): Promise<CardProps[]> {
       likes_count: game.likes_count ?? 0,
       tags: game.tags || [],
       image: game.image || '/images/project.jpg',
+      tiny_image: game.tiny_image ?? undefined,
     }));
   }, { context: "utils.fetchGamesFromApi" });
 

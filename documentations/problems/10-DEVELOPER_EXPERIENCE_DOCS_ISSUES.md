@@ -1,5 +1,9 @@
 # Developer Experience & Documentation Issues
 
+> Historical audit snapshot. The test-infrastructure finding below has been superseded:
+> the project now has Vitest configuration, an `npm test` script, and test files. Recheck
+> other findings against the current source before treating them as open issues.
+
 ### Missing `AGENTS.md` at Project Root (Broken AI Agent Reference)
 **Severity:** HIGH
 **Category:** Config
@@ -13,30 +17,31 @@
 ### Missing `.env.example` Blocks Onboarding
 **Severity:** HIGH
 **Category:** Onboarding
-**Location:** `README.md:62`
-**Description:** The README quick-start instructs `cp .env.example .env.local`, but no `.env.example` file exists in the project. Furthermore, the `.gitignore` uses the pattern `.env*` (line 14), which would ignore `.env.example` even if it were created, because the glob matches any file starting with `.env`.
-**Impact:** New developers cannot set up the project without manually reverse-engineering required env vars from the README table (lines 430-456) or source code. This is the first action in the quick start — a blocking failure.
-**Suggested Fix:** Create `.env.example` with documented placeholder values. Change `.gitignore` pattern from `.env*` to `/.env` and `/.env.local` to allow `.env.example` to be tracked in git.
+**Location:** `README.md` → Environment variables / Quick start
+**Description:** The repository still has no `.env.example`. The current README tells developers to create `.env.local` from its environment-variable section, so there is no broken `cp .env.example` command. The `.gitignore` pattern `.env*` would ignore `.env.example` unless it is explicitly unignored.
+**Impact:** Setup values must be copied from the README or inferred from the source; this is a documentation convenience gap, not a broken quick-start command.
+**Suggested Fix:** If adding an example file, add a `!.env.example` exception to `.gitignore` and keep every value secret-free.
 
 ---
 
-### Zero Project-Level Tests & No Test Framework Config
-**Severity:** HIGH
+### Test Coverage Has Not Been Re-audited
+**Severity:** MEDIUM
 **Category:** Tooling
-**Location:** `package.json:5-10` (scripts) / project root
-**Description:** The project has no test configuration files (no `vitest.config.ts`, `jest.config.ts`), no test script in `package.json`, and zero test files outside `node_modules`. Despite having a `deploymentChecks` skill and Convex testing guidelines (referencing `convex-test` + `vitest`), no testing infrastructure has been set up. The `package.json` `scripts` block has only `dev`, `build`, `start`, and `lint` — no `test` entry.
-**Impact:** No regression safety net. Each of the 45 documented issues lacks automated verification. Manual testing is the only option, which doesn't scale. New contributors have no confidence their changes don't break existing functionality.
-**Suggested Fix:** Set up vitest + `convex-test` (as recommended by `convex/_generated/ai/guidelines.md:313`). Add `"test": "vitest"` to `package.json` scripts. Create test files for core utilities (`lib/retry.ts`, `lib/jwt-validate.ts`, `utilities/errorHandler.ts`). Add test infrastructure to CI.
+**Location:** `vitest.config.ts`, `package.json` test script, and `*.test.ts(x)` files
+**Description:** The earlier zero-test finding is no longer accurate. The repository now has Vitest configured and a test suite, including tests for API routes, components, utilities, and workers. This audit does not measure current coverage or test results.
+**Impact:** Coverage gaps may remain, but this report does not identify them from current evidence.
+**Suggested Fix:** Run `npm test` and review coverage before making claims about current regression protection. Add tests for behavior that remains uncovered.
 
 ---
 
 ### Broken Documentation Link to `architicture/architecture.md`
 **Severity:** MEDIUM
 **Category:** Documentation
-**Location:** `README.md:523`
-**Description:** The README's reference section links to `architicture/architecture.md` as an "Architecture overview" reference. However, the `architicture/` directory does not exist and the file does not exist. A glob search for `**/architicture/**` returns no results. This path is also listed in the `documentations/README.md:225` as a related file.
-**Impact:** Developers clicking the link get a 404, eroding trust in the documentation. The architecture overview — a critical reference for onboarding — is unreachable.
-**Suggested Fix:** Either create the file at the referenced path with actual architecture documentation, or remove/update the link in both `README.md:523` and `documentations/README.md:225` to point to the existing `documentations/documentations/01-ARCHITECTURE.md`.
+**Location:** README and documentation index
+**Status:** RESOLVED (2027-01-01)
+**Description:** The old `architicture/architecture.md` path no longer appears in the README or documentation index. The maintained architecture reference is `documentations/documentations/01-ARCHITECTURE.md`.
+**Impact:** None from the obsolete path; the canonical architecture document is indexed.
+**Resolution:** Removed the stale reference and pointed project documentation to the maintained architecture file.
 
 ---
 

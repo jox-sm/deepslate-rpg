@@ -3,8 +3,14 @@ import CardsGridWrapper from '@/components/adventures/cards/cards-grid-wrapper';
 import { FittedImage } from "@/components/shared/FittedImage";
 import { Button } from "@/ui/primitives/button";
 import { HeroEntrance, HeroEntranceItem, Magnetic } from "@/ui/primitives/motion";
+import { getRandomHeroImage } from "@/lib/hero-image";
+
+// Pick a fresh cover on each request instead of freezing one at build time.
+export const dynamic = "force-dynamic";
 
 export default function Page() {
+  const hero = getRandomHeroImage();
+
   return (
     <div className="container-page pb-16">
       {/* Hero — split, left-aligned, fits first viewport */}
@@ -35,9 +41,11 @@ export default function Page() {
         </HeroEntrance>
         <div className="dungeon-card overflow-hidden">
           <FittedImage
-            src="/images/project.jpg"
-            alt="A torch-lit dungeon gate"
+            src={hero.src}
+            tinyImageUrl={hero.tinyImageUrl}
+            alt="A delve forged by the community"
             aspectRatio="16/10"
+            sizes="(max-width: 768px) 100vw, 50vw"
             priority
             showOverlay
           />

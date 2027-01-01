@@ -15,6 +15,7 @@ export default function ProfileCard({
   description,
   tags,
   likes_count,
+  tiny_image,
 }: CardProps) {
   const router = useRouter();
   const { setPreload } = useGamePreloadStore();
@@ -47,8 +48,10 @@ export default function ProfileCard({
           src={image}
           alt={name}
           aspectRatio="16/10"
+          sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
           className="transition-transform duration-500 ease-ember group-hover:scale-[1.03]"
           showOverlay
+          tinyImageUrl={tiny_image ?? undefined}
         />
         <span className="absolute left-3 top-3 rounded-full border border-border bg-bg-base/85 px-2.5 py-1 text-[11px] font-medium text-text-secondary backdrop-blur">
           Delve

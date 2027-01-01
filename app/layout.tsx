@@ -5,6 +5,7 @@ import { ClerkProvider } from "@clerk/nextjs";
 import { ConvexClientProvider } from "@/app/convex-client-provider";
 import AuthGate from "@/app/auth-gate";
 import Sbar from "@/components/background/sidebar/sidebar";
+import { Toaster } from "@/ui/notifications";
 
 const cormorant = Cormorant_Garamond({
   subsets: ["latin"],
@@ -37,6 +38,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
                   {children}
                 </main>
               </div>
+              <Toaster />
             </AuthGate>
           </ConvexClientProvider>
         </body>

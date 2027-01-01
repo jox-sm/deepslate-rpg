@@ -1,8 +1,9 @@
 import * as React from "react"
-import type { ToastActionElement } from "@/ui/primitives/toast"
+import { toast as sonnerToast } from "sonner"
 
-const TOAST_LIMIT = 5
-const TOAST_REMOVE_DELAY = 5000
+// Sonner-backed shim preserving the previous toast API (see git history for
+// the hand-rolled Radix implementation this replaced).
+const DEFAULT_DURATION = 5000
 
 type ToastVariant = "default" | "success" | "error" | "warning"
 
@@ -10,154 +11,79 @@ interface ToasterToast {
   id: string
   title?: React.ReactNode
   description?: React.ReactNode
-  action?: ToastActionElement
   variant?: ToastVariant
-  open?: boolean
-  onOpenChange?: (open: boolean) => void
   duration?: number
-}
-
-let count = 0
-
-function genId() {
-  count = (count + 1) % Number.MAX_SAFE_INTEGER
-  return count.toString()
-}
-
-type Action =
-  | {
-      type: "ADD_TOAST"
-      toast: ToasterToast
-    }
-  | {
-      type: "UPDATE_TOAST"
-      toast: Partial<ToasterToast>
-    }
-  | {
-      type: "DISMISS_TOAST"
-      toastId?: ToasterToast["id"]
-    }
-  | {
-      type: "REMOVE_TOAST"
-      toastId?: ToasterToast["id"]
-    }
-
-interface State {
-  toasts: ToasterToast[]
-}
-
-const toastTimeouts = new Map<string, ReturnType<typeof setTimeout>>()
-
-function addToRemoveQueue(toastId: string) {
-  if (toastTimeouts.has(toastId)) return
-
-  const timeout = setTimeout(() => {
-    toastTimeouts.delete(toastId)
-    dispatch({ type: "REMOVE_TOAST", toastId })
-  }, TOAST_REMOVE_DELAY)
-
-  toastTimeouts.set(toastId, timeout)
-}
-
-function reducer(state: State, action: Action): State {
-  switch (action.type) {
-    case "ADD_TOAST":
-      return {
-        ...state,
-        toasts: [action.toast, ...state.toasts].slice(0, TOAST_LIMIT),
-      }
-
-    case "UPDATE_TOAST":
-      return {
-        ...state,
-        toasts: state.toasts.map((t) =>
-          t.id === action.toast.id ? { ...t, ...action.toast } : t
-        ),
-      }
-
-    case "DISMISS_TOAST": {
-      const { toastId } = action
-      if (toastId) {
-        addToRemoveQueue(toastId)
-      } else {
-        state.toasts.forEach((t) => addToRemoveQueue(t.id))
-      }
-      return {
-        ...state,
-        toasts: state.toasts.map((t) =>
-          t.id === toastId || toastId === undefined
-            ? { ...t, open: false }
-            : t
-        ),
-      }
-    }
-
-    case "REMOVE_TOAST":
-      if (action.toastId === undefined) {
-        return { ...state, toasts: [] }
-      }
-      return {
-        ...state,
-        toasts: state.toasts.filter((t) => t.id !== action.toastId),
-      }
-  }
-}
-
-const listeners: Array<(state: State) => void> = []
-let memoryState: State = { toasts: [] }
-
-function dispatch(action: Action) {
-  memoryState = reducer(memoryState, action)
-  listeners.forEach((listener) => listener(memoryState))
 }
 
 interface ToastOptions {
   title?: React.ReactNode
   description?: React.ReactNode
-  action?: ToastActionElement
+  action?: React.ReactNode
   variant?: ToastVariant
   duration?: number
 }
 
-function toast(opts: ToastOptions) {
-  const id = genId()
+interface ToastHandle {
+  id: string
+  dismiss: () => void
+  update: (props: Partial<ToastOptions>) => void
+}
 
-  dispatch({
-    type: "ADD_TOAST",
-    toast: {
-      ...opts,
-      id,
-      open: true,
-      onOpenChange: (open) => {
-        if (!open) dispatch({ type: "DISMISS_TOAST", toastId: id })
-      },
-    },
-  })
+// The error utilities also run on the server (API routes), where sonner has
+// no renderer; those calls were visual no-ops before and stay no-ops.
+function onServer() {
+  return typeof window === "undefined"
+}
 
+function fire(opts: ToastOptions, existingId?: string | number): ToastHandle {
+  if (onServer()) {
+    return { id: String(existingId ?? "server"), dismiss: () => {}, update: () => {} }
+  }
+
+  const options: Parameters<typeof sonnerToast>[1] = {
+    id: existingId,
+    description: opts.description,
+    duration: opts.duration ?? DEFAULT_DURATION,
+    action: opts.action,
+  }
+
+  const message = opts.title ?? ""
+  let id: string | number
+  switch (opts.variant) {
+    case "success":
+      id = sonnerToast.success(message, options)
+      break
+    case "error":
+      id = sonnerToast.error(message, options)
+      break
+    case "warning":
+      id = sonnerToast.warning(message, options)
+      break
+    default:
+      id = sonnerToast(message, options)
+  }
+
+  const toastId = existingId ?? id
   return {
-    id,
-    dismiss: () => dispatch({ type: "DISMISS_TOAST", toastId: id }),
-    update: (props: Partial<ToastOptions>) =>
-      dispatch({ type: "UPDATE_TOAST", toast: { ...props, id } }),
+    id: String(toastId),
+    dismiss: () => sonnerToast.dismiss(toastId),
+    update: (props) => {
+      fire({ ...opts, ...props }, toastId)
+    },
   }
 }
 
+function toast(opts: ToastOptions): ToastHandle {
+  return fire(opts)
+}
+
 function useToast() {
-  const [state, setState] = React.useState<State>(memoryState)
-
-  React.useEffect(() => {
-    listeners.push(setState)
-    return () => {
-      const index = listeners.indexOf(setState)
-      if (index > -1) listeners.splice(index, 1)
-    }
-  }, [])
-
   return {
-    ...state,
+    // Sonner owns rendering/state; kept for API compatibility with callers
+    // that read `toasts` from the previous implementation.
+    toasts: [] as ToasterToast[],
     toast,
-    dismiss: (toastId?: string) =>
-      dispatch({ type: "DISMISS_TOAST", toastId }),
+    dismiss: (toastId?: string) => sonnerToast.dismiss(toastId),
   }
 }
 

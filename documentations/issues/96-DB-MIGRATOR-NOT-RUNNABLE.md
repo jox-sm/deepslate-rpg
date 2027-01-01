@@ -32,6 +32,8 @@ CREATE TABLE IF NOT EXISTS games (
   updated_at TIMESTAMP WITH TIME ZONE DEFAULT NOW()
 );
 
+ALTER TABLE games ADD COLUMN IF NOT EXISTS tiny_image TEXT;
+
 CREATE INDEX IF NOT EXISTS idx_games_tags ON games USING GIN (tags);
 CREATE INDEX IF NOT EXISTS idx_games_name ON games USING GIN (name);
 ```

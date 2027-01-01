@@ -1,1 +1,20 @@
 graphify-out/** linguist-generated=true
+
+# Keep JavaScript tooling and config files out of GitHub's language breakdown.
+*.js linguist-detectable=false
+*.jsx linguist-detectable=false
+*.mjs linguist-detectable=false
+*.cjs linguist-detectable=false
+
+# Generated and bundled tooling are not application source.
+convex/_generated/** linguist-generated=true
+.agents/skills/** linguist-vendored=true
+.claude/skills/** linguist-vendored=true
+.opencode/plugins/** linguist-vendored=true
+
+# Exclude first-party project documentation from GitHub's source-language stats.
+/*.md linguist-documentation=true
+/documentations/**/*.md linguist-documentation=true
+/legacy-documentations/**/*.md linguist-documentation=true
+/review.d/**/*.md linguist-documentation=true
+/convex/_generated/ai/**/*.md linguist-documentation=true

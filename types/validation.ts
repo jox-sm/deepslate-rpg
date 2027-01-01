@@ -14,6 +14,7 @@ export const cardPropsSchema = z.object({
   likes_count: z.number().int().min(0),
   tags: z.array(z.string().max(50)).max(20),
   image: z.string(),
+  tiny_image: z.string().nullish(),
 });
 export type CardProps = z.infer<typeof cardPropsSchema>;
 
@@ -35,6 +36,7 @@ export const apiGameResponseSchema = z.object({
   name: z.string(),
   description: z.string(),
   image: z.string().optional(),
+  tiny_image: z.string().nullish(),
   tags: z.array(z.string()).optional(),
   status: z.string().optional(),
   createdAt: z.string().optional(),
@@ -147,6 +149,7 @@ export const pushGameDataSchema = z.object({
   // Either a remote URL or a bundled path such as "/images/project.jpg"
   // (used as the placeholder cover when no image was uploaded).
   image: z.union([z.string().url(), z.string().regex(/^\/[^\s]*$/)]).optional(),
+  tiny_image: z.string().nullish(),
   tags: z.array(z.string().max(50)).max(10),
   likes_count: z.number().int().min(0).optional(),
   created_at: z.string().datetime(),

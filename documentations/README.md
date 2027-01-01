@@ -1,6 +1,13 @@
 # Documentation Index
 
-## Recent additions (2026-11)
+## Recent implementation notes
+
+- **On-demand worker pool** — queue writes wake five in-process ticks for Mongo games,
+  Neon games, likes, fetch batches, and cache warm-up. The pool stops after 20 seconds
+  without work; it is not started during server boot. See `documentations/03-DATA_FLOW.md`.
+- **Tiny cover previews** — `/api/convertUrl` returns a full image URL and optional
+  `tiny_url`; the tiny WebP URL is cached in Redis and stored in `games.tiny_image`.
+  Cards show the small image while the full image loads.
 
 - **Play save vault** — saves moved from localStorage to an in-memory zustand vault
   (`stores/game-saves.ts`) + `lib/saveFile.ts`: the PlayScreen **Save** button
@@ -20,7 +27,7 @@
 
 ## Overview
 
-This folder contains comprehensive documentation for the Deepslate Dungeons RPG project, organized into three sections:
+This folder contains implementation guides, architecture references, feature notes, issue records, and audit reports for Deepslate Dungeons.
 
 ### 📋 Documentations/
 How everything is connected and works together.
@@ -88,7 +95,7 @@ Step-by-step implementation guides and how-to documentation.
 ---
 
 ### 🔒 Problems/
-Security vulnerabilities, performance, and architecture/code-quality known issues (10 reports, `01`–`10`). Status fields reflect the current codebase (2026-08-17) and are refreshed periodically.
+Security vulnerabilities, performance, and architecture/code-quality audit reports (10 files, `01`–`10`). These are dated snapshots; check current source and each report's status before treating a finding as open. The developer-experience report now notes the newer Vitest setup.
 
 - **01-SECURITY_VULNERABILITIES.md** - Security assessment (critical/high/medium/low matrix, risk summary, action items)
 - **02-KNOWN_ISSUES.md** - Performance + data-integrity issues (N+1, cache stampede, dual-DB sync, race conditions)
@@ -124,7 +131,7 @@ Example:
 - "How do I create an API route?" → 02-API_IMPLEMENTATION.md
 - "How do I handle errors?" → 02-API_IMPLEMENTATION.md (Error Handling section)
 - "How do I use the hybrid CSS Modules + Tailwind pattern?" → 04-UI_DESIGN_SYSTEM.md (CSS Modules + cn() Pattern)
-- "How do I add a new toast notification?" → 04-UI_DESIGN_SYSTEM.md (Toast System)
+- "How do I add a new toast notification?" → 04-UI_DESIGN_SYSTEM.md (Sonner Toast System)
 - "How do I create a new card component?" → 04-UI_DESIGN_SYSTEM.md (Cards Grid)
 
 ### "What could go wrong?"
@@ -175,7 +182,7 @@ Convex: Real-time subscriptions
 3. API checks cache (Redis)
 4. If miss, query databases
 5. Return response + backfill cache
-6. Background worker processes queue
+6. Inline drains and the on-demand worker pool process queued writes
 ```
 
 ---
@@ -234,7 +241,7 @@ documentations/
 - **posthog-setup-report.md** - PostHog analytics setup report (legacy)
 - **AiServerArchitecture.md** - AI server architecture notes (legacy)
 - **LOOPS.md** - Development loop notes (legacy)
-- **graphify-out/GRAPH_REPORT.md** - Auto-extracted knowledge graph (1,297 nodes / 2,238 edges / 108 communities, 2026-08-17)
+- **graphify-out/GRAPH_REPORT.md** - Current Graphify report (2,980 nodes / 4,552 edges / 224 communities, 2027-01-01)
 - **.agents/skills/project-reference/Skill.md** - Project reference index (this file)
 
 ---
@@ -242,7 +249,7 @@ documentations/
 ## Last Updated
 
 Created: 2026-05-30
-Last Review: 2026-08-17
+Last Review: 2027-01-01
 
 ---
 

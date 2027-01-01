@@ -8,8 +8,8 @@ export async function insertGame(game: GameCardProps) {
   try {
     const result = await retry(async () => {
       const rows = await sql`
-        INSERT INTO games (id, name, description, image, tags, created_at, updated_at)
-        VALUES (${game.id}, ${game.name}, ${game.description}, ${game.image}, ${game.tags}, ${game.created_at}, ${game.updated_at})
+        INSERT INTO games (id, name, description, image, tiny_image, tags, created_at, updated_at)
+        VALUES (${game.id}, ${game.name}, ${game.description}, ${game.image}, ${game.tiny_image ?? null}, ${game.tags}, ${game.created_at}, ${game.updated_at})
         RETURNING id;
       `;
       return rows;
@@ -28,9 +28,9 @@ export async function insertGamesBatch(games: GameCardProps[]) {
 
 const result = await retry(async () => {
   const rows = await sql`
-    INSERT INTO games (id, name, description, image, tags, created_at, updated_at)
+    INSERT INTO games (id, name, description, image, tiny_image, tags, created_at, updated_at)
     SELECT
-      id::uuid, name, description, image,
+      id::uuid, name, description, image, tiny_image,
       tags::text[],
       created_at::timestamptz, updated_at::timestamptz
     FROM UNNEST(
@@ -38,10 +38,11 @@ const result = await retry(async () => {
       ${games.map(g => g.name)}::text[],
       ${games.map(g => g.description)}::text[],
       ${games.map(g => g.image)}::text[],
+      ${games.map(g => g.tiny_image ?? null)}::text[],
       ${tagsArray}::text[],
       ${games.map(g => g.created_at)}::timestamptz[],
       ${games.map(g => g.updated_at)}::timestamptz[]
-    ) AS t(id, name, description, image, tags, created_at, updated_at)
+    ) AS t(id, name, description, image, tiny_image, tags, created_at, updated_at)
     RETURNING id;
   `;
   return rows;

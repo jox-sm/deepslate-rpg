@@ -295,7 +295,7 @@ This ensures the degrade/delete is atomic: DB writes first, then session kill. N
 |------|------|-----------------|
 | Rate limiter | `lib/middleware/rate-limit.ts` | Bottleneck per-IP, 10 req/s. Can adapt for moderator (1 delete/sec) by keying on `userId` instead of IP |
 | Error handler | `utilities/errorHandler.ts` | `classifyError()`, `tryOrError()`, `tryFetch()`, `isAuthError()`, `getErrorMessage()`. Dark fantasy themed |
-| Toast notifications | `ui/notifications/` | `toast()`, `successToast()`, `errorToast()`, `warningToast()`. Auto-dismiss 5s, max 5, Radix-based |
+| Toast notifications | `ui/notifications/` | Sonner-backed `toast()`, `successToast()`, `errorToast()`, `warningToast()`. Auto-dismiss 5s, max 5 |
 | Retry | `lib/retry.ts` | `retry(fn, maxTries, delayMs)` |
 | Idempotency | `utilities/idempotency.ts` | Redis-backed UUID v7 keys |
 | API error handler | `utilities/apiErrorHandler.ts` | `handleApiRouteError()`, `tryApiRoute()` — secured error responses for API routes |
@@ -341,6 +341,7 @@ convex/
 | `convex/react-clerk` | (bundled) | Convex+Clerk bridge |
 | `bottleneck` | `^2.19.5` | Rate limiting (moderator 1/s) |
 | `@upstash/redis` | `^1.38.0` | Redis (cache, rate limit) |
-| `radix-ui` | `^1.4.3` | Toast notifications |
-| `lucide-react` | `^1.14.0` | Toast icons |
-| `class-variance-authority` | `^0.7.1` | Toast variants |
+| `radix-ui` | `^1.4.3` | UI primitives |
+| `sonner` | `^2.0.8` | Toast notifications |
+| `lucide-react` | `^1.14.0` | UI icons |
+| `class-variance-authority` | `^0.7.1` | Component variants |
