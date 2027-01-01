@@ -1,4 +1,13 @@
-graphify-out/** linguist-generated=true
+# Agent, editor and generated-analysis directories: exclude entirely from
+# GitHub's language stats and generated-file diff collapsing.
+/.agents/** -linguist-detectable linguist-generated=true
+/.archify/** -linguist-detectable linguist-generated=true
+/.claude/** -linguist-detectable linguist-generated=true
+/.clerk/** -linguist-detectable linguist-generated=true
+/.kilo/** -linguist-detectable linguist-generated=true
+/.opencode/** -linguist-detectable linguist-generated=true
+/.vscode/** -linguist-detectable linguist-generated=true
+/graphify-out/** -linguist-detectable linguist-generated=true
 
 # Keep JavaScript tooling and config files out of GitHub's language breakdown.
 *.js linguist-detectable=false
@@ -8,9 +17,12 @@ graphify-out/** linguist-generated=true
 
 # Generated and bundled tooling are not application source.
 convex/_generated/** linguist-generated=true
-.agents/skills/** linguist-vendored=true
-.claude/skills/** linguist-vendored=true
-.opencode/plugins/** linguist-vendored=true
+
+# Lockfiles and generated caches are not application source.
+/package-lock.json -linguist-detectable linguist-generated=true
+/skills-lock.json -linguist-detectable linguist-generated=true
+/*.tsbuildinfo -linguist-detectable linguist-generated=true
+/web-build.log -linguist-detectable linguist-generated=true
 
 # Exclude first-party project documentation from GitHub's source-language stats.
 /*.md linguist-documentation=true

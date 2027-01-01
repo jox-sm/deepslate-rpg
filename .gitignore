@@ -47,3 +47,15 @@ next-env.d.ts
 # Graphify's rebuildable AST cache and date-stamped recovery copies
 /graphify-out/cache/ast/
 /graphify-out/20??-??-??/
+
+# Agent, editor and generated-analysis directories (tooling, not app source)
+/.agents/
+/.archify/
+/.claude/
+/.clerk/
+/.kilo/
+/.opencode/
+/.vscode/
+/graphify-out/
+/skills-lock.json
+/web-build.log
