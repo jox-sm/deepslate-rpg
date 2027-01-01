@@ -3,6 +3,7 @@ import { supabase } from '@/lib/supabase';
 import { convertToWebp } from '@/utilities/imagesUtils';
 import { retry } from '@/lib/retry';
 import { createServiceRoleSupabaseClient } from '@/lib/auth';
+import { uploadTinyCover } from '@/utilities/tinyPreview';
 import type { ImageUploadOptions } from '@/types/images';
 import type { SupabaseClient } from '@supabase/supabase-js';
 
@@ -44,4 +45,18 @@ export async function uploadImage(
   const { data: { publicUrl } } = await retry(getPublicUrlOperation, 3, 500);
 
   return publicUrl;
+}
+
+/**
+ * Cover images get a tiny WebP sibling in Supabase plus a URL-only Redis entry.
+ * The full upload already happened, so a failed tiny copy never fails creation.
+ */
+export async function uploadCoverImageWithTiny(
+  file: Buffer,
+  fileName: string,
+  authenticatedClient?: SupabaseClient
+): Promise<{ url: string; tinyUrl: string | null }> {
+  const url = await uploadImage(file, fileName, undefined, authenticatedClient);
+  const tinyUrl = await uploadTinyCover(url, file, authenticatedClient);
+  return { url, tinyUrl };
 }

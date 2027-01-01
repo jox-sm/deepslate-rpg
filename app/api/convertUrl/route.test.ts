@@ -23,6 +23,10 @@ vi.mock("@/lib/auth", () => ({
 
 vi.mock("@/lib/storage", () => ({
   uploadImage: vi.fn(async () => "https://cdn/x.webp"),
+  uploadCoverImageWithTiny: vi.fn(async () => ({
+    url: "https://cdn/x.webp",
+    tinyUrl: "https://cdn/tiny/x.webp",
+  })),
 }));
 
 function req(body: unknown) {
@@ -48,5 +52,6 @@ describe("POST /api/convertUrl", () => {
     const json = await res.json();
     expect(res.status).toBe(200);
     expect(json.url).toBe("https://cdn/x.webp");
+    expect(json.tiny_url).toBe("https://cdn/tiny/x.webp");
   });
 });

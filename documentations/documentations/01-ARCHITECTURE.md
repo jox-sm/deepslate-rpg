@@ -48,7 +48,7 @@
    └───────┬───────────────────┘
            │ enqueue / drain (Redis lists)
    ┌───────▼───────────┐
-   │  Worker / Pull     │  (utilities/pull.ts, lib/GamesInsert.ts)
+   │ On-demand workers  │  (lib/workers/, utilities/pull.ts)
    └───┬───────────┬────┘
        │           │
 ┌──────▼───────┐ ┌─▼──────────────┐ ┌───────────────┐ ┌──────────────┐
@@ -106,12 +106,21 @@
   `cache:primed:games` flag, the **hotness cache**, and pending-likes keys
   (`likes:{id}`).
 
+### On-demand Worker Pool
+
+Workers run in the Next.js server process and are not started during app boot.
+`POST /api/push` and `POST /api/push/pushGames` wake the pool after enqueueing work;
+`POST /api/workers` can wake it directly and `GET /api/workers` returns its status.
+Ticks cover Mongo games, Neon games, Neon likes, the batch-fetch queue, and cache
+warm-up. Work extends the idle deadline; with no wake or work, the pool stops after
+`WORKER_IDLE_TIMEOUT_MS` (20 seconds by default). Direct route drains remain in use.
+
 ### Database Layer
 
 #### PostgreSQL — Neon (Primary Catalog)
 - **Driver:** `@neondatabase/serverless` (`db/client.ts:1`).
 - **Schema:** single `games` table (`db/schema.sql`): `id UUID PK`, `name`,
-  `likes_count`, `description`, `image`, `tags TEXT[]`, `created_at`, `updated_at`,
+  `likes_count`, `description`, `image`, `tiny_image`, `tags TEXT[]`, `created_at`, `updated_at`,
   with a GIN index on `tags` and an index on `name`.
 - **Access:** all queries wrapped in the `retry()` pattern from `lib/retry.ts`
   (e.g. `lib/db.ts:9`, `:104`, `:121`, `:140`).
@@ -131,9 +140,10 @@
 
 ### Storage Layer (Supabase)
 - **Purpose:** image upload/retrieval.
-- **Flow:** buffer → `convertToWebp` (sharp, **quality 80**) →
-  `client.storage.from(bucket).upload(..., { contentType: "image/webp" })` with
-  retry (`lib/storage.ts`, `utilities/imagesUtils.ts:7`).
+- **Flow:** buffer → `convertToWebp` (sharp, **quality 80**) → full WebP upload;
+  cover uploads also create an approximately 10 KB WebP preview in a sibling
+  `tiny/` path. The preview URL is cached in Redis and stored in Neon as
+  `games.tiny_image` (`lib/storage.ts`, `utilities/tinyPreview.ts`).
 - **Config:** bucket from `NEXT_PUBLIC_SUPABASE_BUCKET_NAME` (default `deepslate-rpg`);
   Supabase host whitelisted in `next.config.ts:9`; `qualities: [75, 85]` for
   `next/image` (`components/shared/FittedImage.tsx:25`).
@@ -149,7 +159,7 @@
 
 | Store | Responsibility | Key Code |
 |-------|----------------|----------|
-| Neon PostgreSQL | Canonical game catalog (id, name, image, tags, likes_count, timestamps); sorting/filtering | `db/schema.sql`, `lib/db.ts` |
+| Neon PostgreSQL | Canonical game catalog (id, name, image, tiny_image, tags, likes_count, timestamps); sorting/filtering | `db/schema.sql`, `lib/db.ts` |
 | MongoDB | Extended, nested game content: characters, maps, items, status | `lib/GamesInsert.ts`, `models/games/mongodb` |
 | Upstash Redis | App cache (game objects, id set, primed flag), hotness cache, pending likes, job queues | `lib/queue.ts`, `lib/cache-warmup.ts`, `utilities/hotnessCache.ts` |
 | Supabase Storage | Game/component image binaries (WebP) | `lib/storage.ts` |
@@ -165,10 +175,10 @@
    → POST /api/push { idempotencyKey: uuidv7(), type: "game", data }
 2. API route: validate JWT → rate limit → zod validate → withIdempotency(dedup)
 3. enqueue("neon"|"mongodb", "games", payload)  (utilities/queue.ts)
-4. Worker drains queue:
+4. An inline route drain or the on-demand worker pool drains the queue:
    - Neon: insertGamesBatch / insertGame (lib/db.ts) wrapped in retry()
    - MongoDB: Game.insertMany (lib/GamesInsert.ts)
-5. Cache warm-up primes game:{id} + game:ids:all on next read
+5. `tiny_image` is saved with the catalog record; cache warm-up primes `game:{id}` + `game:ids:all` when requested
 6. Convex: game may be mirrored/managed via convex/games.ts mutations
 7. Response returned (idempotency-cached on repeat)
 ```
@@ -246,8 +256,8 @@
 | API Routes | Supabase | HTTPS | Image storage | Clerk→Supabase JWT |
 | Frontend | Convex | WebSocket | Realtime updates | Clerk identity |
 | API Routes | AI Server | HTTP (relay) | Play runtime | none (server-side) |
-| Worker | Redis | HTTPS REST | Job processing | REST token |
-| Worker | Neon / MongoDB | HTTPS / TCP | Batch inserts | Conn strings |
+| On-demand worker pool | Redis | HTTPS REST | Queue checks, cache warm-up | REST token |
+| On-demand worker pool | Neon / MongoDB | HTTPS / TCP | Batch inserts | Conn strings |
 
 ## Scalability Notes
 
@@ -261,6 +271,8 @@
   touches it directly (no CORS surface).
 - **Resilience:** `retry()` with optional exponential backoff (`lib/retry.ts`),
   `redisWithExponentialRetry` for hot paths (`utilities/hotnessCacheWithRetry.ts`).
+- **Worker lifetime:** pool wakes only on demand and shuts down after its idle
+  window instead of polling continuously from server startup.
 
 ## Monitoring Points
 1. API response times per route (PostHog + `console` logs).

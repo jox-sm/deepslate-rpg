@@ -1,0 +1,338 @@
+{
+  "schema_version": 1,
+  "diagram_type": "architecture",
+  "meta": {
+    "title": "Deepslate Dungeons (Web) - Full Architecture (working tree)",
+    "output": ".archify/architecture-deepslate-web-full-20261214-113924/deepslate-web-full.html",
+    "quality_profile": "showcase",
+    "locale": "en"
+  },
+  "layout": {
+    "mode": "auto"
+  },
+  "components": [
+    {
+      "id": "player",
+      "type": "external",
+      "label": "Player",
+      "sublabel": "Browser"
+    },
+    {
+      "id": "clerk",
+      "type": "security",
+      "label": "Clerk",
+      "sublabel": "Edge protect + JWT check",
+      "tag": "validateJWTMiddleware"
+    },
+    {
+      "id": "posthog",
+      "type": "cloud",
+      "label": "PostHog",
+      "sublabel": "/ingest reverse proxy",
+      "tag": "capture_exceptions"
+    },
+    {
+      "id": "browser-ui",
+      "type": "frontend",
+      "label": "Browser UI (shell)",
+      "sublabel": "Layout - sidebar - routes"
+    },
+    {
+      "id": "wizard",
+      "type": "frontend",
+      "label": "Creation Wizard",
+      "sublabel": "Cover form + 3 steps"
+    },
+    {
+      "id": "cards",
+      "type": "frontend",
+      "label": "Cards Grid",
+      "sublabel": "Infinite scroll - session cache"
+    },
+    {
+      "id": "play",
+      "type": "frontend",
+      "label": "Play Client",
+      "sublabel": "Seed - push - poll - saves"
+    },
+    {
+      "id": "api",
+      "type": "backend",
+      "label": "API Routes",
+      "sublabel": "games - batch - push - convertUrl"
+    },
+    {
+      "id": "relay",
+      "type": "backend",
+      "label": "AI Relay",
+      "sublabel": "/api/ai-server/* allowlist",
+      "tag": "403 default-deny"
+    },
+    {
+      "id": "workers",
+      "type": "backend",
+      "label": "Workers (on-demand)",
+      "sublabel": "5 ticks - wake on push"
+    },
+    {
+      "id": "hotness",
+      "type": "backend",
+      "label": "Hotness Cache",
+      "sublabel": "gzip cache - promote at 5"
+    },
+    {
+      "id": "error-system",
+      "type": "backend",
+      "label": "Error System",
+      "sublabel": "classify - toast / error pages"
+    },
+    {
+      "id": "neon",
+      "type": "database",
+      "label": "Neon PostgreSQL",
+      "sublabel": "games table - retry SQL"
+    },
+    {
+      "id": "mongo",
+      "type": "database",
+      "label": "MongoDB (Mongoose)",
+      "sublabel": "characters/maps/items - patches"
+    },
+    {
+      "id": "redis",
+      "type": "database",
+      "label": "Upstash Redis",
+      "sublabel": "cache - queues - idempotency"
+    },
+    {
+      "id": "supabase",
+      "type": "cloud",
+      "label": "Supabase Storage",
+      "sublabel": "WebP q80 - service-role preferred"
+    },
+    {
+      "id": "convex",
+      "type": "cloud",
+      "label": "Convex",
+      "sublabel": "Provider wired - data unused",
+      "tag": "auth components only"
+    },
+    {
+      "id": "fastapi",
+      "type": "backend",
+      "label": "FastAPI AI Server",
+      "sublabel": "Sibling repo - :8000"
+    },
+    {
+      "id": "deploy",
+      "type": "cloud",
+      "label": "Docker (web service)",
+      "sublabel": "node:22 - compose in AI repo",
+      "tag": "no healthcheck"
+    }
+  ],
+  "boundaries": [
+    {
+      "kind": "region",
+      "label": "Next.js server runtime",
+      "wraps": [
+        "api",
+        "relay",
+        "workers",
+        "hotness"
+      ]
+    }
+  ],
+  "connections": [
+    {
+      "id": "player-ui",
+      "from": "player",
+      "to": "browser-ui",
+      "label": "loads app"
+    },
+    {
+      "id": "clerk-api",
+      "from": "clerk",
+      "to": "api",
+      "label": "edge protect + JWT check",
+      "variant": "security"
+    },
+    {
+      "id": "clerk-relay",
+      "from": "clerk",
+      "to": "relay",
+      "label": "401 before 403 allowlist",
+      "variant": "security"
+    },
+    {
+      "id": "ui-clerk",
+      "from": "browser-ui",
+      "to": "clerk",
+      "label": "sign-in/up modal",
+      "variant": "dashed"
+    },
+    {
+      "id": "ui-api",
+      "from": "browser-ui",
+      "to": "api",
+      "label": "fetch /api/*"
+    },
+    {
+      "id": "wizard-api",
+      "from": "wizard",
+      "to": "api",
+      "label": "push x3 - idempotent keys",
+      "variant": "emphasis"
+    },
+    {
+      "id": "cards-api",
+      "from": "cards",
+      "to": "api",
+      "label": "GET /api/games paged"
+    },
+    {
+      "id": "play-relay",
+      "from": "play",
+      "to": "relay",
+      "label": "queue/push + output poll 2s",
+      "variant": "emphasis"
+    },
+    {
+      "id": "play-api",
+      "from": "play",
+      "to": "api",
+      "label": "memory export/restore/clear"
+    },
+    {
+      "id": "relay-fastapi",
+      "from": "relay",
+      "to": "fastapi",
+      "label": "allowlisted - retry x3 - no timeout"
+    },
+    {
+      "id": "api-neon",
+      "from": "api",
+      "to": "neon",
+      "label": "Redis-first, PG fallback"
+    },
+    {
+      "id": "api-mongo",
+      "from": "api",
+      "to": "mongo",
+      "label": "nested data - patch ops"
+    },
+    {
+      "id": "api-redis",
+      "from": "api",
+      "to": "redis",
+      "label": "cache - queues - idempotency"
+    },
+    {
+      "id": "api-supabase",
+      "from": "api",
+      "to": "supabase",
+      "label": "upload WebP (service-role preferred)"
+    },
+    {
+      "id": "api-workers",
+      "from": "api",
+      "to": "workers",
+      "label": "wakeWorkers on push (in-process)"
+    },
+    {
+      "id": "api-hotness",
+      "from": "api",
+      "to": "hotness",
+      "label": "batch tier-1 cache + promote"
+    },
+    {
+      "id": "workers-redis",
+      "from": "workers",
+      "to": "redis",
+      "label": "drain queues - warm cache"
+    },
+    {
+      "id": "workers-neon",
+      "from": "workers",
+      "to": "neon",
+      "label": "batch insert games/likes"
+    },
+    {
+      "id": "workers-mongo",
+      "from": "workers",
+      "to": "mongo",
+      "label": "bulk upsert nested data"
+    },
+    {
+      "id": "hotness-redis",
+      "from": "hotness",
+      "to": "redis",
+      "label": "gzip arrays - raw fallback"
+    },
+    {
+      "id": "ui-error",
+      "from": "browser-ui",
+      "to": "error-system",
+      "label": "tryOrError - toast/component"
+    },
+    {
+      "id": "api-error",
+      "from": "api",
+      "to": "error-system",
+      "label": "tryApiRoute - classified status"
+    },
+    {
+      "id": "error-posthog",
+      "from": "error-system",
+      "to": "posthog",
+      "label": "capture_exceptions",
+      "variant": "dashed"
+    },
+    {
+      "id": "ui-convex",
+      "from": "browser-ui",
+      "to": "convex",
+      "label": "auth state only - no data queries",
+      "variant": "dashed"
+    },
+    {
+      "id": "deploy-ui",
+      "from": "deploy",
+      "to": "browser-ui",
+      "label": "next start :3000"
+    },
+    {
+      "id": "deploy-relay",
+      "from": "deploy",
+      "to": "relay",
+      "label": "AI_SERVER_URL env",
+      "variant": "dashed"
+    }
+  ],
+  "cards": [
+    {
+      "dot": "cyan",
+      "title": "Main journeys",
+      "items": [
+        "Create: cover upload (placeholder fallback) -> push game card to queue -> convert nested images -> pushGames syncs Mongo inline; wizard drafts persist in localStorage, quota fallback strips images",
+        "Play: single-use sessionStorage seed -> queue/push GameRequest -> poll output/{sid} every 2s x60 (timestamp turn detection) -> autosave memory every 10 turns into in-memory vault, whole-vault JSON download/import"
+      ]
+    },
+    {
+      "dot": "emerald",
+      "title": "Fallbacks & failure handling",
+      "items": [
+        "Reads: Redis cache first (hotness/gzip, primed flags) -> Postgres -> Mongo optional (failure = empty nested arrays); batch poll 5s -> direct fetch; tiny preview Redis -> Neon tiny_image -> null",
+        "Writes: idempotency 300s on 4 POST routes (check-then-set, no lock); likes optimistic + revert with incrby compensation; workers tick backoff never dies; rate-limit (Bottleneck, in-memory) on games+push only; relay has no timeout and retries transport errors only"
+      ]
+    },
+    {
+      "dot": "rose",
+      "title": "Used vs dead - trust the code",
+      "items": [
+        "Scaffold/dead: Convex data functions have zero client callers (auth components only; staff mutations unguarded); /api/patches, /api/workers, /api/drain have no client callers; lib/ai-server-client.ts, hooks/useAuth, utilities/security, login/signup/auth-status unused",
+        "Unused deps: pg, date-fns, jsonwebtoken, @supabase/ssr, bare clerk, @fontsource x2, autoprefixer, tailwindcss-animate + tw-animate-css; duplicative: 4 fetch wrappers, 2 batch-queue implementations, 2 form type sets, 2 imagesUtils; sonner shim is now the live toast system"
+      ]
+    }
+  ]
+}

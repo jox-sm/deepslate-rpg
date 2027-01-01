@@ -2,6 +2,7 @@
 
 import { useRef } from "react";
 import type { Message } from "./types";
+import { MatrixView } from "./MatrixView";
 
 interface StoryPanelProps {
   messages: Message[];
@@ -31,7 +32,7 @@ export function StoryPanel({ messages, busy, error, onDismissError }: StoryPanel
               : "border border-border bg-bg-base/60 text-text-secondary"
           }`}
         >
-          {m.text}
+          {m.extra?.style === "matrix" ? <MatrixView desc={m.extra} /> : m.text}
         </div>
       ))}
       {busy && (

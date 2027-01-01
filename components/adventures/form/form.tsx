@@ -58,13 +58,16 @@ export default function CreateForm() {
       // was chosen) fall back to the bundled placeholder so the game is still
       // created instead of the whole submit failing.
       let imageUrl = PLACEHOLDER_GAME_IMAGE;
+      let tinyImageUrl: string | null = null;
       if (currentForm.image) {
         try {
-          imageUrl = await sendRequest<{ url: string }>(
+          const uploaded = await sendRequest<{ url: string; tiny_url?: string | null }>(
             "/api/convertUrl",
             { image: arrayBufferToBase64(currentForm.image) },
             { idempotencyKey: convertUrlKey }
-          ).then(data => data.url);
+          );
+          imageUrl = uploaded.url;
+          tinyImageUrl = uploaded.tiny_url ?? null;
         } catch (error) {
           const classified = classifyError(error, "CreateForm.coverImageUpload");
           console.error("[CreateForm] Cover image upload failed, using placeholder:", classified.message);
@@ -87,6 +90,7 @@ export default function CreateForm() {
         description: currentForm.description,
         tags: currentForm.selectedTags,
         image: imageUrl,
+        tiny_image: tinyImageUrl,
         likes_count: 0,
       };
 

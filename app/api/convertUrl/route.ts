@@ -1,4 +1,4 @@
-import { uploadImage } from '@/lib/storage';
+import { uploadCoverImageWithTiny } from '@/lib/storage';
 import { NextRequest, NextResponse } from 'next/server';
 import { createAuthenticatedSupabaseClient } from '@/lib/auth';
 import { auth } from '@clerk/nextjs/server';
@@ -33,8 +33,8 @@ export async function POST(req: NextRequest) {
 
     const { result, cached } = await withIdempotency(idempotencyKey, async () => {
       const buffer = Buffer.from(imageBase64, 'base64');
-      const imageUrl = await uploadImage(buffer, "upload.webp", undefined, supabaseClient);
-      return { url: imageUrl };
+      const { url, tinyUrl } = await uploadCoverImageWithTiny(buffer, "upload.webp", supabaseClient);
+      return { url, tiny_url: tinyUrl };
     });
 
     return NextResponse.json({ ...result, idempotencyKey, cached });

@@ -1,6 +1,7 @@
 import { describe, it, expect, vi, beforeEach } from "vitest";
 import { render, screen, fireEvent, waitFor } from "@testing-library/react";
 import CardsGrid from "./cards-grid";
+import { CODEX_CACHE_KEY } from "@/utilities/clientUtilities/codexCache";
 import type { CardProps } from "@/types/cards";
 
 vi.mock("next/navigation", () => ({
@@ -19,7 +20,12 @@ function card(id: string): CardProps {
   return { id, name: `Delve ${id}`, description: "Dark halls", tags: ["dark"], image: "img", likes_count: 3 };
 }
 
+function setViewport(width: number) {
+  Object.defineProperty(window, "innerWidth", { configurable: true, writable: true, value: width });
+}
+
 beforeEach(() => {
+  setViewport(375); // phone: one column, batch of 6
   sessionStorage.clear();
   localStorage.clear();
   vi.restoreAllMocks();
@@ -48,12 +54,35 @@ describe("CardsGrid", () => {
 
   it("hydrates from session cache without fetching", async () => {
     sessionStorage.setItem(
-      "cards-grid-cache",
-      JSON.stringify({ cards: [card("9")], offset: 1, exhausted: true })
+      CODEX_CACHE_KEY,
+      JSON.stringify({ cards: [card("9")], offset: 1, exhausted: true, batchSize: 6 })
     );
     const fetchCards = vi.fn(async () => [card("x")]);
     render(<CardsGrid fetchCards={fetchCards} batchSize={6} />);
     expect(await screen.findByText("Delve 9")).toBeInTheDocument();
     expect(fetchCards).not.toHaveBeenCalled();
+  });
+
+  it.each([
+    [6, 375],
+    [12, 800],
+    [18, 1440],
+  ])("loads %i cards on a %ipx viewport", async (expectedLimit, width) => {
+    setViewport(width);
+    const fetchCards = vi.fn(async () => []);
+    render(<CardsGrid fetchCards={fetchCards} />);
+    await waitFor(() => expect(fetchCards).toHaveBeenCalledWith(0, expectedLimit));
+  });
+
+  it("ignores a cache written at a different batch size", async () => {
+    sessionStorage.setItem(
+      CODEX_CACHE_KEY,
+      JSON.stringify({ cards: [card("stale")], offset: 1, exhausted: true, batchSize: 6 })
+    );
+    setViewport(1440);
+    const fetchCards = vi.fn(async () => [card("fresh")]);
+    render(<CardsGrid fetchCards={fetchCards} />);
+    expect(await screen.findByText("Delve fresh")).toBeInTheDocument();
+    expect(screen.queryByText("Delve stale")).not.toBeInTheDocument();
   });
 });

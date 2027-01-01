@@ -39,3 +39,7 @@ export const WORKER_IDLE_CEIL: Record<WorkerName, number> = {
 
 export const JITTER_RATIO = 0.15;
 export const STAGGER_MS = 25;
+
+// On-demand workers die back after this much time with no wake call and no
+// tick that found work. Each busy tick / wake pushes the deadline out again.
+export const WORKER_IDLE_TIMEOUT_MS = envMs("WORKER_IDLE_TIMEOUT_MS", 20_000, 1_000);

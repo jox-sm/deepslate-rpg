@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "receiptId": "5ec41050-fdf2-49fb-aa5a-c1d5609cd97b",
+  "status": "current",
+  "command": "deliver",
+  "type": "architecture",
+  "input": "D:\\deepslate dungeons\\.archify\\architecture-deepslate-web-full-20261214-113924\\candidate.json",
+  "output": "D:\\deepslate dungeons\\.archify\\architecture-deepslate-web-full-20261214-113924\\deepslate-web-full.html",
+  "specification": {
+    "sha256": "a4bfb73baf8a5c16bde1de9c9396228a5bfc3a21896799a41724d1b6069306b1",
+    "bytes": 9044
+  },
+  "artifact": {
+    "sha256": "cdcaa5a4245cbf09ff2b5e002f0a2bf0d51c854acdfbf9d270cc41d9694d30be",
+    "bytes": 984657
+  }
+}

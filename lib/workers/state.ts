@@ -17,6 +17,9 @@ export interface WorkersStore {
   started: boolean;
   stopping: boolean;
   hooked: boolean;
+  /** Rolling deadline for the on-demand 20s idle shutdown. */
+  idleDeadline: number | null;
+  idleTimer: NodeJS.Timeout | null;
 }
 
 // Kept on globalThis so dev HMR reloads don't orphan timers or
@@ -31,6 +34,8 @@ export function store(): WorkersStore {
       started: false,
       stopping: false,
       hooked: false,
+      idleDeadline: null,
+      idleTimer: null,
     };
   }
   return g.__deepslate_workers__;

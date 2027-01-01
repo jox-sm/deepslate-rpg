@@ -1,6 +1,6 @@
 'use client';
 
-import { useState, type ComponentType } from "react"
+import { useEffect, useState, type ComponentType } from "react"
 import {
   Menu,
   ChevronLeft,
@@ -14,6 +14,21 @@ import { cn } from "@/lib/utils";
 function toHref(label: string): string {
   const slug = label.toLowerCase().replace(/\s+/g, "-")
   return slug === "home" ? "/" : `/${slug}`
+}
+
+/**
+ * Clerk's UserButton injects a wrapper div only on the client, which breaks
+ * hydration now that the shell is server-rendered. Render a same-size
+ * placeholder until mount, then swap in the real control.
+ */
+function DeferredUserButton() {
+  const [mounted, setMounted] = useState(false);
+  useEffect(() => setMounted(true), []);
+
+  if (!mounted) {
+    return <div aria-hidden className="h-8 w-8 rounded-full bg-bg-hover" />;
+  }
+  return <UserButton />;
 }
 
 type SidebarItem = {
@@ -98,7 +113,7 @@ export default function Sidebar({
 
       <div className="border-t border-border p-3">
         <div className="flex items-center justify-center">
-          <UserButton />
+          <DeferredUserButton />
         </div>
       </div>
     </aside>

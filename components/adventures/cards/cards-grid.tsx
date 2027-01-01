@@ -5,29 +5,16 @@ import ProfileCard from '@/components/adventures/cards/cards';
 import { CardProps } from '@/types/cards';
 import { RevealItem } from '@/ui/primitives/motion';
 import { Button } from '@/ui/primitives/button';
-import { tryOrErrorSync, classifyError } from '@/utilities/errorHandler';
+import { classifyError } from '@/utilities/errorHandler';
+import { getCodexBatchSize } from '@/utilities/clientUtilities/codexBatch';
+import { loadCodexCache, saveCodexCache, clearCodexCache } from '@/utilities/clientUtilities/codexCache';
 
 type CardsGridProps = {
-  fetchCards: (offset: number) => Promise<CardProps[]>;
+  fetchCards: (offset: number, limit: number) => Promise<CardProps[]>;
   batchSize?: number;
 };
 
-const CACHE_KEY = "cards-grid-cache";
-
-function saveCache(cards: CardProps[], offset: number, exhausted: boolean) {
-  tryOrErrorSync(() => {
-    sessionStorage.setItem(CACHE_KEY, JSON.stringify({ cards, offset, exhausted }));
-  }, { context: "CardsGrid.saveCache" });
-}
-
-function loadCache(): { cards: CardProps[]; offset: number; exhausted: boolean } | null {
-  const result = tryOrErrorSync(() => {
-    const raw = sessionStorage.getItem(CACHE_KEY);
-    if (!raw) return null;
-    return JSON.parse(raw);
-  }, { context: "CardsGrid.loadCache" });
-  return result.ok ? result.data : null;
-}
+const COLUMN_CLASSES = 'grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3';
 
 function CardSkeleton() {
   return (
@@ -46,14 +33,27 @@ export default function CardsGrid({
   fetchCards,
   batchSize = 6,
 }: CardsGridProps) {
-  const [cached] = useState(loadCache);
-  const [cards, setCards] = useState<CardProps[]>(cached?.cards ?? []);
+  const [batch, setBatch] = useState(batchSize);
+  const [isReady, setIsReady] = useState(false);
+  const [isHydrated, setIsHydrated] = useState(false);
+  const [cards, setCards] = useState<CardProps[]>([]);
   const [isLoading, setIsLoading] = useState(false);
-  const [isExhausted, setIsExhausted] = useState(cached?.exhausted ?? false);
+  const [isExhausted, setIsExhausted] = useState(false);
   const [error, setError] = useState<string | null>(null);
-  const offsetRef = useRef(cached?.offset ?? 0);
+  const offsetRef = useRef(0);
   const isLoadingRef = useRef(false);
-  const isExhaustedRef = useRef(cached?.exhausted ?? false);
+  const isExhaustedRef = useRef(false);
+  const initializedRef = useRef(false);
+
+  // 6 cards for a phone, 12 for a tablet, 18 for a laptop/PC — one extra
+  // screenful per visible grid column.
+  useEffect(() => {
+    const update = () => setBatch(getCodexBatchSize(batchSize, window.innerWidth));
+    update();
+    setIsReady(true);
+    window.addEventListener('resize', update);
+    return () => window.removeEventListener('resize', update);
+  }, []);
 
   const loadMore = useCallback(async () => {
     if (isLoadingRef.current || isExhaustedRef.current) return;
@@ -62,27 +62,28 @@ export default function CardsGrid({
     setError(null);
 
     try {
-      const result = await fetchCards(offsetRef.current);
-      const exhausted = result.length < batchSize;
+      const result = await fetchCards(offsetRef.current, batch);
+      const exhausted = result.length < batch;
+      const nextOffset = offsetRef.current + result.length;
       if (exhausted) {
         isExhaustedRef.current = true;
         setIsExhausted(true);
       }
       setCards((prev) => {
         const next = [...prev, ...result];
-        saveCache(next, offsetRef.current + result.length, exhausted);
+        saveCodexCache(next, nextOffset, exhausted, batch);
         return next;
       });
-      offsetRef.current += result.length;
+      offsetRef.current = nextOffset;
     } catch (err) {
       setError('The codex could not be reached. Check your path and try again.');
-      const classified = classifyError(err, "CardsGrid.fetch");
+      const classified = classifyError(err, 'CardsGrid.fetch');
       console.error('[CardsGrid] fetch error:', classified.message);
     } finally {
       isLoadingRef.current = false;
       setIsLoading(false);
     }
-  }, [fetchCards, batchSize]);
+  }, [fetchCards, batch]);
 
   const loadMoreRef = useRef(loadMore);
 
@@ -90,13 +91,26 @@ export default function CardsGrid({
     loadMoreRef.current = loadMore;
   }, [loadMore]);
 
-  // Fetch-on-mount when there is no session cache.
+  // Wait for the viewport-derived batch size before touching the session
+  // cache: a cache written at a different width has page offsets we can't
+  // safely reuse.
   useEffect(() => {
-    if (!cached) {
+    if (!isReady || initializedRef.current) return;
+    initializedRef.current = true;
+
+    const cached = loadCodexCache();
+    if (cached && cached.batchSize === batch && Array.isArray(cached.cards)) {
+      setCards(cached.cards);
+      setIsExhausted(cached.exhausted);
+      isExhaustedRef.current = cached.exhausted;
+      offsetRef.current = cached.offset;
+    } else {
+      if (cached) clearCodexCache();
       loadMoreRef.current();
     }
+    setIsHydrated(true);
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, []);
+  }, [isReady, batch, batchSize]);
 
   useEffect(() => {
     const handleScroll = () => {
@@ -109,6 +123,14 @@ export default function CardsGrid({
     window.addEventListener('scroll', handleScroll, { passive: true });
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
+
+  if (!isHydrated) {
+    return (
+      <div className={COLUMN_CLASSES}>
+        {[0, 1, 2].map((i) => <CardSkeleton key={`hydrate-${i}`} />)}
+      </div>
+    );
+  }
 
   if (!isLoading && cards.length === 0 && error) {
     return (
@@ -138,7 +160,7 @@ export default function CardsGrid({
 
   return (
     <div>
-      <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
+      <div className={COLUMN_CLASSES}>
         {cards.map((card, i) => (
           <RevealItem key={`${card.id}-${i}`}>
             <ProfileCard
@@ -148,6 +170,7 @@ export default function CardsGrid({
               name={card.name}
               description={card.description}
               tags={card.tags}
+              tiny_image={card.tiny_image}
             />
           </RevealItem>
         ))}

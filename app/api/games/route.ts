@@ -8,6 +8,7 @@ import { validateJWTMiddleware } from '@/lib/jwt-validate';
 import { rateLimitMiddleware } from '@/lib/middleware/rate-limit';
 import { tryApiRoute } from '@/utilities/apiErrorHandler';
 import { classifyError, tryOrErrorSync } from '@/utilities/errorHandler';
+import { attachTinyPreviews } from '@/utilities/tinyPreview';
 
 let cacheInitialized = false;
 
@@ -114,7 +115,7 @@ export async function GET(request: NextRequest) {
         }).filter(Boolean);
 
         if (filteredResults.length > 0) {
-          const data = await mergePendingLikesBatch(filteredResults);
+          const data = await attachTinyPreviews(await mergePendingLikesBatch(filteredResults));
           return NextResponse.json({
             success: true,
             data,
@@ -125,7 +126,7 @@ export async function GET(request: NextRequest) {
 
       const skip = offset - cachedCount;
       const { games, total } = await retry(() => getGamesPaginated(limit, skip), 3, 500);
-      const data = await mergePendingLikesBatch(games);
+      const data = await attachTinyPreviews(await mergePendingLikesBatch(games));
 
      return NextResponse.json({
         success: true,

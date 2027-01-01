@@ -1,7 +1,6 @@
 import { clerkMiddleware, createRouteMatcher } from '@clerk/nextjs/server';
 
 const isPublicRoute = createRouteMatcher([
-  '/',
   // PostHog reverse-proxy ingest (see next.config.ts rewrites). These are
   // machine-to-machine beacons, not user navigation, and must never be
   // redirected to the sign-in page or every event is silently lost.

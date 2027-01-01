@@ -5,14 +5,14 @@
     "semantic_hash": "f6a56ce15a06a3042ca75a53903b85b3"
   },
   "D:\\deepslate dungeons\\.opencode\\opencode.json": {
-    "mtime": 1782113138.1850028,
-    "ast_hash": "19a51febeea85351e9fcc679b3df35f4",
-    "semantic_hash": "19a51febeea85351e9fcc679b3df35f4"
+    "mtime": 1792592646.6875985,
+    "ast_hash": "5fc4c3ee6b7021786c69de2027704cb5",
+    "semantic_hash": ""
   },
   "D:\\deepslate dungeons\\.opencode\\plugins\\graphify.js": {
-    "mtime": 1780752495.522007,
-    "ast_hash": "32b67963417a30cb80544e0b2a56a98d",
-    "semantic_hash": "32b67963417a30cb80544e0b2a56a98d"
+    "mtime": 1792592583.814185,
+    "ast_hash": "292470ac2ea7d9189909fe93f1a1ff1b",
+    "semantic_hash": ""
   },
   "D:\\deepslate dungeons\\.vscode\\settings.json": {
     "mtime": 1778066781.8852253,
@@ -20,34 +20,34 @@
     "semantic_hash": "161b55fd37b6c51163c56c5396ae3368"
   },
   "D:\\deepslate dungeons\\app\\api\\convertUrl\\ConvertGameImages\\route.ts": {
-    "mtime": 1780752495.5240016,
-    "ast_hash": "62ebb7f2fc9ab3f9992211dbfcb33332",
-    "semantic_hash": "62ebb7f2fc9ab3f9992211dbfcb33332"
+    "mtime": 1792655314.6389413,
+    "ast_hash": "ab42e9b9ac402768301f39afeb3c9503",
+    "semantic_hash": ""
   },
   "D:\\deepslate dungeons\\app\\api\\convertUrl\\route.ts": {
-    "mtime": 1780752495.5250356,
-    "ast_hash": "e5aa8514f6ad4148c61fe22fb1ed8160",
-    "semantic_hash": "e5aa8514f6ad4148c61fe22fb1ed8160"
+    "mtime": 1795414055.4661903,
+    "ast_hash": "a2699959df727e4a8ae6a1ffd3bf5463",
+    "semantic_hash": ""
   },
   "D:\\deepslate dungeons\\app\\api\\games\\[id]\\route.ts": {
-    "mtime": 1781555104.2404757,
-    "ast_hash": "e473ddae7a1c36ccb223968426a8cb99",
-    "semantic_hash": "e473ddae7a1c36ccb223968426a8cb99"
+    "mtime": 1792594983.598164,
+    "ast_hash": "e47e85ab10ea1a404fa51dd18c24b677",
+    "semantic_hash": ""
   },
   "D:\\deepslate dungeons\\app\\api\\games\\route.ts": {
-    "mtime": 1781535508.0961637,
-    "ast_hash": "99a2dae6e8e4b72f94be2d81b9198b2d",
-    "semantic_hash": "99a2dae6e8e4b72f94be2d81b9198b2d"
+    "mtime": 1795174093.2747805,
+    "ast_hash": "92da4d3f5a603064429c2957b6d70c80",
+    "semantic_hash": ""
   },
   "D:\\deepslate dungeons\\app\\api\\push\\pushGames\\route.ts": {
-    "mtime": 1781555908.7700717,
-    "ast_hash": "fd1e4adabd5a7d7b3cb739b5b6b62e5c",
-    "semantic_hash": "fd1e4adabd5a7d7b3cb739b5b6b62e5c"
+    "mtime": 1795178234.9208026,
+    "ast_hash": "b04c882cbf37a1719cf068f7eb78b5aa",
+    "semantic_hash": ""
   },
   "D:\\deepslate dungeons\\app\\api\\push\\route.ts": {
-    "mtime": 1781536662.9214478,
-    "ast_hash": "0d0a439aeb58edd82ee699dffee0fcf6",
-    "semantic_hash": "0d0a439aeb58edd82ee699dffee0fcf6"
+    "mtime": 1795178191.0848486,
+    "ast_hash": "ad4e6ada70cf0af3e243f3e274f15e65",
+    "semantic_hash": ""
   },
   "D:\\deepslate dungeons\\app\\api\\test-supabase-auth\\route.ts": {
     "mtime": 1780752495.5300744,
@@ -55,9 +55,9 @@
     "semantic_hash": "0a5b1f62518211a91913c6860650be43"
   },
   "D:\\deepslate dungeons\\app\\auth-gate.tsx": {
-    "mtime": 1780752495.5300744,
-    "ast_hash": "86736bdeab5cf9771ca8723de6024264",
-    "semantic_hash": "86736bdeab5cf9771ca8723de6024264"
+    "mtime": 1795417852.8076973,
+    "ast_hash": "24818b06578eead71341da1a52d47822",
+    "semantic_hash": ""
   },
   "D:\\deepslate dungeons\\app\\convex-client-provider.tsx": {
     "mtime": 1780316356.9778621,
@@ -70,24 +70,24 @@
     "semantic_hash": "4b87c9258b60483b9bdb04926c8b672b"
   },
   "D:\\deepslate dungeons\\app\\layout.tsx": {
-    "mtime": 1780752495.534619,
-    "ast_hash": "7f7b63f4a3d5b2cc9b49ff55d10c6db3",
-    "semantic_hash": "7f7b63f4a3d5b2cc9b49ff55d10c6db3"
+    "mtime": 1797235764.5422785,
+    "ast_hash": "e8746abb3e8e3cfbdd96599ac3b957b7",
+    "semantic_hash": ""
   },
   "D:\\deepslate dungeons\\app\\page.tsx": {
-    "mtime": 1780752495.5356176,
-    "ast_hash": "6a09a4206ed02c8b254401799d428984",
-    "semantic_hash": "6a09a4206ed02c8b254401799d428984"
+    "mtime": 1795421881.5661201,
+    "ast_hash": "3593e5b500eda811c6956f62bf763697",
+    "semantic_hash": ""
   },
   "D:\\deepslate dungeons\\app\\profile\\[[...rest]]\\page.tsx": {
-    "mtime": 1780316356.9864185,
-    "ast_hash": "c2314cdc1d0a941938f7eb97e4540899",
-    "semantic_hash": "c2314cdc1d0a941938f7eb97e4540899"
+    "mtime": 1791370436.4762812,
+    "ast_hash": "0375bce01c88cf2df38f9b16b64681a7",
+    "semantic_hash": ""
   },
   "D:\\deepslate dungeons\\app\\settings\\page.tsx": {
-    "mtime": 1780752495.5356176,
-    "ast_hash": "4209251f852abd0dee8b4ac3e311ebb6",
-    "semantic_hash": "4209251f852abd0dee8b4ac3e311ebb6"
+    "mtime": 1791373460.661989,
+    "ast_hash": "9e266e33aedda61e352fcb1b2db5dace",
+    "semantic_hash": ""
   },
   "D:\\deepslate dungeons\\components.json": {
     "mtime": 1780316356.9896083,
@@ -95,29 +95,29 @@
     "semantic_hash": "b69cca1bdfe99a7dc0b4e833790ef76b"
   },
   "D:\\deepslate dungeons\\components\\adventures\\cards\\cards-grid-wrapper.tsx": {
-    "mtime": 1780574962.3045146,
-    "ast_hash": "8c3058fb7b0a28ffdd56bc981e2f9a76",
-    "semantic_hash": "8c3058fb7b0a28ffdd56bc981e2f9a76"
+    "mtime": 1795425313.856925,
+    "ast_hash": "6e5ff49b17b677a304a49bbd2feb3d96",
+    "semantic_hash": ""
   },
   "D:\\deepslate dungeons\\components\\adventures\\cards\\cards-grid.tsx": {
-    "mtime": 1780752495.5366137,
-    "ast_hash": "76c3f098978867eb46368e9bd1d360ec",
-    "semantic_hash": "76c3f098978867eb46368e9bd1d360ec"
+    "mtime": 1795414579.175586,
+    "ast_hash": "2fab06e3a818eecb9ebba146aa246041",
+    "semantic_hash": ""
   },
   "D:\\deepslate dungeons\\components\\adventures\\cards\\cards.tsx": {
-    "mtime": 1780774313.7005131,
-    "ast_hash": "9d4eb15b61622c18e0c079c53bf39a2b",
-    "semantic_hash": "9d4eb15b61622c18e0c079c53bf39a2b"
+    "mtime": 1795416913.5360496,
+    "ast_hash": "94420c7d06aeaa10dadb7a6476a4718d",
+    "semantic_hash": ""
   },
   "D:\\deepslate dungeons\\components\\adventures\\form\\form.tsx": {
-    "mtime": 1780752495.5386078,
-    "ast_hash": "f60ca96023fa17281407a88751daa1fc",
-    "semantic_hash": "f60ca96023fa17281407a88751daa1fc"
+    "mtime": 1795414239.775104,
+    "ast_hash": "91c8c1e7fc7d1859290868a608c262bb",
+    "semantic_hash": ""
   },
   "D:\\deepslate dungeons\\components\\authentication\\auth-status.tsx": {
-    "mtime": 1780752495.539605,
-    "ast_hash": "a7e148ea76f1fe636cee05f02daf957a",
-    "semantic_hash": "a7e148ea76f1fe636cee05f02daf957a"
+    "mtime": 1791370337.3785863,
+    "ast_hash": "0a7b554d83873184c91a169462d07d94",
+    "semantic_hash": ""
   },
   "D:\\deepslate dungeons\\components\\authentication\\login.tsx": {
     "mtime": 1780752495.539605,
@@ -125,19 +125,14 @@
     "semantic_hash": "7fb67c37bdc3a602b78adab677719bc6"
   },
   "D:\\deepslate dungeons\\components\\authentication\\signup.tsx": {
-    "mtime": 1780752495.5406027,
-    "ast_hash": "6a845eed32f40d7aa55bdfa8ed6648d0",
-    "semantic_hash": "6a845eed32f40d7aa55bdfa8ed6648d0"
+    "mtime": 1791370337.3736207,
+    "ast_hash": "37a454da56a65405e4b7e71cab45afcc",
+    "semantic_hash": ""
   },
   "D:\\deepslate dungeons\\components\\authentication\\unauthenticated.tsx": {
-    "mtime": 1780752495.5415998,
-    "ast_hash": "e08ba15b72df63056b6bbd07b28f3ab8",
-    "semantic_hash": "e08ba15b72df63056b6bbd07b28f3ab8"
-  },
-  "D:\\deepslate dungeons\\components\\background\\profilemenu.tsx": {
-    "mtime": 1780752495.5438669,
-    "ast_hash": "bc3a3cc4fdaf4f2cf9d63825548fd2ac",
-    "semantic_hash": "bc3a3cc4fdaf4f2cf9d63825548fd2ac"
+    "mtime": 1795417885.3392706,
+    "ast_hash": "6c27e76454e2e910c50a074ccc355319",
+    "semantic_hash": ""
   },
   "D:\\deepslate dungeons\\components\\background\\sidebar\\sidebar.tsx": {
     "mtime": 1780752495.5438669,
@@ -145,9 +140,9 @@
     "semantic_hash": "d760c7c482a31385aa3e42aadae546b6"
   },
   "D:\\deepslate dungeons\\components\\background\\slidebar.tsx": {
-    "mtime": 1780752495.5449429,
-    "ast_hash": "0f59c1e0030bb01b8c4175189872e432",
-    "semantic_hash": "0f59c1e0030bb01b8c4175189872e432"
+    "mtime": 1795424964.42028,
+    "ast_hash": "1e64dbdfc82128b2d5b0bd73fe38212d",
+    "semantic_hash": ""
   },
   "D:\\deepslate dungeons\\convex\\_generated\\ai\\ai-files.state.json": {
     "mtime": 1780316357.0057693,
@@ -220,9 +215,9 @@
     "semantic_hash": "4a60aab7939dc778313897f9e1f390e4"
   },
   "D:\\deepslate dungeons\\db\\schema.sql": {
-    "mtime": 1778787345.9449553,
-    "ast_hash": "12db616e2a4ce9c9b6b956f7fc3c391e",
-    "semantic_hash": "12db616e2a4ce9c9b6b956f7fc3c391e"
+    "mtime": 1795413784.8894832,
+    "ast_hash": "b7c3167b7455fac0000e57f01983ef63",
+    "semantic_hash": ""
   },
   "D:\\deepslate dungeons\\eslint.config.mjs": {
     "mtime": 1778065407.3130493,
@@ -235,29 +230,29 @@
     "semantic_hash": "cb4f07a7dbc388d664fd8823dea444d1"
   },
   "D:\\deepslate dungeons\\hooks\\form.ts": {
-    "mtime": 1780316357.0614426,
-    "ast_hash": "9e06aa59676b608ba307e5661cd4890b",
-    "semantic_hash": "9e06aa59676b608ba307e5661cd4890b"
+    "mtime": 1792655786.1576922,
+    "ast_hash": "06aadfad9035e1c9bc640ccb05bc30be",
+    "semantic_hash": ""
   },
   "D:\\deepslate dungeons\\hooks\\gameForm.ts": {
-    "mtime": 1780316357.062786,
-    "ast_hash": "36be4e463ce2a1d6e1e24300bc04d419",
-    "semantic_hash": "36be4e463ce2a1d6e1e24300bc04d419"
+    "mtime": 1792656917.7785635,
+    "ast_hash": "c8287820da69ad934d0a276ec68c39ee",
+    "semantic_hash": ""
   },
   "D:\\deepslate dungeons\\hooks\\useAuth.ts": {
-    "mtime": 1780752495.6997552,
-    "ast_hash": "8de66bebc71fa17128089d48a8b3dde1",
-    "semantic_hash": "8de66bebc71fa17128089d48a8b3dde1"
+    "mtime": 1791375141.3355637,
+    "ast_hash": "bc49f256ee7c8858da39e4c0abe41808",
+    "semantic_hash": ""
   },
   "D:\\deepslate dungeons\\hooks\\useFormState.ts": {
-    "mtime": 1780316357.064879,
-    "ast_hash": "b9ff3294c4b65eec9da7434a85ac3a60",
-    "semantic_hash": "b9ff3294c4b65eec9da7434a85ac3a60"
+    "mtime": 1792656791.0546203,
+    "ast_hash": "1b0b191d2344980ec94f0edf829cf934",
+    "semantic_hash": ""
   },
   "D:\\deepslate dungeons\\hooks\\useIdempotentRequest.ts": {
-    "mtime": 1780752495.7005491,
-    "ast_hash": "592d61f20bf72af5d3ecb397dbd8f902",
-    "semantic_hash": "592d61f20bf72af5d3ecb397dbd8f902"
+    "mtime": 1791618848.5063677,
+    "ast_hash": "05ea5e438ec0337a6db943712397aa8a",
+    "semantic_hash": ""
   },
   "D:\\deepslate dungeons\\hooks\\useSupabase.ts": {
     "mtime": 1780316357.0669234,
@@ -275,24 +270,24 @@
     "semantic_hash": "7565f6f0a3bfecf126145d36119d13af"
   },
   "D:\\deepslate dungeons\\lib\\GamesInsert.ts": {
-    "mtime": 1780772292.8803902,
-    "ast_hash": "0e4f6c626ff4b14d5d9dfb52344f723f",
-    "semantic_hash": "0e4f6c626ff4b14d5d9dfb52344f723f"
+    "mtime": 1792652602.304001,
+    "ast_hash": "fa260a9be5f7637a5a1bc884229b02f8",
+    "semantic_hash": ""
   },
   "D:\\deepslate dungeons\\lib\\auth.ts": {
-    "mtime": 1780316357.0705576,
-    "ast_hash": "779ace2f83d24b4d5c7dfc040956d76f",
-    "semantic_hash": "779ace2f83d24b4d5c7dfc040956d76f"
+    "mtime": 1787338276.8260121,
+    "ast_hash": "aeb44e025d8c487364de59b274890fdc",
+    "semantic_hash": ""
   },
   "D:\\deepslate dungeons\\lib\\cache-warmup.ts": {
-    "mtime": 1781555374.2717369,
-    "ast_hash": "ff07af5a013cadc9705bd5ce553ec3a3",
-    "semantic_hash": "ff07af5a013cadc9705bd5ce553ec3a3"
+    "mtime": 1792593746.7822437,
+    "ast_hash": "e4067082ab6fabc95c5f428929833572",
+    "semantic_hash": ""
   },
   "D:\\deepslate dungeons\\lib\\db.ts": {
-    "mtime": 1780752495.7036576,
-    "ast_hash": "9bd94bfee6fdbb06b849acecff05843d",
-    "semantic_hash": "9bd94bfee6fdbb06b849acecff05843d"
+    "mtime": 1795414438.6673882,
+    "ast_hash": "88aa82d6c6104f1b6d85ae34d50ae5cd",
+    "semantic_hash": ""
   },
   "D:\\deepslate dungeons\\lib\\gamesFormValidation.ts": {
     "mtime": 1779021862.4286177,
@@ -300,7 +295,7 @@
     "semantic_hash": "cf04fb0df92dcee13680d648efdc894f"
   },
   "D:\\deepslate dungeons\\lib\\jwt-validate.ts": {
-    "mtime": 1780752495.704672,
+    "mtime": 1791375030.761321,
     "ast_hash": "84be25b61d0d8619c1ae3db96e2c827c",
     "semantic_hash": "84be25b61d0d8619c1ae3db96e2c827c"
   },
@@ -310,9 +305,9 @@
     "semantic_hash": "1e177782348e3dc2d1246d1e21a6fca0"
   },
   "D:\\deepslate dungeons\\lib\\queue.ts": {
-    "mtime": 1780775866.1800723,
-    "ast_hash": "a5c150be17de49b72628639c08108a96",
-    "semantic_hash": "a5c150be17de49b72628639c08108a96"
+    "mtime": 1792599209.902029,
+    "ast_hash": "08b27ecdb561b2644ad71a73780f7f0a",
+    "semantic_hash": ""
   },
   "D:\\deepslate dungeons\\lib\\retry.ts": {
     "mtime": 1781521311.597636,
@@ -320,9 +315,9 @@
     "semantic_hash": "6e93bab6ec6d4408f6866f0ec9a28326"
   },
   "D:\\deepslate dungeons\\lib\\storage.ts": {
-    "mtime": 1780316357.0745637,
-    "ast_hash": "7d04315cec0c9227cb165dff28087f7c",
-    "semantic_hash": "7d04315cec0c9227cb165dff28087f7c"
+    "mtime": 1795414001.4097743,
+    "ast_hash": "e1b3532a2610ca46534738d5b58b3203",
+    "semantic_hash": ""
   },
   "D:\\deepslate dungeons\\lib\\supabase-auth.ts": {
     "mtime": 1780316357.0755608,
@@ -334,20 +329,15 @@
     "ast_hash": "c90ecb6ea7c9e9c9852c123c2f3ad930",
     "semantic_hash": "c90ecb6ea7c9e9c9852c123c2f3ad930"
   },
-  "D:\\deepslate dungeons\\lib\\useGamesForm.ts": {
-    "mtime": 1780316357.0766914,
-    "ast_hash": "69a0052ef43046864dd3e810738a5e4d",
-    "semantic_hash": "69a0052ef43046864dd3e810738a5e4d"
-  },
   "D:\\deepslate dungeons\\lib\\utils.ts": {
     "mtime": 1778158625.0424652,
     "ast_hash": "5a6fd53fdcf2be529e9cc0b718fde352",
     "semantic_hash": "5a6fd53fdcf2be529e9cc0b718fde352"
   },
   "D:\\deepslate dungeons\\models\\games\\mongodb\\client.ts": {
-    "mtime": 1780145250.5710344,
-    "ast_hash": "ca58bc6085811881dd831e42ed7a42aa",
-    "semantic_hash": "ca58bc6085811881dd831e42ed7a42aa"
+    "mtime": 1792650362.7003512,
+    "ast_hash": "49d044acda924fca13632b997f16e93f",
+    "semantic_hash": ""
   },
   "D:\\deepslate dungeons\\models\\games\\mongodb\\schema.ts": {
     "mtime": 1779021862.43321,
@@ -360,9 +350,9 @@
     "semantic_hash": "8d9820789b86ed4782f86123ee44e2e0"
   },
   "D:\\deepslate dungeons\\package.json": {
-    "mtime": 1780774078.8434706,
-    "ast_hash": "f096fc4fef28901c1d84e20ff94db852",
-    "semantic_hash": "f096fc4fef28901c1d84e20ff94db852"
+    "mtime": 1797235563.6338496,
+    "ast_hash": "c8e109c1c2c6bd1f35a4a1d3315a13ea",
+    "semantic_hash": ""
   },
   "D:\\deepslate dungeons\\postcss.config.mjs": {
     "mtime": 1778065407.5389762,
@@ -370,14 +360,9 @@
     "semantic_hash": "239f3ebf717465dc636818a1a619398d"
   },
   "D:\\deepslate dungeons\\proxy.ts": {
-    "mtime": 1780316357.099581,
-    "ast_hash": "fd278dc36d9c27aef62452f52e7f8653",
-    "semantic_hash": "fd278dc36d9c27aef62452f52e7f8653"
-  },
-  "D:\\deepslate dungeons\\skills-lock.json": {
-    "mtime": 1780752495.714925,
-    "ast_hash": "9ec96211c23900d2841a165e3984cbe2",
-    "semantic_hash": "9ec96211c23900d2841a165e3984cbe2"
+    "mtime": 1795473925.0943997,
+    "ast_hash": "25d660e23072f8791ef5ecb740d16558",
+    "semantic_hash": ""
   },
   "D:\\deepslate dungeons\\tsconfig.json": {
     "mtime": 1778278129.8163712,
@@ -390,9 +375,9 @@
     "semantic_hash": "84a30c3a37d8e7fd8ad0f928b6e33f96"
   },
   "D:\\deepslate dungeons\\types\\cards.ts": {
-    "mtime": 1780752495.732359,
-    "ast_hash": "610d8f8b16319c4689d9ca8e17dcc4cc",
-    "semantic_hash": "610d8f8b16319c4689d9ca8e17dcc4cc"
+    "mtime": 1795414106.9156716,
+    "ast_hash": "8bee59c1d44e81e6650f726a82b12a41",
+    "semantic_hash": ""
   },
   "D:\\deepslate dungeons\\types\\db.ts": {
     "mtime": 1778787345.9614968,
@@ -400,14 +385,14 @@
     "semantic_hash": "a34bbc7e59864c3e58b1bce335bcc9c0"
   },
   "D:\\deepslate dungeons\\types\\form.ts": {
-    "mtime": 1780316357.1196291,
-    "ast_hash": "1fa7b912b2fbe2b11676fed686cd0b0e",
-    "semantic_hash": "1fa7b912b2fbe2b11676fed686cd0b0e"
+    "mtime": 1792654603.673148,
+    "ast_hash": "fa63aa3cebac9d07133d3e7f11c0b8dd",
+    "semantic_hash": ""
   },
   "D:\\deepslate dungeons\\types\\gameForm.ts": {
-    "mtime": 1780316357.1206262,
-    "ast_hash": "dac7f1e6e9fcd6c90fbbc8915af0c1f6",
-    "semantic_hash": "dac7f1e6e9fcd6c90fbbc8915af0c1f6"
+    "mtime": 1792656953.4736817,
+    "ast_hash": "17cd3f14e4d538fa990a38064df4701b",
+    "semantic_hash": ""
   },
   "D:\\deepslate dungeons\\types\\gamedata.ts": {
     "mtime": 1780752495.7344356,
@@ -420,54 +405,54 @@
     "semantic_hash": "69918c4d1f07eef0b2408c46080c748f"
   },
   "D:\\deepslate dungeons\\types\\validation.ts": {
-    "mtime": 1780320772.946443,
-    "ast_hash": "934dbb2cd29d5927e99dda8abafad714",
-    "semantic_hash": "934dbb2cd29d5927e99dda8abafad714"
+    "mtime": 1795414181.3017926,
+    "ast_hash": "485bfe55ca8dda7ee2bea11c5eb229b9",
+    "semantic_hash": ""
   },
   "D:\\deepslate dungeons\\ui\\FormUI\\imageComponent.tsx": {
-    "mtime": 1780752495.7351213,
-    "ast_hash": "ad1e5cea7a7679baeb3660f80706e30e",
-    "semantic_hash": "ad1e5cea7a7679baeb3660f80706e30e"
+    "mtime": 1792654563.8586628,
+    "ast_hash": "18789c30b56735b0f7eeb9960725d823",
+    "semantic_hash": ""
   },
   "D:\\deepslate dungeons\\ui\\FormUI\\textComponent.tsx": {
-    "mtime": 1780752495.7362764,
-    "ast_hash": "5fd653e2ce0dc8a028459a71f271bcce",
-    "semantic_hash": "5fd653e2ce0dc8a028459a71f271bcce"
+    "mtime": 1791374368.3889854,
+    "ast_hash": "b54314ebaed19b3bbc3f6f6b28d929ec",
+    "semantic_hash": ""
   },
   "D:\\deepslate dungeons\\ui\\gamesFormUi\\charactersStep.tsx": {
-    "mtime": 1780752495.737275,
-    "ast_hash": "1f3fec2ce3fa24d72e48eda2196a7280",
-    "semantic_hash": "1f3fec2ce3fa24d72e48eda2196a7280"
+    "mtime": 1792654683.406726,
+    "ast_hash": "3769c357307b1ca653cc693311169e39",
+    "semantic_hash": ""
   },
   "D:\\deepslate dungeons\\ui\\gamesFormUi\\form.tsx": {
-    "mtime": 1780752495.73832,
-    "ast_hash": "d1155e2300697652c285ea78db5fe8ce",
-    "semantic_hash": "d1155e2300697652c285ea78db5fe8ce"
+    "mtime": 1791374819.376486,
+    "ast_hash": "2c808594ffdb62f85bba8797ae6a8d2e",
+    "semantic_hash": ""
   },
   "D:\\deepslate dungeons\\ui\\gamesFormUi\\itemsStep.tsx": {
-    "mtime": 1780752495.7393603,
-    "ast_hash": "827d81ac20ca74341c3b87221c9f15cf",
-    "semantic_hash": "827d81ac20ca74341c3b87221c9f15cf"
+    "mtime": 1792654876.8863935,
+    "ast_hash": "5a67f66f74b7039a04042df9b86bad06",
+    "semantic_hash": ""
   },
   "D:\\deepslate dungeons\\ui\\gamesFormUi\\mapsStep.tsx": {
-    "mtime": 1780752495.740514,
-    "ast_hash": "c90370a41595b39379844d78b6429b5c",
-    "semantic_hash": "c90370a41595b39379844d78b6429b5c"
+    "mtime": 1792654799.0627942,
+    "ast_hash": "c28971f02f700553ff3872ebe222ded5",
+    "semantic_hash": ""
   },
   "D:\\deepslate dungeons\\ui\\primitives\\button.tsx": {
-    "mtime": 1786718427.5232618,
-    "ast_hash": "3324d46c9dfd5b3c5030b79b74421cf5",
-    "semantic_hash": "3324d46c9dfd5b3c5030b79b74421cf5"
+    "mtime": 1791224074.2757533,
+    "ast_hash": "7386a1fc1ac421052c45992995a86488",
+    "semantic_hash": ""
   },
   "D:\\deepslate dungeons\\ui\\primitives\\card.tsx": {
-    "mtime": 1780853029.5040872,
-    "ast_hash": "46856f2d27a1891613d3993005896b60",
-    "semantic_hash": "46856f2d27a1891613d3993005896b60"
+    "mtime": 1791224119.4882894,
+    "ast_hash": "0663bffb0bcc1b03395e2bfb2f62d3bf",
+    "semantic_hash": ""
   },
   "D:\\deepslate dungeons\\ui\\primitives\\input.tsx": {
-    "mtime": 1786718427.528253,
-    "ast_hash": "631f66c3b1f7433bba06bca0c2902132",
-    "semantic_hash": "631f66c3b1f7433bba06bca0c2902132"
+    "mtime": 1791374314.8215384,
+    "ast_hash": "3265c30abb7ea152bb136fd544bde356",
+    "semantic_hash": ""
   },
   "D:\\deepslate dungeons\\ui\\primitives\\label.tsx": {
     "mtime": 1780752495.748075,
@@ -475,9 +460,9 @@
     "semantic_hash": "4c005a942e26a23b98451ea4520e6764"
   },
   "D:\\deepslate dungeons\\ui\\primitives\\textarea.tsx": {
-    "mtime": 1786718427.5332353,
-    "ast_hash": "da9381f191c3999bbbba35be1a85b796",
-    "semantic_hash": "da9381f191c3999bbbba35be1a85b796"
+    "mtime": 1791374314.8235335,
+    "ast_hash": "c1fe7db6a6e653b1ee06785dd01c258f",
+    "semantic_hash": ""
   },
   "D:\\deepslate dungeons\\unique_issues.json": {
     "mtime": 1780316357.1318958,
@@ -489,20 +474,15 @@
     "ast_hash": "038cbb7f93680d9487d35ce1a9f4a621",
     "semantic_hash": "038cbb7f93680d9487d35ce1a9f4a621"
   },
-  "D:\\deepslate dungeons\\utilities\\clientUtilities\\exceptions.ts": {
-    "mtime": 1780316357.1339893,
-    "ast_hash": "2d962eb4aa05f22ea9d36acfc6d25480",
-    "semantic_hash": "2d962eb4aa05f22ea9d36acfc6d25480"
-  },
   "D:\\deepslate dungeons\\utilities\\clientUtilities\\imagesUtils.ts": {
-    "mtime": 1780316357.134416,
-    "ast_hash": "605fae626facd7a711c977519a1a7167",
-    "semantic_hash": "605fae626facd7a711c977519a1a7167"
+    "mtime": 1792654474.7630608,
+    "ast_hash": "5df714c26de9be1405807235c44e1f8d",
+    "semantic_hash": ""
   },
   "D:\\deepslate dungeons\\utilities\\idempotency.ts": {
-    "mtime": 1781536707.0512564,
-    "ast_hash": "ce23e7d6c44d13fc62084305098ea9f5",
-    "semantic_hash": "ce23e7d6c44d13fc62084305098ea9f5"
+    "mtime": 1792596256.224033,
+    "ast_hash": "b9bb3a65c603a34c3abe310fb76f4ce6",
+    "semantic_hash": ""
   },
   "D:\\deepslate dungeons\\utilities\\imagesUtils.ts": {
     "mtime": 1780316357.135929,
@@ -510,14 +490,14 @@
     "semantic_hash": "0062c03d200411edd5b1b34dccbae2b9"
   },
   "D:\\deepslate dungeons\\utilities\\insertGameImages.ts": {
-    "mtime": 1780752495.7571285,
-    "ast_hash": "167f2904d1b39893cfb2f2e0807cfaf4",
-    "semantic_hash": "167f2904d1b39893cfb2f2e0807cfaf4"
+    "mtime": 1792655350.7575543,
+    "ast_hash": "e534aa5feebf72e2c99d5ec651dc77da",
+    "semantic_hash": ""
   },
   "D:\\deepslate dungeons\\utilities\\pull.ts": {
-    "mtime": 1781535456.8575187,
-    "ast_hash": "6e4ac98be7385c7b619d3db7022d3660",
-    "semantic_hash": "6e4ac98be7385c7b619d3db7022d3660"
+    "mtime": 1792594855.7806723,
+    "ast_hash": "c2b7673bb840ce4ad06c3830d6a60652",
+    "semantic_hash": ""
   },
   "D:\\deepslate dungeons\\utilities\\sleep.ts": {
     "mtime": 1780316357.1389203,
@@ -525,249 +505,19 @@
     "semantic_hash": "676333b43731b4ae63c767f1a2d50ad4"
   },
   "D:\\deepslate dungeons\\utilities\\utils.ts": {
-    "mtime": 1780752495.7594004,
-    "ast_hash": "9f02320214fa1a8a9ffea0d68af2a118",
-    "semantic_hash": "9f02320214fa1a8a9ffea0d68af2a118"
-  },
-  "D:\\deepslate dungeons\\.agents\\skills\\AGENTS.md": {
-    "mtime": 1780763630.973262,
-    "ast_hash": "7ebf97d5e851b5ed38798713955220d7",
-    "semantic_hash": "7ebf97d5e851b5ed38798713955220d7"
-  },
-  "D:\\deepslate dungeons\\.agents\\skills\\assessment\\Skill.md": {
-    "mtime": 1780316356.8908234,
-    "ast_hash": "9c7ddfb13a27ab2604246bcd90930461",
-    "semantic_hash": "9c7ddfb13a27ab2604246bcd90930461"
-  },
-  "D:\\deepslate dungeons\\.agents\\skills\\convex-create-component\\SKILL.md": {
-    "mtime": 1780316356.8930123,
-    "ast_hash": "196d330c73161936858bda9b55fec24c",
-    "semantic_hash": "196d330c73161936858bda9b55fec24c"
-  },
-  "D:\\deepslate dungeons\\.agents\\skills\\convex-create-component\\agents\\openai.yaml": {
-    "mtime": 1780316356.8940096,
-    "ast_hash": "220fe8f9c8c013e5e8a4e235c11956fd",
-    "semantic_hash": "220fe8f9c8c013e5e8a4e235c11956fd"
-  },
-  "D:\\deepslate dungeons\\.agents\\skills\\convex-create-component\\references\\advanced-patterns.md": {
-    "mtime": 1780316356.8960135,
-    "ast_hash": "a62af63f4af89d0c4d7127b3de9c0511",
-    "semantic_hash": "a62af63f4af89d0c4d7127b3de9c0511"
-  },
-  "D:\\deepslate dungeons\\.agents\\skills\\convex-create-component\\references\\hybrid-components.md": {
-    "mtime": 1780316356.897012,
-    "ast_hash": "6226d5a592f5792aad89cb451761b3cd",
-    "semantic_hash": "6226d5a592f5792aad89cb451761b3cd"
-  },
-  "D:\\deepslate dungeons\\.agents\\skills\\convex-create-component\\references\\local-components.md": {
-    "mtime": 1780316356.899442,
-    "ast_hash": "196d629c81f2a5b6b7919bd002c47ae6",
-    "semantic_hash": "196d629c81f2a5b6b7919bd002c47ae6"
-  },
-  "D:\\deepslate dungeons\\.agents\\skills\\convex-create-component\\references\\packaged-components.md": {
-    "mtime": 1780316356.899442,
-    "ast_hash": "944a36c2cfcf9d90273e08e63c43ba25",
-    "semantic_hash": "944a36c2cfcf9d90273e08e63c43ba25"
-  },
-  "D:\\deepslate dungeons\\.agents\\skills\\convex-migration-helper\\SKILL.md": {
-    "mtime": 1780316356.9015958,
-    "ast_hash": "1f52175ed2783ad9c45b1b4644247af1",
-    "semantic_hash": "1f52175ed2783ad9c45b1b4644247af1"
-  },
-  "D:\\deepslate dungeons\\.agents\\skills\\convex-migration-helper\\agents\\openai.yaml": {
-    "mtime": 1780316356.902601,
-    "ast_hash": "c5ce609704dd5ccf11eef5ade5c483ba",
-    "semantic_hash": "c5ce609704dd5ccf11eef5ade5c483ba"
-  },
-  "D:\\deepslate dungeons\\.agents\\skills\\convex-migration-helper\\references\\migration-patterns.md": {
-    "mtime": 1780316356.9048886,
-    "ast_hash": "bdcae90d6ed317e6b1a5b8d2015cb5ce",
-    "semantic_hash": "bdcae90d6ed317e6b1a5b8d2015cb5ce"
-  },
-  "D:\\deepslate dungeons\\.agents\\skills\\convex-migration-helper\\references\\migrations-component.md": {
-    "mtime": 1780316356.9048886,
-    "ast_hash": "8bcaa6c55543a63aa0eefc8e302868f4",
-    "semantic_hash": "8bcaa6c55543a63aa0eefc8e302868f4"
-  },
-  "D:\\deepslate dungeons\\.agents\\skills\\convex-performance-audit\\SKILL.md": {
-    "mtime": 1780316356.9059489,
-    "ast_hash": "4e9b78427f1971eb07ff143c50855292",
-    "semantic_hash": "4e9b78427f1971eb07ff143c50855292"
-  },
-  "D:\\deepslate dungeons\\.agents\\skills\\convex-performance-audit\\agents\\openai.yaml": {
-    "mtime": 1780316356.9079525,
-    "ast_hash": "e32b6b73766f5789d6ea35c33b301bc1",
-    "semantic_hash": "e32b6b73766f5789d6ea35c33b301bc1"
-  },
-  "D:\\deepslate dungeons\\.agents\\skills\\convex-performance-audit\\references\\function-budget.md": {
-    "mtime": 1780316356.9091463,
-    "ast_hash": "5cbbdc3a33709ef2362ad598ab0cea58",
-    "semantic_hash": "5cbbdc3a33709ef2362ad598ab0cea58"
-  },
-  "D:\\deepslate dungeons\\.agents\\skills\\convex-performance-audit\\references\\hot-path-rules.md": {
-    "mtime": 1780316356.9101913,
-    "ast_hash": "c0efc6986ba707368a214a68c52e3288",
-    "semantic_hash": "c0efc6986ba707368a214a68c52e3288"
-  },
-  "D:\\deepslate dungeons\\.agents\\skills\\convex-performance-audit\\references\\occ-conflicts.md": {
-    "mtime": 1780316356.9123902,
-    "ast_hash": "bf8351e99fb9d67948f67f746bca33c8",
-    "semantic_hash": "bf8351e99fb9d67948f67f746bca33c8"
-  },
-  "D:\\deepslate dungeons\\.agents\\skills\\convex-performance-audit\\references\\subscription-cost.md": {
-    "mtime": 1780316356.9126654,
-    "ast_hash": "c176d967670a9e7015cfe03503996234",
-    "semantic_hash": "c176d967670a9e7015cfe03503996234"
-  },
-  "D:\\deepslate dungeons\\.agents\\skills\\convex-quickstart\\SKILL.md": {
-    "mtime": 1780316356.9146645,
-    "ast_hash": "a5a7adb402feb221c53a968cce96ea37",
-    "semantic_hash": "a5a7adb402feb221c53a968cce96ea37"
-  },
-  "D:\\deepslate dungeons\\.agents\\skills\\convex-quickstart\\agents\\openai.yaml": {
-    "mtime": 1780316356.9156587,
-    "ast_hash": "54a5eec30e580b52ec9bbd3c41f07e02",
-    "semantic_hash": "54a5eec30e580b52ec9bbd3c41f07e02"
-  },
-  "D:\\deepslate dungeons\\.agents\\skills\\convex-setup-auth\\SKILL.md": {
-    "mtime": 1780316356.9174778,
-    "ast_hash": "e9147ddfd3e08de978332019e9b52b39",
-    "semantic_hash": "e9147ddfd3e08de978332019e9b52b39"
-  },
-  "D:\\deepslate dungeons\\.agents\\skills\\convex-setup-auth\\agents\\openai.yaml": {
-    "mtime": 1780316356.9184704,
-    "ast_hash": "a94b558acadffbcb9198572057e27f50",
-    "semantic_hash": "a94b558acadffbcb9198572057e27f50"
-  },
-  "D:\\deepslate dungeons\\.agents\\skills\\convex-setup-auth\\references\\auth0.md": {
-    "mtime": 1780316356.9210694,
-    "ast_hash": "669e9371606c9dd0dae68a20f0d9ae11",
-    "semantic_hash": "669e9371606c9dd0dae68a20f0d9ae11"
-  },
-  "D:\\deepslate dungeons\\.agents\\skills\\convex-setup-auth\\references\\clerk.md": {
-    "mtime": 1780316356.922002,
-    "ast_hash": "1873cded0ff170fae07cee923e8e2f62",
-    "semantic_hash": "1873cded0ff170fae07cee923e8e2f62"
-  },
-  "D:\\deepslate dungeons\\.agents\\skills\\convex-setup-auth\\references\\convex-auth.md": {
-    "mtime": 1780316356.9232092,
-    "ast_hash": "4dc023feff0e7be43c02fcad77ec4a83",
-    "semantic_hash": "4dc023feff0e7be43c02fcad77ec4a83"
-  },
-  "D:\\deepslate dungeons\\.agents\\skills\\convex-setup-auth\\references\\workos-authkit.md": {
-    "mtime": 1780316356.9249823,
-    "ast_hash": "9be534f8fb1291c9e1fabb1f46cfadaf",
-    "semantic_hash": "9be534f8fb1291c9e1fabb1f46cfadaf"
-  },
-  "D:\\deepslate dungeons\\.agents\\skills\\convex\\SKILL.md": {
-    "mtime": 1780316356.9261231,
-    "ast_hash": "c34b4dfe9691a4e89b980bda95999e7b",
-    "semantic_hash": "c34b4dfe9691a4e89b980bda95999e7b"
-  },
-  "D:\\deepslate dungeons\\.agents\\skills\\deploymentChecks\\SKILL.md": {
-    "mtime": 1780316356.9277816,
-    "ast_hash": "c874d41b64cf4b40680963ac9ee7e3c9",
-    "semantic_hash": "c874d41b64cf4b40680963ac9ee7e3c9"
-  },
-  "D:\\deepslate dungeons\\.agents\\skills\\documentation\\SKILL.md": {
-    "mtime": 1780752495.5170197,
-    "ast_hash": "f89d61f06b277e87c043806f074a836c",
-    "semantic_hash": "f89d61f06b277e87c043806f074a836c"
-  },
-  "D:\\deepslate dungeons\\.agents\\skills\\integration-nextjs-app-router\\SKILL.md": {
-    "mtime": 1780316356.929576,
-    "ast_hash": "763fa63dca4b3c4f4d61bb1d1ea4d11d",
-    "semantic_hash": "763fa63dca4b3c4f4d61bb1d1ea4d11d"
-  },
-  "D:\\deepslate dungeons\\.agents\\skills\\integration-nextjs-app-router\\references\\EXAMPLE.md": {
-    "mtime": 1780316356.931909,
-    "ast_hash": "aefcedd306d33efa3a71009c1481d7a7",
-    "semantic_hash": "aefcedd306d33efa3a71009c1481d7a7"
-  },
-  "D:\\deepslate dungeons\\.agents\\skills\\integration-nextjs-app-router\\references\\basic-integration-1.0-begin.md": {
-    "mtime": 1780316356.932898,
-    "ast_hash": "cb4415f81b8a1ca01c519c1111f73df2",
-    "semantic_hash": "cb4415f81b8a1ca01c519c1111f73df2"
-  },
-  "D:\\deepslate dungeons\\.agents\\skills\\integration-nextjs-app-router\\references\\basic-integration-1.1-edit.md": {
-    "mtime": 1780316356.934408,
-    "ast_hash": "1b84cf1deec3d9b45d6dad520a60e2be",
-    "semantic_hash": "1b84cf1deec3d9b45d6dad520a60e2be"
-  },
-  "D:\\deepslate dungeons\\.agents\\skills\\integration-nextjs-app-router\\references\\basic-integration-1.2-revise.md": {
-    "mtime": 1780316356.9352367,
-    "ast_hash": "e0e4d9da16da06c67df5c4dd031d916e",
-    "semantic_hash": "e0e4d9da16da06c67df5c4dd031d916e"
-  },
-  "D:\\deepslate dungeons\\.agents\\skills\\integration-nextjs-app-router\\references\\basic-integration-1.3-conclude.md": {
-    "mtime": 1780316356.9363964,
-    "ast_hash": "e6f9efecc85064389ecd74907c8331ae",
-    "semantic_hash": "e6f9efecc85064389ecd74907c8331ae"
-  },
-  "D:\\deepslate dungeons\\.agents\\skills\\integration-nextjs-app-router\\references\\identify-users.md": {
-    "mtime": 1780316356.9392135,
-    "ast_hash": "1aac94c14b28b1cb66f63e95e95520b3",
-    "semantic_hash": "1aac94c14b28b1cb66f63e95e95520b3"
-  },
-  "D:\\deepslate dungeons\\.agents\\skills\\integration-nextjs-app-router\\references\\next-js.md": {
-    "mtime": 1780316356.9407392,
-    "ast_hash": "625a52b287a08d69db0341c63c101c4e",
-    "semantic_hash": "625a52b287a08d69db0341c63c101c4e"
-  },
-  "D:\\deepslate dungeons\\.agents\\skills\\neon-postgres\\SKILL.md": {
-    "mtime": 1778787345.9290283,
-    "ast_hash": "d99c42e9c657e51a96e8971e241002c8",
-    "semantic_hash": "d99c42e9c657e51a96e8971e241002c8"
-  },
-  "D:\\deepslate dungeons\\.agents\\skills\\project-reference\\Skill.md": {
-    "mtime": 1780752495.5180185,
-    "ast_hash": "362275c35bcc7399a6b11c26ffa5c520",
-    "semantic_hash": "362275c35bcc7399a6b11c26ffa5c520"
-  },
-  "D:\\deepslate dungeons\\.agents\\skills\\references\\Skill.md": {
-    "mtime": 1780316356.9442341,
-    "ast_hash": "6b9bc324d01c7d747f62beca05ec607f",
-    "semantic_hash": "6b9bc324d01c7d747f62beca05ec607f"
-  },
-  "D:\\deepslate dungeons\\.agents\\skills\\self-assessment\\Architicture-refrences\\technical-architecture-analysis\\Skill.md": {
-    "mtime": 1780316356.9478326,
-    "ast_hash": "94d68070fc943cd13d978de22d2c13b6",
-    "semantic_hash": "94d68070fc943cd13d978de22d2c13b6"
-  },
-  "D:\\deepslate dungeons\\.agents\\skills\\self-assessment\\Architicture-refrences\\ui-architecture-analysis\\Skill.md": {
-    "mtime": 1780316356.9502516,
-    "ast_hash": "2b4a3eb89b055f33082eb4aa79cbe842",
-    "semantic_hash": "2b4a3eb89b055f33082eb4aa79cbe842"
-  },
-  "D:\\deepslate dungeons\\.agents\\skills\\self-assessment\\Skill.md": {
-    "mtime": 1780316356.951249,
-    "ast_hash": "9fd260d3a184d8edb1cc6ef3a81db23d",
-    "semantic_hash": "9fd260d3a184d8edb1cc6ef3a81db23d"
-  },
-  "D:\\deepslate dungeons\\.agents\\skills\\self-assessment\\assesment\\Skill.md": {
-    "mtime": 1780316356.9536235,
-    "ast_hash": "b2876e687d42cadfed9aee7fa33aedcc",
-    "semantic_hash": "b2876e687d42cadfed9aee7fa33aedcc"
-  },
-  "D:\\deepslate dungeons\\.agents\\skills\\self-assessment\\personality-refrences\\Skill.md": {
-    "mtime": 1780316356.9556153,
-    "ast_hash": "333861f81bc3bdb3628c42a24474cf9c",
-    "semantic_hash": "333861f81bc3bdb3628c42a24474cf9c"
-  },
-  "D:\\deepslate dungeons\\.agents\\skills\\ui-design\\SKILL.md": {
-    "mtime": 1780316356.9566123,
-    "ast_hash": "62fec14bdb823fdff5aaf5de1f68bd2f",
-    "semantic_hash": "62fec14bdb823fdff5aaf5de1f68bd2f"
+    "mtime": 1795414464.312927,
+    "ast_hash": "5af960e1ac8b4e0928aff9d054fdc55e",
+    "semantic_hash": ""
   },
   "D:\\deepslate dungeons\\CLAUDE.md": {
-    "mtime": 1780752495.5230048,
-    "ast_hash": "96c857392dc8cda72b309d4ad42ab779",
-    "semantic_hash": "96c857392dc8cda72b309d4ad42ab779"
+    "mtime": 1786954029.092526,
+    "ast_hash": "eed7189aea7d81898525bc3504f119f4",
+    "semantic_hash": ""
   },
   "D:\\deepslate dungeons\\README.md": {
-    "mtime": 1782114819.690947,
-    "ast_hash": "f3115fb7c1750f8ea9b3fe4f6a6563ba",
-    "semantic_hash": "f3115fb7c1750f8ea9b3fe4f6a6563ba"
+    "mtime": 1798760426.9351451,
+    "ast_hash": "9e21d271c83391ccb5bc3e95c226f26c",
+    "semantic_hash": ""
   },
   "D:\\deepslate dungeons\\convex\\_generated\\ai\\guidelines.md": {
     "mtime": 1780316357.0074372,
@@ -775,34 +525,34 @@
     "semantic_hash": "8cbea02be34ffeeb5ded27222eaf4ab8"
   },
   "D:\\deepslate dungeons\\documentations\\README.md": {
-    "mtime": 1780752495.5499287,
-    "ast_hash": "79296f3f956fbe52f669f5a874e931d4",
-    "semantic_hash": "79296f3f956fbe52f669f5a874e931d4"
+    "mtime": 1794862333.4786906,
+    "ast_hash": "5a15c85200a2617b00247dcdb8f06c3c",
+    "semantic_hash": ""
   },
   "D:\\deepslate dungeons\\documentations\\documentations\\01-ARCHITECTURE.md": {
-    "mtime": 1780316357.0210998,
-    "ast_hash": "6c960617907b7c4076664d1d65c0ac72",
-    "semantic_hash": "6c960617907b7c4076664d1d65c0ac72"
+    "mtime": 1786952172.8095453,
+    "ast_hash": "0774081833eb22e609cdf355567f8d27",
+    "semantic_hash": ""
   },
   "D:\\deepslate dungeons\\documentations\\documentations\\02-AUTHENTICATION.md": {
-    "mtime": 1780316357.0220985,
-    "ast_hash": "a76d19c1aefb06c7765289bd0ffa43ab",
-    "semantic_hash": "a76d19c1aefb06c7765289bd0ffa43ab"
+    "mtime": 1786952111.6186771,
+    "ast_hash": "0c88d1f4ec9b6b8954872349a28f9a05",
+    "semantic_hash": ""
   },
   "D:\\deepslate dungeons\\documentations\\documentations\\03-DATA_FLOW.md": {
-    "mtime": 1780316357.023386,
-    "ast_hash": "65fc33b670fb1ba439431e37da3937f1",
-    "semantic_hash": "65fc33b670fb1ba439431e37da3937f1"
+    "mtime": 1786952288.8912458,
+    "ast_hash": "78f5bf8315376c918de16916122edc86",
+    "semantic_hash": ""
   },
   "D:\\deepslate dungeons\\documentations\\guides\\01-JWT_SETUP.md": {
-    "mtime": 1780316357.0243847,
-    "ast_hash": "6017c22f2c8686101edfd0d65c2eb62c",
-    "semantic_hash": "6017c22f2c8686101edfd0d65c2eb62c"
+    "mtime": 1786952675.8347654,
+    "ast_hash": "a72806a9d9ed0df116e61719ffb3c7cc",
+    "semantic_hash": ""
   },
   "D:\\deepslate dungeons\\documentations\\guides\\02-API_IMPLEMENTATION.md": {
-    "mtime": 1780316357.0253818,
-    "ast_hash": "1250b22ab0282ef062dd671c54a1a7b6",
-    "semantic_hash": "1250b22ab0282ef062dd671c54a1a7b6"
+    "mtime": 1786952727.3039508,
+    "ast_hash": "635f1c24ad90a106abe8d2ecbea030f5",
+    "semantic_hash": ""
   },
   "D:\\deepslate dungeons\\documentations\\issues\\48-INCONSISTENT-LAYOUT-SYSTEM.md": {
     "mtime": 1780781885.464644,
@@ -870,9 +620,9 @@
     "semantic_hash": "4967f957736f813779d75132671634d4"
   },
   "D:\\deepslate dungeons\\documentations\\issues\\61-LIKES-COUNT-RESET-TO-ZERO.md": {
-    "mtime": 1780316357.0401754,
-    "ast_hash": "dac5f0dcd024a3ada535b1fcf9b6e7ab",
-    "semantic_hash": "dac5f0dcd024a3ada535b1fcf9b6e7ab"
+    "mtime": 1792599542.4475987,
+    "ast_hash": "c2ce3e2ed72f824cc489cf3e86e3d7d9",
+    "semantic_hash": ""
   },
   "D:\\deepslate dungeons\\documentations\\issues\\62-ROUTE-SPECIFIC-HELPERS-IN-CACHE-WARMUP-MODULE.md": {
     "mtime": 1780781885.5287285,
@@ -895,9 +645,9 @@
     "semantic_hash": "1ebe42933e8eb58d5737798d17161077"
   },
   "D:\\deepslate dungeons\\documentations\\issues\\67-N+1-REDIS-QUERY-IN-GAMES-API.md": {
-    "mtime": 1780781885.5485432,
-    "ast_hash": "6cadcee24639fe82d7ce97066da6f765",
-    "semantic_hash": "6cadcee24639fe82d7ce97066da6f765"
+    "mtime": 1792599542.4524333,
+    "ast_hash": "a610377c748fb8d17d38bc7fd109c607",
+    "semantic_hash": ""
   },
   "D:\\deepslate dungeons\\documentations\\issues\\68-DOUBLE-READ-REQUEST-BODY-IN-API-CONVERTURL.md": {
     "mtime": 1780316357.0467436,
@@ -950,49 +700,19 @@
     "semantic_hash": "e31437be1d5c3306730cca9187f5e9a7"
   },
   "D:\\deepslate dungeons\\documentations\\issues\\README.md": {
-    "mtime": 1780781689.045625,
-    "ast_hash": "24ed16abae4c66ed56478e2941c7b9ca",
-    "semantic_hash": "24ed16abae4c66ed56478e2941c7b9ca"
+    "mtime": 1792653075.2237382,
+    "ast_hash": "dbbff7cdd6a7d8e5b6c26021107c1af7",
+    "semantic_hash": ""
   },
   "D:\\deepslate dungeons\\documentations\\problems\\01-SECURITY_VULNERABILITIES.md": {
-    "mtime": 1781520359.151526,
+    "mtime": 1786953405.8640864,
     "ast_hash": "4656b52dc92417d43f5b0082aab41d19",
     "semantic_hash": "4656b52dc92417d43f5b0082aab41d19"
   },
   "D:\\deepslate dungeons\\documentations\\problems\\02-KNOWN_ISSUES.md": {
-    "mtime": 1780316357.058763,
-    "ast_hash": "71c20366e2b857be501cd429aa4ea6ef",
-    "semantic_hash": "71c20366e2b857be501cd429aa4ea6ef"
-  },
-  "D:\\deepslate dungeons\\posthog-setup-report.md": {
-    "mtime": 1778324112.305062,
-    "ast_hash": "15f0e371a3798e07eaf10b3f142e6b7d",
-    "semantic_hash": "15f0e371a3798e07eaf10b3f142e6b7d"
-  },
-  "D:\\deepslate dungeons\\.agents\\skills\\convex-create-component\\assets\\icon.svg": {
-    "mtime": 1780316356.8950162,
-    "ast_hash": "a36bafa81ae72d1f374aea3b91bc8a2a",
-    "semantic_hash": "a36bafa81ae72d1f374aea3b91bc8a2a"
-  },
-  "D:\\deepslate dungeons\\.agents\\skills\\convex-migration-helper\\assets\\icon.svg": {
-    "mtime": 1780316356.9036,
-    "ast_hash": "20d40af94ffdf5f92b1cd3163140ac56",
-    "semantic_hash": "20d40af94ffdf5f92b1cd3163140ac56"
-  },
-  "D:\\deepslate dungeons\\.agents\\skills\\convex-performance-audit\\assets\\icon.svg": {
-    "mtime": 1780316356.90809,
-    "ast_hash": "b882cf44cc58be47afb164370a68cbdc",
-    "semantic_hash": "b882cf44cc58be47afb164370a68cbdc"
-  },
-  "D:\\deepslate dungeons\\.agents\\skills\\convex-quickstart\\assets\\icon.svg": {
-    "mtime": 1780316356.9164696,
-    "ast_hash": "4ccb6b42b6fa1584d06d83756155491e",
-    "semantic_hash": "4ccb6b42b6fa1584d06d83756155491e"
-  },
-  "D:\\deepslate dungeons\\.agents\\skills\\convex-setup-auth\\assets\\icon.svg": {
-    "mtime": 1780316356.9195018,
-    "ast_hash": "75c95b7a85ab6b9bb084d2b067cc7d00",
-    "semantic_hash": "75c95b7a85ab6b9bb084d2b067cc7d00"
+    "mtime": 1795113648.2265089,
+    "ast_hash": "17816d632356dd5f44c516c3bbb2fa03",
+    "semantic_hash": ""
   },
   "D:\\deepslate dungeons\\public\\file.svg": {
     "mtime": 1778065407.6287298,
@@ -1029,40 +749,35 @@
     "ast_hash": "a54dfb29cbb6ce299a30358fae6a8b78",
     "semantic_hash": "a54dfb29cbb6ce299a30358fae6a8b78"
   },
-  "D:\\deepslate dungeons\\app\\api\\games\\[id]\\route-gamepage.ts": {
-    "mtime": 1781555114.6769602,
-    "ast_hash": "03acad7ec59bdd9416836d3b7995b4af",
-    "semantic_hash": "03acad7ec59bdd9416836d3b7995b4af"
-  },
   "D:\\deepslate dungeons\\app\\game\\[uuid]\\game-detail.tsx": {
-    "mtime": 1781538309.9961815,
-    "ast_hash": "7c640161eb57ee68f02491285e1e3dfb",
-    "semantic_hash": "7c640161eb57ee68f02491285e1e3dfb"
+    "mtime": 1793103903.5397758,
+    "ast_hash": "0cf1ebaeb9f665b8d719aff8a2682f0f",
+    "semantic_hash": ""
   },
   "D:\\deepslate dungeons\\app\\game\\[uuid]\\page.tsx": {
-    "mtime": 1780853032.6655893,
-    "ast_hash": "332cae036d16fa66c61ff9d7b888be33",
-    "semantic_hash": "332cae036d16fa66c61ff9d7b888be33"
+    "mtime": 1791375141.3375688,
+    "ast_hash": "4a0822fc24eaf06165c937145095b944",
+    "semantic_hash": ""
   },
   "D:\\deepslate dungeons\\components\\game\\CharacterTabs.tsx": {
-    "mtime": 1780853032.6772344,
-    "ast_hash": "a65dc323114efe4f7c82ba152550474b",
-    "semantic_hash": "a65dc323114efe4f7c82ba152550474b"
+    "mtime": 1791370139.7883823,
+    "ast_hash": "7fbc6d2ed1ad1671a25a6d385340142f",
+    "semantic_hash": ""
   },
   "D:\\deepslate dungeons\\components\\game\\GameHeader.tsx": {
-    "mtime": 1781538276.5202208,
-    "ast_hash": "0045c807f9442459acab7b7df598bdf8",
-    "semantic_hash": "0045c807f9442459acab7b7df598bdf8"
+    "mtime": 1791370181.1519392,
+    "ast_hash": "8139ec81a8a4503d1a731e1872becea8",
+    "semantic_hash": ""
   },
   "D:\\deepslate dungeons\\components\\game\\ItemGrid.tsx": {
-    "mtime": 1780853032.687007,
-    "ast_hash": "824f086daa8934dea5db7778d2b6864c",
-    "semantic_hash": "824f086daa8934dea5db7778d2b6864c"
+    "mtime": 1791370139.792377,
+    "ast_hash": "a4e68f62b93dfe57a3b80c21e44bbf90",
+    "semantic_hash": ""
   },
   "D:\\deepslate dungeons\\components\\game\\MapList.tsx": {
-    "mtime": 1780853032.6772344,
-    "ast_hash": "2ea25e05a0206d748ad01240c4226767",
-    "semantic_hash": "2ea25e05a0206d748ad01240c4226767"
+    "mtime": 1791370158.968363,
+    "ast_hash": "5df25484c305e37414ce838246c5a6b5",
+    "semantic_hash": ""
   },
   "D:\\deepslate dungeons\\types\\gamePage.ts": {
     "mtime": 1781538285.1890554,
@@ -1070,24 +785,24 @@
     "semantic_hash": "a449a28dcd5593814c221ce9382f2889"
   },
   "D:\\deepslate dungeons\\utilities\\clientUtilities\\gameFetch.ts": {
-    "mtime": 1780853032.692739,
-    "ast_hash": "058be102c3541a941e25edddd7d1d289",
-    "semantic_hash": "058be102c3541a941e25edddd7d1d289"
+    "mtime": 1792598464.97473,
+    "ast_hash": "2fbada643f386db94564c9653dddb183",
+    "semantic_hash": ""
   },
   "D:\\deepslate dungeons\\utilities\\clientUtilities\\useGameCache.ts": {
-    "mtime": 1780853033.574744,
-    "ast_hash": "82db5aa6a541ab0e76180a07ce462b5a",
-    "semantic_hash": "82db5aa6a541ab0e76180a07ce462b5a"
+    "mtime": 1792598630.289956,
+    "ast_hash": "1bc35cb1d0ef81034d6e3f9a43302b58",
+    "semantic_hash": ""
   },
   "D:\\deepslate dungeons\\utilities\\gameFetchPipeline.ts": {
-    "mtime": 1780853033.5182016,
-    "ast_hash": "28a7da6edfd6bf90558e3f8b8df03ba8",
-    "semantic_hash": "28a7da6edfd6bf90558e3f8b8df03ba8"
+    "mtime": 1795112294.9951658,
+    "ast_hash": "b0821b62e3730e9c683ba548888785c7",
+    "semantic_hash": ""
   },
   "D:\\deepslate dungeons\\utilities\\hotnessCache.ts": {
-    "mtime": 1781521774.1126833,
-    "ast_hash": "fc203cbd818685e3f81792ad5e9afa56",
-    "semantic_hash": "fc203cbd818685e3f81792ad5e9afa56"
+    "mtime": 1795112476.9942408,
+    "ast_hash": "792c01f6d23f25e02eccf572c4a92b01",
+    "semantic_hash": ""
   },
   "D:\\deepslate dungeons\\documentations\\features\\DataStructures.md": {
     "mtime": 1780752495.5519247,
@@ -1130,9 +845,9 @@
     "semantic_hash": "be7c231b463989598d813e2a2cff355d"
   },
   "D:\\deepslate dungeons\\app\\api\\ai-server\\[...path]\\route.ts": {
-    "mtime": 1786710323.6828387,
-    "ast_hash": "05147aaca68cd8105f3bb7affdbe53c4",
-    "semantic_hash": "05147aaca68cd8105f3bb7affdbe53c4"
+    "mtime": 1793103807.695072,
+    "ast_hash": "c1f33b58022c17c543bfbe3adeec1c1d",
+    "semantic_hash": ""
   },
   "D:\\deepslate dungeons\\app\\api\\drain\\route.ts": {
     "mtime": 1780772783.139277,
@@ -1140,9 +855,9 @@
     "semantic_hash": "0a172bca9e1b6bd7a71cf9079a6c9ca6"
   },
   "D:\\deepslate dungeons\\app\\api\\games\\[id]\\memory\\route.ts": {
-    "mtime": 1786708530.2063253,
-    "ast_hash": "f47bb85aa33c96ded6d282ae9b7d7a90",
-    "semantic_hash": "f47bb85aa33c96ded6d282ae9b7d7a90"
+    "mtime": 1793103829.8179078,
+    "ast_hash": "4b63b3a278351a4c49dab51918a1eeec",
+    "semantic_hash": ""
   },
   "D:\\deepslate dungeons\\app\\api\\games\\[id]\\patches\\route.ts": {
     "mtime": 1780772701.248417,
@@ -1155,19 +870,14 @@
     "semantic_hash": "4f5b62411868f720847e3aa8aa97bd09"
   },
   "D:\\deepslate dungeons\\app\\play\\page.tsx": {
-    "mtime": 1786710424.2802255,
-    "ast_hash": "f839198f2ee7e2893e84cf3ef0516fbd",
-    "semantic_hash": "f839198f2ee7e2893e84cf3ef0516fbd"
+    "mtime": 1791373531.6985247,
+    "ast_hash": "1dcdc7e4d9b137d38151146efb6a3f24",
+    "semantic_hash": ""
   },
   "D:\\deepslate dungeons\\components\\adventures\\cards\\like-button.tsx": {
-    "mtime": 1780774298.0968761,
-    "ast_hash": "be70eb94db02af7c60311d21959c7210",
-    "semantic_hash": "be70eb94db02af7c60311d21959c7210"
-  },
-  "D:\\deepslate dungeons\\components\\errors\\RedisHotnessCacheError.tsx": {
-    "mtime": 1781521836.175049,
-    "ast_hash": "a12bbee9a29e0726f651b9e58a5cd183",
-    "semantic_hash": "a12bbee9a29e0726f651b9e58a5cd183"
+    "mtime": 1791224400.1685166,
+    "ast_hash": "154402a91254691537f80a48a1dab242",
+    "semantic_hash": ""
   },
   "D:\\deepslate dungeons\\components\\game\\PlayGate.tsx": {
     "mtime": 1786710474.8155472,
@@ -1175,19 +885,19 @@
     "semantic_hash": "056bb4e7604376ed3a51a1d131b02e15"
   },
   "D:\\deepslate dungeons\\components\\game\\PlayScreen.tsx": {
-    "mtime": 1786710410.467803,
-    "ast_hash": "dd434d56b92d3eccd2319c2b09f628d3",
-    "semantic_hash": "dd434d56b92d3eccd2319c2b09f628d3"
+    "mtime": 1795112643.7185383,
+    "ast_hash": "3ba864489c40370a0398b11c08430035",
+    "semantic_hash": ""
   },
   "D:\\deepslate dungeons\\components\\game\\ScenarioEntry.tsx": {
-    "mtime": 1786710384.0166762,
-    "ast_hash": "69ba5248d94a52e8394e465364d7363f",
-    "semantic_hash": "69ba5248d94a52e8394e465364d7363f"
+    "mtime": 1793107379.2908385,
+    "ast_hash": "d8b7601b94a72a65dc7827d3aded009f",
+    "semantic_hash": ""
   },
   "D:\\deepslate dungeons\\components\\shared\\FittedImage.tsx": {
-    "mtime": 1780752495.5479355,
-    "ast_hash": "b6504bdec58310532d1574c08ce89cff",
-    "semantic_hash": "b6504bdec58310532d1574c08ce89cff"
+    "mtime": 1795475387.2828567,
+    "ast_hash": "563d7a9f4b8996c0d0c57a8f957dbbc3",
+    "semantic_hash": ""
   },
   "D:\\deepslate dungeons\\convex\\authHelpers.ts": {
     "mtime": 1781120206.9841902,
@@ -1239,40 +949,15 @@
     "ast_hash": "54f974d589ebdd1a86321f303335c915",
     "semantic_hash": "54f974d589ebdd1a86321f303335c915"
   },
-  "D:\\deepslate dungeons\\exceptions\\errors\\exceptions.ts": {
-    "mtime": 1780752495.5625536,
-    "ast_hash": "632fac0fb0f255636e118a3e4598931a",
-    "semantic_hash": "632fac0fb0f255636e118a3e4598931a"
-  },
-  "D:\\deepslate dungeons\\exceptions\\notifications\\index.ts": {
-    "mtime": 1780752495.5636954,
-    "ast_hash": "0c8054df3f53c00a3d9fab7158835ac8",
-    "semantic_hash": "0c8054df3f53c00a3d9fab7158835ac8"
-  },
-  "D:\\deepslate dungeons\\exceptions\\notifications\\success.tsx": {
-    "mtime": 1780752495.5636954,
-    "ast_hash": "4a0fc0275f2ea1cce9f432977cada224",
-    "semantic_hash": "4a0fc0275f2ea1cce9f432977cada224"
-  },
-  "D:\\deepslate dungeons\\hooks\\use-mutation-tracker.ts": {
-    "mtime": 1780774474.0668793,
-    "ast_hash": "f518b85f85122f81ce06d5b437298db1",
-    "semantic_hash": "f518b85f85122f81ce06d5b437298db1"
-  },
   "D:\\deepslate dungeons\\hooks\\useGameCache.ts": {
     "mtime": 1780853033.0735688,
     "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
     "semantic_hash": "d41d8cd98f00b204e9800998ecf8427e"
   },
   "D:\\deepslate dungeons\\lib\\ai-server-client.ts": {
-    "mtime": 1786708517.789523,
-    "ast_hash": "fe80d90b595fc4b5a4f0d32fa141403f",
-    "semantic_hash": "fe80d90b595fc4b5a4f0d32fa141403f"
-  },
-  "D:\\deepslate dungeons\\lib\\mutation-backup.ts": {
-    "mtime": 1780774334.330196,
-    "ast_hash": "44757a56efba741dee51cd58295ff437",
-    "semantic_hash": "44757a56efba741dee51cd58295ff437"
+    "mtime": 1791618410.5735133,
+    "ast_hash": "42b078a8e03717e830fc71cb5f87dd20",
+    "semantic_hash": ""
   },
   "D:\\deepslate dungeons\\lib\\patch-applier.ts": {
     "mtime": 1780772888.7277417,
@@ -1280,24 +965,24 @@
     "semantic_hash": "0a330e2f1404eb911b1115346e663427"
   },
   "D:\\deepslate dungeons\\lib\\playClient.ts": {
-    "mtime": 1786710540.6176362,
-    "ast_hash": "1045f7c04202a45d0b9b07b2342a8671",
-    "semantic_hash": "1045f7c04202a45d0b9b07b2342a8671"
+    "mtime": 1793092761.5976758,
+    "ast_hash": "c04683c6be0fabcb8cc2e277dcb90955",
+    "semantic_hash": ""
   },
   "D:\\deepslate dungeons\\lib\\scenarios.ts": {
-    "mtime": 1786708553.9960492,
-    "ast_hash": "22818f596487777acaf07a61b8930816",
-    "semantic_hash": "22818f596487777acaf07a61b8930816"
+    "mtime": 1793107106.9330466,
+    "ast_hash": "a55caf90f6467ec5cfba2722a1d31a35",
+    "semantic_hash": ""
   },
   "D:\\deepslate dungeons\\stores\\likes-store.ts": {
-    "mtime": 1781537193.140943,
-    "ast_hash": "b463246d3d1f0b3d9e2641fe8d8a7334",
-    "semantic_hash": "b463246d3d1f0b3d9e2641fe8d8a7334"
+    "mtime": 1791619107.6601357,
+    "ast_hash": "98abd85670d99e86929aa16278ee0fbb",
+    "semantic_hash": ""
   },
   "D:\\deepslate dungeons\\types\\ai-server.ts": {
-    "mtime": 1786708506.1726549,
-    "ast_hash": "a021359f4bb9f850cf1c62a25ec28deb",
-    "semantic_hash": "a021359f4bb9f850cf1c62a25ec28deb"
+    "mtime": 1796746515.107874,
+    "ast_hash": "15e11cb9cb7a05790d7439b00025a29d",
+    "semantic_hash": ""
   },
   "D:\\deepslate dungeons\\types\\errorHandler.ts": {
     "mtime": 1780752495.7330894,
@@ -1305,9 +990,9 @@
     "semantic_hash": "2aca8823039e16c794f8853359fc9cdc"
   },
   "D:\\deepslate dungeons\\types\\operations.ts": {
-    "mtime": 1780772055.6307964,
-    "ast_hash": "4ac8cc775d703feb5a75ce4c75c5009a",
-    "semantic_hash": "4ac8cc775d703feb5a75ce4c75c5009a"
+    "mtime": 1792597453.8671033,
+    "ast_hash": "3532d7c87ea317f36f8dc84fc3beea8b",
+    "semantic_hash": ""
   },
   "D:\\deepslate dungeons\\types\\patches.ts": {
     "mtime": 1780772533.0661695,
@@ -1320,24 +1005,19 @@
     "semantic_hash": "b11dffcab545865a9bcc3d396601dad9"
   },
   "D:\\deepslate dungeons\\ui\\notifications\\toaster.tsx": {
-    "mtime": 1780752495.7426345,
-    "ast_hash": "1a1cee51e3275c88730be37b37d5041a",
-    "semantic_hash": "1a1cee51e3275c88730be37b37d5041a"
+    "mtime": 1797235747.0822437,
+    "ast_hash": "8e146b0b768717dc5f3f2d931b908218",
+    "semantic_hash": ""
   },
   "D:\\deepslate dungeons\\ui\\notifications\\use-toast.ts": {
-    "mtime": 1780752495.7436314,
-    "ast_hash": "fa8bf07acfc8838e2b90acb10f134b32",
-    "semantic_hash": "fa8bf07acfc8838e2b90acb10f134b32"
+    "mtime": 1797235737.5979104,
+    "ast_hash": "430806179d78c4f826ccfdb27bece8bc",
+    "semantic_hash": ""
   },
   "D:\\deepslate dungeons\\ui\\primitives\\error-page-shell.tsx": {
-    "mtime": 1780752495.7466233,
-    "ast_hash": "c1f017b616354ce90e0d42126688c8c6",
-    "semantic_hash": "c1f017b616354ce90e0d42126688c8c6"
-  },
-  "D:\\deepslate dungeons\\ui\\primitives\\toast.tsx": {
-    "mtime": 1780752495.7497418,
-    "ast_hash": "b528a23ecb3f68a0cf7ab452dee8db0b",
-    "semantic_hash": "b528a23ecb3f68a0cf7ab452dee8db0b"
+    "mtime": 1791370436.4742818,
+    "ast_hash": "cbf881582ed9e7daf6a25bfdf4e96ffc",
+    "semantic_hash": ""
   },
   "D:\\deepslate dungeons\\utilities\\apiErrorHandler.ts": {
     "mtime": 1780752495.7505538,
@@ -1345,19 +1025,19 @@
     "semantic_hash": "f54a90fa93855634209650ee63ee7898"
   },
   "D:\\deepslate dungeons\\utilities\\errorHandler.ts": {
-    "mtime": 1780752495.7533429,
-    "ast_hash": "0551ca717a1040b5b165add30174e1ac",
-    "semantic_hash": "0551ca717a1040b5b165add30174e1ac"
+    "mtime": 1795112342.151637,
+    "ast_hash": "ebb6a188ebd90ab1c046d16d1fcf31d8",
+    "semantic_hash": ""
   },
   "D:\\deepslate dungeons\\utilities\\hotnessCacheWithRetry.ts": {
-    "mtime": 1781522351.1903841,
-    "ast_hash": "8e4c3e58ef6bc54e1cbe8ed1b3de5624",
-    "semantic_hash": "8e4c3e58ef6bc54e1cbe8ed1b3de5624"
+    "mtime": 1792595885.3746302,
+    "ast_hash": "533afd1fccaed75f2bccc4c3f5c41489",
+    "semantic_hash": ""
   },
   "D:\\deepslate dungeons\\utilities\\queue.ts": {
-    "mtime": 1781554743.2488706,
-    "ast_hash": "5e38a73190fe9e7a9aa5616f627f02bc",
-    "semantic_hash": "5e38a73190fe9e7a9aa5616f627f02bc"
+    "mtime": 1792595621.3606634,
+    "ast_hash": "86c75523b846cc4bf1333626e5802153",
+    "semantic_hash": ""
   },
   "D:\\deepslate dungeons\\utilities\\security\\authorize.ts": {
     "mtime": 1781120257.5688083,
@@ -1375,204 +1055,9 @@
     "semantic_hash": "139285ef6366632b9d1457f154e75a04"
   },
   "D:\\deepslate dungeons\\utilities\\security\\types.ts": {
-    "mtime": 1781120256.4225705,
-    "ast_hash": "1a81ca6d913a1ddc3191a04fe9a14f39",
-    "semantic_hash": "1a81ca6d913a1ddc3191a04fe9a14f39"
-  },
-  "D:\\deepslate dungeons\\.agents\\skills\\ui-ux-pro-max\\SKILL.md": {
-    "mtime": 1780752495.5190146,
-    "ast_hash": "9e67626a0013e85287078d475bdf105f",
-    "semantic_hash": "9e67626a0013e85287078d475bdf105f"
-  },
-  "D:\\deepslate dungeons\\.agents\\skills\\upstash-redis-js\\SKILL.md": {
-    "mtime": 1780763567.8781054,
-    "ast_hash": "d8cd11e86799e28ab7cf6ecee4d5059a",
-    "semantic_hash": "d8cd11e86799e28ab7cf6ecee4d5059a"
-  },
-  "D:\\deepslate dungeons\\.agents\\skills\\upstash-redis-js\\advanced-features\\auto-pipeline.md": {
-    "mtime": 1780763567.879362,
-    "ast_hash": "3e5fb26c098179db6eeb064795f86578",
-    "semantic_hash": "3e5fb26c098179db6eeb064795f86578"
-  },
-  "D:\\deepslate dungeons\\.agents\\skills\\upstash-redis-js\\advanced-features\\pipeline-and-transactions.md": {
-    "mtime": 1780763567.881425,
-    "ast_hash": "6c98b11a4ba0e0d14639dd892b568bd0",
-    "semantic_hash": "6c98b11a4ba0e0d14639dd892b568bd0"
-  },
-  "D:\\deepslate dungeons\\.agents\\skills\\upstash-redis-js\\advanced-features\\scripting.md": {
-    "mtime": 1780763567.884676,
-    "ast_hash": "0de2019322192e39639dc040ca5bf696",
-    "semantic_hash": "0de2019322192e39639dc040ca5bf696"
-  },
-  "D:\\deepslate dungeons\\.agents\\skills\\upstash-redis-js\\data-structures\\hashes.md": {
-    "mtime": 1780763567.8876562,
-    "ast_hash": "5f6de33ca721ae21934f5df564642dd0",
-    "semantic_hash": "5f6de33ca721ae21934f5df564642dd0"
-  },
-  "D:\\deepslate dungeons\\.agents\\skills\\upstash-redis-js\\data-structures\\json.md": {
-    "mtime": 1780763567.8890426,
-    "ast_hash": "114b93eb01e318191056c6d28dd23154",
-    "semantic_hash": "114b93eb01e318191056c6d28dd23154"
-  },
-  "D:\\deepslate dungeons\\.agents\\skills\\upstash-redis-js\\data-structures\\lists.md": {
-    "mtime": 1780763567.8903809,
-    "ast_hash": "d0623f917679cf3569905282bade4635",
-    "semantic_hash": "d0623f917679cf3569905282bade4635"
-  },
-  "D:\\deepslate dungeons\\.agents\\skills\\upstash-redis-js\\data-structures\\sets.md": {
-    "mtime": 1780763567.891417,
-    "ast_hash": "07ecb8a13bbf6a45adc65b69f9cdcfb7",
-    "semantic_hash": "07ecb8a13bbf6a45adc65b69f9cdcfb7"
-  },
-  "D:\\deepslate dungeons\\.agents\\skills\\upstash-redis-js\\data-structures\\sorted-sets.md": {
-    "mtime": 1780763567.8929024,
-    "ast_hash": "285101c487e4bc0645094bcd41922e8b",
-    "semantic_hash": "285101c487e4bc0645094bcd41922e8b"
-  },
-  "D:\\deepslate dungeons\\.agents\\skills\\upstash-redis-js\\data-structures\\streams.md": {
-    "mtime": 1780763567.894777,
-    "ast_hash": "ebfc9c7a1f226a97e411097c9974a7ab",
-    "semantic_hash": "ebfc9c7a1f226a97e411097c9974a7ab"
-  },
-  "D:\\deepslate dungeons\\.agents\\skills\\upstash-redis-js\\data-structures\\strings.md": {
-    "mtime": 1780763567.8959901,
-    "ast_hash": "c6f21b16b9c4d0526c89f0b7d8a7ffc9",
-    "semantic_hash": "c6f21b16b9c4d0526c89f0b7d8a7ffc9"
-  },
-  "D:\\deepslate dungeons\\.agents\\skills\\upstash-redis-js\\migrations\\from-ioredis.md": {
-    "mtime": 1780763567.8991563,
-    "ast_hash": "9d91942ac951a066eb5bbdc7fc63bb25",
-    "semantic_hash": "9d91942ac951a066eb5bbdc7fc63bb25"
-  },
-  "D:\\deepslate dungeons\\.agents\\skills\\upstash-redis-js\\migrations\\from-redis-node.md": {
-    "mtime": 1780763567.9006805,
-    "ast_hash": "e97980434685a03a513350d1f9415ebd",
-    "semantic_hash": "e97980434685a03a513350d1f9415ebd"
-  },
-  "D:\\deepslate dungeons\\.agents\\skills\\upstash-redis-js\\patterns\\caching.md": {
-    "mtime": 1780763567.9039505,
-    "ast_hash": "9ee861342991a1b475a4c58fdc4f64d1",
-    "semantic_hash": "9ee861342991a1b475a4c58fdc4f64d1"
-  },
-  "D:\\deepslate dungeons\\.agents\\skills\\upstash-redis-js\\patterns\\distributed-locks.md": {
-    "mtime": 1780763567.9052894,
-    "ast_hash": "ef9b47d9aa3a0aaba6c67a8ab21791bd",
-    "semantic_hash": "ef9b47d9aa3a0aaba6c67a8ab21791bd"
-  },
-  "D:\\deepslate dungeons\\.agents\\skills\\upstash-redis-js\\patterns\\leaderboard.md": {
-    "mtime": 1780763567.9064927,
-    "ast_hash": "7e807351b1987e7a57736404528de368",
-    "semantic_hash": "7e807351b1987e7a57736404528de368"
-  },
-  "D:\\deepslate dungeons\\.agents\\skills\\upstash-redis-js\\patterns\\rate-limiting.md": {
-    "mtime": 1780763567.9080832,
-    "ast_hash": "4d8dbe195172986df22e8a13df7c1612",
-    "semantic_hash": "4d8dbe195172986df22e8a13df7c1612"
-  },
-  "D:\\deepslate dungeons\\.agents\\skills\\upstash-redis-js\\patterns\\session-management.md": {
-    "mtime": 1780763567.9093213,
-    "ast_hash": "c3a73f8a14bdbb7c69a66f96c2d0e216",
-    "semantic_hash": "c3a73f8a14bdbb7c69a66f96c2d0e216"
-  },
-  "D:\\deepslate dungeons\\.agents\\skills\\upstash-redis-js\\performance\\batching-operations.md": {
-    "mtime": 1780763567.9115026,
-    "ast_hash": "8d57e21595b423d3f488120d00093d1a",
-    "semantic_hash": "8d57e21595b423d3f488120d00093d1a"
-  },
-  "D:\\deepslate dungeons\\.agents\\skills\\upstash-redis-js\\performance\\data-serialization.md": {
-    "mtime": 1780763567.914127,
-    "ast_hash": "86760fd902740c89881f9ad26d932f14",
-    "semantic_hash": "86760fd902740c89881f9ad26d932f14"
-  },
-  "D:\\deepslate dungeons\\.agents\\skills\\upstash-redis-js\\performance\\error-handling.md": {
-    "mtime": 1780763567.916128,
-    "ast_hash": "134ed7fccae56002bd1ebe31125ff7a0",
-    "semantic_hash": "134ed7fccae56002bd1ebe31125ff7a0"
-  },
-  "D:\\deepslate dungeons\\.agents\\skills\\upstash-redis-js\\performance\\pipeline-optimization.md": {
-    "mtime": 1780763567.917806,
-    "ast_hash": "3f01c03a62d455f56e4c1148d0ebac35",
-    "semantic_hash": "3f01c03a62d455f56e4c1148d0ebac35"
-  },
-  "D:\\deepslate dungeons\\.agents\\skills\\upstash-redis-js\\performance\\redis-replicas.md": {
-    "mtime": 1780763567.9193184,
-    "ast_hash": "5c13444f04c104a92e747a77199c63e5",
-    "semantic_hash": "5c13444f04c104a92e747a77199c63e5"
-  },
-  "D:\\deepslate dungeons\\.agents\\skills\\upstash-redis-js\\performance\\ttl-expiration.md": {
-    "mtime": 1780763567.9208844,
-    "ast_hash": "96409b4be9d690305d74991a9f1b4fea",
-    "semantic_hash": "96409b4be9d690305d74991a9f1b4fea"
-  },
-  "D:\\deepslate dungeons\\.agents\\skills\\upstash-redis-js\\search\\adapters.md": {
-    "mtime": 1780763567.9230962,
-    "ast_hash": "ec406ffdd82c7f6f7bcd04331f4c917d",
-    "semantic_hash": "ec406ffdd82c7f6f7bcd04331f4c917d"
-  },
-  "D:\\deepslate dungeons\\.agents\\skills\\upstash-redis-js\\search\\commands\\aggregating.md": {
-    "mtime": 1780763567.925091,
-    "ast_hash": "0f822dea064a30b7f628c9e830b987ad",
-    "semantic_hash": "0f822dea064a30b7f628c9e830b987ad"
-  },
-  "D:\\deepslate dungeons\\.agents\\skills\\upstash-redis-js\\search\\commands\\aliases.md": {
-    "mtime": 1780763567.9271667,
-    "ast_hash": "bc256b98d0683cf7e1b9736005e874ab",
-    "semantic_hash": "bc256b98d0683cf7e1b9736005e874ab"
-  },
-  "D:\\deepslate dungeons\\.agents\\skills\\upstash-redis-js\\search\\commands\\index-management.md": {
-    "mtime": 1780763567.9281635,
-    "ast_hash": "36a0b864e8f16dc296a1ee6ec5a56bc3",
-    "semantic_hash": "36a0b864e8f16dc296a1ee6ec5a56bc3"
-  },
-  "D:\\deepslate dungeons\\.agents\\skills\\upstash-redis-js\\search\\commands\\querying.md": {
-    "mtime": 1780763567.9292002,
-    "ast_hash": "e370a4c25bfbda37a81b6c97a82888cd",
-    "semantic_hash": "e370a4c25bfbda37a81b6c97a82888cd"
-  },
-  "D:\\deepslate dungeons\\.agents\\skills\\upstash-redis-js\\search\\overview.md": {
-    "mtime": 1780763567.9311576,
-    "ast_hash": "95887fdf28d9da98959c71a0ad6151e6",
-    "semantic_hash": "95887fdf28d9da98959c71a0ad6151e6"
-  },
-  "D:\\deepslate dungeons\\.agents\\skills\\web-design-guidelines\\SKILL.md": {
-    "mtime": 1780752495.521025,
-    "ast_hash": "8d96a7f6f0c5e1908bab8faf8cd2f9b4",
-    "semantic_hash": "8d96a7f6f0c5e1908bab8faf8cd2f9b4"
-  },
-  "D:\\deepslate dungeons\\AiServerArchitecture.md": {
-    "mtime": 1781970935.0109422,
-    "ast_hash": "c25acc313facf0ddfb139e44b323a656",
-    "semantic_hash": "c25acc313facf0ddfb139e44b323a656"
-  },
-  "D:\\deepslate dungeons\\GAMEPAGE_QUICKSTART.md": {
-    "mtime": 1780853033.4580836,
-    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
-    "semantic_hash": "d41d8cd98f00b204e9800998ecf8427e"
-  },
-  "D:\\deepslate dungeons\\GAMEPAGE_README.md": {
-    "mtime": 1780853033.4706826,
-    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
-    "semantic_hash": "d41d8cd98f00b204e9800998ecf8427e"
-  },
-  "D:\\deepslate dungeons\\GAMEPAGE_SUMMARY.md": {
-    "mtime": 1780853033.4539797,
-    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
-    "semantic_hash": "d41d8cd98f00b204e9800998ecf8427e"
-  },
-  "D:\\deepslate dungeons\\GamePage_Integration_Guide.md": {
-    "mtime": 1780853033.0746684,
-    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
-    "semantic_hash": "d41d8cd98f00b204e9800998ecf8427e"
-  },
-  "D:\\deepslate dungeons\\GamePage_Progress.md": {
-    "mtime": 1780853034.1999002,
-    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
-    "semantic_hash": "d41d8cd98f00b204e9800998ecf8427e"
-  },
-  "D:\\deepslate dungeons\\LOOPS.md": {
-    "mtime": 1786687182.5528667,
-    "ast_hash": "cfd7f7b0f2ea40501a55b00de41d71bc",
-    "semantic_hash": "cfd7f7b0f2ea40501a55b00de41d71bc"
+    "mtime": 1791375000.352697,
+    "ast_hash": "4a427ec5be9fd297c38a462f27d89286",
+    "semantic_hash": ""
   },
   "D:\\deepslate dungeons\\documentations\\discussions\\security\\CSRF-vulnerablity.md": {
     "mtime": 1781097809.6379578,
@@ -1605,9 +1090,9 @@
     "semantic_hash": "e3d6af0c855fc688137c6bee84270e53"
   },
   "D:\\deepslate dungeons\\documentations\\documentations\\04-UI_DESIGN_SYSTEM.md": {
-    "mtime": 1780752495.5509267,
-    "ast_hash": "1a157fd88e6691cc9e96f6fa862c4fae",
-    "semantic_hash": "1a157fd88e6691cc9e96f6fa862c4fae"
+    "mtime": 1786952376.3153708,
+    "ast_hash": "d51410930f1253ee2bb3ccca423c8b58",
+    "semantic_hash": ""
   },
   "D:\\deepslate dungeons\\documentations\\issues\\80-GAMEPAGE-CARD-CLICK-NAVIGATION.md": {
     "mtime": 1780781885.6102664,
@@ -1615,14 +1100,14 @@
     "semantic_hash": "716b225c2e756f5f7c96f13e2eaa34df"
   },
   "D:\\deepslate dungeons\\documentations\\issues\\81-GAMEPAGE-BINARY-SEARCH-HOTNESS-CACHE.md": {
-    "mtime": 1780781885.6168804,
-    "ast_hash": "8243ccd95659a24015edfe31fe477f8c",
-    "semantic_hash": "8243ccd95659a24015edfe31fe477f8c"
+    "mtime": 1792599542.4405966,
+    "ast_hash": "04d5f79921c93b846693e817ef66aebc",
+    "semantic_hash": ""
   },
   "D:\\deepslate dungeons\\documentations\\issues\\82-GAMEPAGE-BATCH-MONGODB-FETCH.md": {
-    "mtime": 1780781885.6256216,
-    "ast_hash": "d1eb5e540bf29af4f33fb59298d55303",
-    "semantic_hash": "d1eb5e540bf29af4f33fb59298d55303"
+    "mtime": 1792599542.4416,
+    "ast_hash": "1d324be6b1b32fe1629b959d3af42d83",
+    "semantic_hash": ""
   },
   "D:\\deepslate dungeons\\documentations\\issues\\84-GAMEPAGE-FULLGAMERESPONSE-TYPE-UI.md": {
     "mtime": 1780781885.6337879,
@@ -1650,14 +1135,14 @@
     "semantic_hash": "498b2b5914e41986a7c65f71b6765d57"
   },
   "D:\\deepslate dungeons\\documentations\\issues\\89-LIKES-SYSTEM-INSTANT-WRITE.md": {
-    "mtime": 1780781885.651173,
-    "ast_hash": "1184b769d575e43e808757f310d2dfc5",
-    "semantic_hash": "1184b769d575e43e808757f310d2dfc5"
+    "mtime": 1792599542.4445987,
+    "ast_hash": "f9fb9624121b490f6baf3b07de513b18",
+    "semantic_hash": ""
   },
   "D:\\deepslate dungeons\\documentations\\issues\\90-CENTRALIZED-REDIS-QUEUES.md": {
-    "mtime": 1780781885.6599212,
-    "ast_hash": "79a60b01d580386d506f124034db43c0",
-    "semantic_hash": "79a60b01d580386d506f124034db43c0"
+    "mtime": 1792599542.446599,
+    "ast_hash": "a543578f795dc2832f4f8a57fbfd0245",
+    "semantic_hash": ""
   },
   "D:\\deepslate dungeons\\documentations\\issues\\91-STATE-SYNC-JSON-PATCH.md": {
     "mtime": 1780781885.6643035,
@@ -1670,24 +1155,24 @@
     "semantic_hash": "5c61ee1dbfecee4597b54b2a230511e9"
   },
   "D:\\deepslate dungeons\\documentations\\issues\\93-MIGRATE-TO-UPSTASH-REDIS.md": {
-    "mtime": 1780781885.6734629,
-    "ast_hash": "079083c4c90360ec301743ffcee5383e",
-    "semantic_hash": "079083c4c90360ec301743ffcee5383e"
+    "mtime": 1792599542.450449,
+    "ast_hash": "760298bbff1b957120212ace57a01c2a",
+    "semantic_hash": ""
   },
   "D:\\deepslate dungeons\\documentations\\issues\\94-REMOVE-IORedis.md": {
-    "mtime": 1780781885.676534,
-    "ast_hash": "905e2893383900629d526b986c0b6aa6",
-    "semantic_hash": "905e2893383900629d526b986c0b6aa6"
+    "mtime": 1792599542.4425972,
+    "ast_hash": "97ede2c1f538e24e4aa8f50bfd84b330",
+    "semantic_hash": ""
   },
   "D:\\deepslate dungeons\\documentations\\issues\\95-ZUSTAND-LIKES-STORE.md": {
-    "mtime": 1780781885.6806948,
-    "ast_hash": "6936a5b19dcbed2aa2b972710728bb50",
-    "semantic_hash": "6936a5b19dcbed2aa2b972710728bb50"
+    "mtime": 1792599542.451432,
+    "ast_hash": "5400c00ae8c6b9714bc7a319c49fc55b",
+    "semantic_hash": ""
   },
   "D:\\deepslate dungeons\\documentations\\issues\\RedisHotnessCacheErrorHandling.md": {
-    "mtime": 1781521853.8757408,
-    "ast_hash": "1e69d0f0bea301d6ebab8c03e10e7935",
-    "semantic_hash": "1e69d0f0bea301d6ebab8c03e10e7935"
+    "mtime": 1792599542.4544296,
+    "ast_hash": "0ae7c85a8067fc30b0c697edca258482",
+    "semantic_hash": ""
   },
   "D:\\deepslate dungeons\\documentations\\issues\\convex-authorization.md": {
     "mtime": 1781121685.2939835,
@@ -1705,24 +1190,24 @@
     "semantic_hash": "72805a15be634538cb75912fa83786f4"
   },
   "D:\\deepslate dungeons\\documentations\\problems\\03-SECURITY_AUTH_ISSUES.md": {
-    "mtime": 1781106748.1019292,
-    "ast_hash": "6190356419acdfdf1688111f6bb583f1",
-    "semantic_hash": "6190356419acdfdf1688111f6bb583f1"
+    "mtime": 1786953405.8710222,
+    "ast_hash": "0b214169666bef7452984d48cff16c53",
+    "semantic_hash": ""
   },
   "D:\\deepslate dungeons\\documentations\\problems\\04-PERFORMANCE_SCALABILITY_ISSUES.md": {
-    "mtime": 1781555433.4070022,
-    "ast_hash": "24d5d3a9246aac7471fdd99bb8a55518",
-    "semantic_hash": "24d5d3a9246aac7471fdd99bb8a55518"
+    "mtime": 1786953405.8780017,
+    "ast_hash": "c569a1fdd1c8806ca5a6f133c54aa5c4",
+    "semantic_hash": ""
   },
   "D:\\deepslate dungeons\\documentations\\problems\\05-UI_UX_DESIGN_ISSUES.md": {
-    "mtime": 1780853907.4031289,
-    "ast_hash": "1cfe7bc458b1b35a0870ed3f000bc102",
-    "semantic_hash": "1cfe7bc458b1b35a0870ed3f000bc102"
+    "mtime": 1786953405.880993,
+    "ast_hash": "42b1f401de83548d88f82d8b0233fd0f",
+    "semantic_hash": ""
   },
   "D:\\deepslate dungeons\\documentations\\problems\\06-DATA_LAYER_DATABASE_ISSUES.md": {
-    "mtime": 1781555936.4334812,
-    "ast_hash": "1e9d75f02c8e1e0457be45aa7fdc42d6",
-    "semantic_hash": "1e9d75f02c8e1e0457be45aa7fdc42d6"
+    "mtime": 1786953405.885215,
+    "ast_hash": "8b9d6524a3efae56ce14913633c86f11",
+    "semantic_hash": ""
   },
   "D:\\deepslate dungeons\\documentations\\problems\\07-ARCHITECTURE_CODE_QUALITY_ISSUES.md": {
     "mtime": 1780853885.8264127,
@@ -1743,5 +1228,505 @@
     "mtime": 1780853735.2142577,
     "ast_hash": "d58d0f375848fab8b529cf8a11263476",
     "semantic_hash": "d58d0f375848fab8b529cf8a11263476"
+  },
+  "D:\\deepslate dungeons\\app\\api\\convertUrl\\ConvertGameImages\\route.test.ts": {
+    "mtime": 1792655997.6365597,
+    "ast_hash": "d4ec2fa26a0c06d0fe105a96ffbfa854",
+    "semantic_hash": ""
+  },
+  "D:\\deepslate dungeons\\app\\api\\convertUrl\\route.test.ts": {
+    "mtime": 1795415041.7718377,
+    "ast_hash": "273aa1414acc4a35332d0d59d1e239b5",
+    "semantic_hash": ""
+  },
+  "D:\\deepslate dungeons\\app\\api\\games\\batch-queue\\route.ts": {
+    "mtime": 1792598400.1089587,
+    "ast_hash": "63f2ae4ebeda0e18d3219f9d3036cc77",
+    "semantic_hash": ""
+  },
+  "D:\\deepslate dungeons\\app\\api\\games\\batch-result\\[requestId]\\route.ts": {
+    "mtime": 1792598430.8008573,
+    "ast_hash": "97c5de940cfb2825b0421c593f3f69fb",
+    "semantic_hash": ""
+  },
+  "D:\\deepslate dungeons\\app\\api\\push\\pushGames.test.ts": {
+    "mtime": 1792656217.6683376,
+    "ast_hash": "0dea4f99c1d463fab6f28d87db35097d",
+    "semantic_hash": ""
+  },
+  "D:\\deepslate dungeons\\app\\api\\push\\route.test.ts": {
+    "mtime": 1791377129.9597461,
+    "ast_hash": "c6e54d76e4f565462687c6dba19fe93f",
+    "semantic_hash": ""
+  },
+  "D:\\deepslate dungeons\\app\\api\\workers\\route.ts": {
+    "mtime": 1795177825.2579913,
+    "ast_hash": "24788f23edb9442dae6eb123d64b2ac4",
+    "semantic_hash": ""
+  },
+  "D:\\deepslate dungeons\\app\\template.tsx": {
+    "mtime": 1786957635.5169227,
+    "ast_hash": "1bb26de882e1e765ae5942fcbede5ddb",
+    "semantic_hash": ""
+  },
+  "D:\\deepslate dungeons\\components\\adventures\\cards\\cards-grid.test.tsx": {
+    "mtime": 1795174573.9904046,
+    "ast_hash": "7835f61d87e37be32f2081e5aa4d1780",
+    "semantic_hash": ""
+  },
+  "D:\\deepslate dungeons\\components\\game\\PlayScreen.test.tsx": {
+    "mtime": 1793107685.2687252,
+    "ast_hash": "9dfeb798daead907329c7a3ca07a05ec",
+    "semantic_hash": ""
+  },
+  "D:\\deepslate dungeons\\components\\game\\ScenarioEntry.test.tsx": {
+    "mtime": 1793107593.9998336,
+    "ast_hash": "0dd4503c543c073b0bc8a728e71f84fe",
+    "semantic_hash": ""
+  },
+  "D:\\deepslate dungeons\\components\\game\\play\\ExitModal.tsx": {
+    "mtime": 1795112612.663635,
+    "ast_hash": "46af330da1f98c3271d31572f1dd3ff7",
+    "semantic_hash": ""
+  },
+  "D:\\deepslate dungeons\\components\\game\\play\\MatrixView.test.tsx": {
+    "mtime": 1796746636.9544737,
+    "ast_hash": "69cee2d044f94b129058baf686e19307",
+    "semantic_hash": ""
+  },
+  "D:\\deepslate dungeons\\components\\game\\play\\MatrixView.tsx": {
+    "mtime": 1796746546.9434211,
+    "ast_hash": "2f9356d5ae9755c2a7f9ecee0762bf65",
+    "semantic_hash": ""
+  },
+  "D:\\deepslate dungeons\\components\\game\\play\\MoveInput.tsx": {
+    "mtime": 1795112581.4678566,
+    "ast_hash": "0e6f1ba4f1148c951e996421a36dc73d",
+    "semantic_hash": ""
+  },
+  "D:\\deepslate dungeons\\components\\game\\play\\PlayHeader.tsx": {
+    "mtime": 1795112521.647711,
+    "ast_hash": "2fdbeffe1007aec9dd24b897a1f7eb4a",
+    "semantic_hash": ""
+  },
+  "D:\\deepslate dungeons\\components\\game\\play\\StoryPanel.tsx": {
+    "mtime": 1796746576.5922477,
+    "ast_hash": "63678d5ad6a767c375a2966f7d980313",
+    "semantic_hash": ""
+  },
+  "D:\\deepslate dungeons\\components\\game\\play\\constants.ts": {
+    "mtime": 1795112347.6443436,
+    "ast_hash": "83e1c9ad1f4ebd8b1e3c4794009c5820",
+    "semantic_hash": ""
+  },
+  "D:\\deepslate dungeons\\components\\game\\play\\types.ts": {
+    "mtime": 1796746515.1178834,
+    "ast_hash": "d38703925ee7c41479145205fdcff07a",
+    "semantic_hash": ""
+  },
+  "D:\\deepslate dungeons\\components\\game\\play\\usePlaySession.ts": {
+    "mtime": 1796746605.4073403,
+    "ast_hash": "245d56803f8d1b9c54ef8df456135684",
+    "semantic_hash": ""
+  },
+  "D:\\deepslate dungeons\\components\\game\\play\\useSaveControls.ts": {
+    "mtime": 1795112453.6019578,
+    "ast_hash": "fad8efcc4aa4be34a62b30764a0e3d74",
+    "semantic_hash": ""
+  },
+  "D:\\deepslate dungeons\\components\\shared\\FittedImage.test.tsx": {
+    "mtime": 1795475516.5980582,
+    "ast_hash": "6f37854519bb0642a14ec598043c9c31",
+    "semantic_hash": ""
+  },
+  "D:\\deepslate dungeons\\db\\backfill-mongo.mjs": {
+    "mtime": 1792650134.7473865,
+    "ast_hash": "0d7a2b21a90cc209dbeb3de4018b89ef",
+    "semantic_hash": ""
+  },
+  "D:\\deepslate dungeons\\db\\backfill-tiny-images.mjs": {
+    "mtime": 1795415451.5739143,
+    "ast_hash": "01a0b0f65a35bf9021942b4d4ef1049c",
+    "semantic_hash": ""
+  },
+  "D:\\deepslate dungeons\\db\\reset-data.mjs": {
+    "mtime": 1792650999.9405184,
+    "ast_hash": "9c9f45f51fda175454bef1c379cf9a98",
+    "semantic_hash": ""
+  },
+  "D:\\deepslate dungeons\\hooks\\form.test.ts": {
+    "mtime": 1791377588.690607,
+    "ast_hash": "9beea8e43040b6933b6701144215d826",
+    "semantic_hash": ""
+  },
+  "D:\\deepslate dungeons\\hooks\\gameForm.localStorage.test.tsx": {
+    "mtime": 1792657055.0616164,
+    "ast_hash": "d04775b4043e79bb37b91410750b64cc",
+    "semantic_hash": ""
+  },
+  "D:\\deepslate dungeons\\hooks\\gameForm.test.ts": {
+    "mtime": 1791375839.2523837,
+    "ast_hash": "6c635272d38f485a0eaeaa68d0330cdb",
+    "semantic_hash": ""
+  },
+  "D:\\deepslate dungeons\\hooks\\useFormState.test.ts": {
+    "mtime": 1791375839.25136,
+    "ast_hash": "58a670d010a0a0a2ef2f81bc25fd2621",
+    "semantic_hash": ""
+  },
+  "D:\\deepslate dungeons\\hooks\\useIdempotentRequest.test.ts": {
+    "mtime": 1791377588.6936107,
+    "ast_hash": "95d0c54850d529dfc18174f883a1894f",
+    "semantic_hash": ""
+  },
+  "D:\\deepslate dungeons\\instrumentation.ts": {
+    "mtime": 1795416753.3376203,
+    "ast_hash": "158f64dd978b7421e875f250b9e3dbb2",
+    "semantic_hash": ""
+  },
+  "D:\\deepslate dungeons\\lib\\gameSeed.ts": {
+    "mtime": 1793103889.1342423,
+    "ast_hash": "99eafe615b8ac20c73eaee6306164c3b",
+    "semantic_hash": ""
+  },
+  "D:\\deepslate dungeons\\lib\\gamesFormValidation.test.ts": {
+    "mtime": 1791375776.1044672,
+    "ast_hash": "537d232ee4d3fe7782da86b5c4198f55",
+    "semantic_hash": ""
+  },
+  "D:\\deepslate dungeons\\lib\\hero-image.ts": {
+    "mtime": 1795421819.040974,
+    "ast_hash": "de89cf6fb252a07f5816c944faf2c478",
+    "semantic_hash": ""
+  },
+  "D:\\deepslate dungeons\\lib\\playClient.test.ts": {
+    "mtime": 1791376402.8881147,
+    "ast_hash": "ac2c8ff233ee34ec223a864d6ce171db",
+    "semantic_hash": ""
+  },
+  "D:\\deepslate dungeons\\lib\\saveFile.test.ts": {
+    "mtime": 1793107492.7493312,
+    "ast_hash": "233b99bcee1e9511a02a0a682bd91f66",
+    "semantic_hash": ""
+  },
+  "D:\\deepslate dungeons\\lib\\saveFile.ts": {
+    "mtime": 1793107135.3385317,
+    "ast_hash": "828214238eae1bd59d163be96d2234ec",
+    "semantic_hash": ""
+  },
+  "D:\\deepslate dungeons\\lib\\scenarios.test.ts": {
+    "mtime": 1793107336.0621848,
+    "ast_hash": "21f84b26d2b78e5844de976637dfee9f",
+    "semantic_hash": ""
+  },
+  "D:\\deepslate dungeons\\lib\\workers.ts": {
+    "mtime": 1795177734.3121188,
+    "ast_hash": "d0add4e41ee809c9cf1a5e229ba9b5b9",
+    "semantic_hash": ""
+  },
+  "D:\\deepslate dungeons\\lib\\workers\\config.ts": {
+    "mtime": 1795177534.6381872,
+    "ast_hash": "50d931f54b8ec49c6a72a874da8bec94",
+    "semantic_hash": ""
+  },
+  "D:\\deepslate dungeons\\lib\\workers\\runner.test.ts": {
+    "mtime": 1795178261.8802114,
+    "ast_hash": "3fafcec96a570e8bb8b88cb05bf7dd40",
+    "semantic_hash": ""
+  },
+  "D:\\deepslate dungeons\\lib\\workers\\runner.ts": {
+    "mtime": 1795178406.2179666,
+    "ast_hash": "21b87465f057557c7b3c3c447bbf24e5",
+    "semantic_hash": ""
+  },
+  "D:\\deepslate dungeons\\lib\\workers\\state.ts": {
+    "mtime": 1795177579.5165255,
+    "ast_hash": "688e054a65f778333f92f2ba27f84ceb",
+    "semantic_hash": ""
+  },
+  "D:\\deepslate dungeons\\lib\\workers\\ticks.ts": {
+    "mtime": 1795112640.9011853,
+    "ast_hash": "9dfa12bfb96b85879d78a57dc0584c61",
+    "semantic_hash": ""
+  },
+  "D:\\deepslate dungeons\\stores\\game-saves.ts": {
+    "mtime": 1793107487.280143,
+    "ast_hash": "ab13d95a2c7d0844c4acab1c1c072425",
+    "semantic_hash": ""
+  },
+  "D:\\deepslate dungeons\\stores\\likes-store.test.ts": {
+    "mtime": 1791376402.8891172,
+    "ast_hash": "4212830593baac7f98c8653121eed95c",
+    "semantic_hash": ""
+  },
+  "D:\\deepslate dungeons\\ui\\FormUI\\imageComponent.test.tsx": {
+    "mtime": 1792655648.2932131,
+    "ast_hash": "92a815fb7da727dfc6254380c510df76",
+    "semantic_hash": ""
+  },
+  "D:\\deepslate dungeons\\ui\\primitives\\motion.tsx": {
+    "mtime": 1791373794.8043597,
+    "ast_hash": "79f92e823d5843419b325b8d026c964f",
+    "semantic_hash": ""
+  },
+  "D:\\deepslate dungeons\\ui\\primitives\\primitives.test.tsx": {
+    "mtime": 1791376232.5665054,
+    "ast_hash": "e3888bc0d87b9c6afbab2d8922ca5d3b",
+    "semantic_hash": ""
+  },
+  "D:\\deepslate dungeons\\ui\\primitives\\text-field.ts": {
+    "mtime": 1791374289.0072045,
+    "ast_hash": "266e05b4efcd3aa237692107f1f2cf97",
+    "semantic_hash": ""
+  },
+  "D:\\deepslate dungeons\\utilities\\FormUtils.test.ts": {
+    "mtime": 1791375734.788857,
+    "ast_hash": "3a574405a03f594e63a2f2f8f2ff64d3",
+    "semantic_hash": ""
+  },
+  "D:\\deepslate dungeons\\utilities\\clientUtilities\\codexBatch.test.ts": {
+    "mtime": 1795174335.6630387,
+    "ast_hash": "377f5cc17216d7d221329f731094adf5",
+    "semantic_hash": ""
+  },
+  "D:\\deepslate dungeons\\utilities\\clientUtilities\\codexBatch.ts": {
+    "mtime": 1795173895.3579109,
+    "ast_hash": "db2b80440649cf2668e4d31e9e833e0c",
+    "semantic_hash": ""
+  },
+  "D:\\deepslate dungeons\\utilities\\clientUtilities\\codexCache.ts": {
+    "mtime": 1795174511.2620897,
+    "ast_hash": "50ba17b0dfd653c6bf5a2b0e36cf74b3",
+    "semantic_hash": ""
+  },
+  "D:\\deepslate dungeons\\utilities\\clientUtilities\\gameDraftStorage.test.ts": {
+    "mtime": 1792655481.4387493,
+    "ast_hash": "0c116172d696b4cf72be32bb4289450a",
+    "semantic_hash": ""
+  },
+  "D:\\deepslate dungeons\\utilities\\clientUtilities\\gameDraftStorage.ts": {
+    "mtime": 1792654516.4426205,
+    "ast_hash": "ed5b62b0c5d979e89e7e5953a9ac8f3e",
+    "semantic_hash": ""
+  },
+  "D:\\deepslate dungeons\\utilities\\errorHandler.test.ts": {
+    "mtime": 1791376549.6230903,
+    "ast_hash": "c423317852a8ccd1a0878b297d62dca3",
+    "semantic_hash": ""
+  },
+  "D:\\deepslate dungeons\\utilities\\error\\classify.ts": {
+    "mtime": 1795112267.9997187,
+    "ast_hash": "c3b71face1314ec5300ed968fcecabd2",
+    "semantic_hash": ""
+  },
+  "D:\\deepslate dungeons\\utilities\\error\\classifyStatus.ts": {
+    "mtime": 1795112267.9997187,
+    "ast_hash": "01601297359e17c3e845c3ddff1ed8dc",
+    "semantic_hash": ""
+  },
+  "D:\\deepslate dungeons\\utilities\\error\\helpers.ts": {
+    "mtime": 1795112310.8930445,
+    "ast_hash": "308aa0245d7a247468be29e17575067b",
+    "semantic_hash": ""
+  },
+  "D:\\deepslate dungeons\\utilities\\error\\mapToComponent.ts": {
+    "mtime": 1795112268.0047197,
+    "ast_hash": "53dfbc11bee3d7633c5ad1c2eae76dec",
+    "semantic_hash": ""
+  },
+  "D:\\deepslate dungeons\\utilities\\error\\toast.ts": {
+    "mtime": 1795112267.9997187,
+    "ast_hash": "49e54a53b4ae11d9ad63b68ba765c2d2",
+    "semantic_hash": ""
+  },
+  "D:\\deepslate dungeons\\utilities\\error\\wrappers.ts": {
+    "mtime": 1795112310.8940444,
+    "ast_hash": "1d8c609b26e9ac03e4bdf81631085dc5",
+    "semantic_hash": ""
+  },
+  "D:\\deepslate dungeons\\utilities\\gameFetch\\common.ts": {
+    "mtime": 1795112224.2258794,
+    "ast_hash": "4a25dbf4c274758042ac3eaac3e617c3",
+    "semantic_hash": ""
+  },
+  "D:\\deepslate dungeons\\utilities\\gameFetch\\enqueue.ts": {
+    "mtime": 1795112224.2258794,
+    "ast_hash": "1fcc5238200b2c443a65444950c67e16",
+    "semantic_hash": ""
+  },
+  "D:\\deepslate dungeons\\utilities\\gameFetch\\processor.ts": {
+    "mtime": 1795112251.363266,
+    "ast_hash": "5714e61d8b6d56bbe76ba98ae0738811",
+    "semantic_hash": ""
+  },
+  "D:\\deepslate dungeons\\utilities\\gameFetch\\results.ts": {
+    "mtime": 1795112273.3364418,
+    "ast_hash": "619c41138025e91735fb4e7fe506e3c3",
+    "semantic_hash": ""
+  },
+  "D:\\deepslate dungeons\\utilities\\hotness\\compression.ts": {
+    "mtime": 1795112313.848676,
+    "ast_hash": "82c4673af43f4560712f1869a1cea76c",
+    "semantic_hash": ""
+  },
+  "D:\\deepslate dungeons\\utilities\\hotness\\constants.ts": {
+    "mtime": 1795112305.5195272,
+    "ast_hash": "5f9dcad65d28f48adf7731734a2037cf",
+    "semantic_hash": ""
+  },
+  "D:\\deepslate dungeons\\utilities\\hotness\\hit.ts": {
+    "mtime": 1795112386.3115544,
+    "ast_hash": "fd38144cae6238327ea0829112c10a19",
+    "semantic_hash": ""
+  },
+  "D:\\deepslate dungeons\\utilities\\hotness\\hotness.ts": {
+    "mtime": 1795112342.462978,
+    "ast_hash": "471680eabf57a24f4b2b0f226b97facd",
+    "semantic_hash": ""
+  },
+  "D:\\deepslate dungeons\\utilities\\hotness\\index.ts": {
+    "mtime": 1795112453.9259312,
+    "ast_hash": "1a55b1c7b941d59903221df8880aa1b6",
+    "semantic_hash": ""
+  },
+  "D:\\deepslate dungeons\\utilities\\hotness\\miss.ts": {
+    "mtime": 1795112413.9900506,
+    "ast_hash": "6b6ed7dd73b7ae7f2adfc4ae72c97b70",
+    "semantic_hash": ""
+  },
+  "D:\\deepslate dungeons\\utilities\\hotness\\queries.ts": {
+    "mtime": 1795112431.1312692,
+    "ast_hash": "3e8d4e9ec51ddfc6d106bd10b9f8431d",
+    "semantic_hash": ""
+  },
+  "D:\\deepslate dungeons\\utilities\\hotness\\state.ts": {
+    "mtime": 1795112366.627201,
+    "ast_hash": "fcef6fcf5fb87cb5f52c769f82d7c387",
+    "semantic_hash": ""
+  },
+  "D:\\deepslate dungeons\\utilities\\tinyPreview.test.ts": {
+    "mtime": 1795415068.8419685,
+    "ast_hash": "708792f7e843e2e90084d410a06c3ef3",
+    "semantic_hash": ""
+  },
+  "D:\\deepslate dungeons\\utilities\\tinyPreview.ts": {
+    "mtime": 1795415335.0634763,
+    "ast_hash": "abe729d7ae90d9e2e1239302a2ac7f5d",
+    "semantic_hash": ""
+  },
+  "D:\\deepslate dungeons\\utilities\\utils.test.ts": {
+    "mtime": 1791376402.890114,
+    "ast_hash": "c3360a1fe5a0dcb50cd2a0ef5fc6ce5f",
+    "semantic_hash": ""
+  },
+  "D:\\deepslate dungeons\\vitest.config.ts": {
+    "mtime": 1791376697.3736815,
+    "ast_hash": "c5523861e97d02d4892712162c289e88",
+    "semantic_hash": ""
+  },
+  "D:\\deepslate dungeons\\vitest.setup.ts": {
+    "mtime": 1791396782.488607,
+    "ast_hash": "8c762929b02515817a2a5939c85cc5cf",
+    "semantic_hash": ""
+  },
+  "D:\\deepslate dungeons\\docker.yml": {
+    "mtime": 1794890563.996195,
+    "ast_hash": "a619e131f324d65da7e378b19eae4a3e",
+    "semantic_hash": ""
+  },
+  "D:\\deepslate dungeons\\documentations\\issues\\96-DB-MIGRATOR-NOT-RUNNABLE.md": {
+    "mtime": 1792652970.0084217,
+    "ast_hash": "da59f7ed4d25a76aed9a486b8987cf6a",
+    "semantic_hash": ""
+  },
+  "D:\\deepslate dungeons\\legacy-documentations\\AiServerArchitecture.md": {
+    "mtime": 1781970935.0109422,
+    "ast_hash": "c25acc313facf0ddfb139e44b323a656",
+    "semantic_hash": ""
+  },
+  "D:\\deepslate dungeons\\legacy-documentations\\GAMEPAGE_QUICKSTART.md": {
+    "mtime": 1780853033.4580836,
+    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "semantic_hash": ""
+  },
+  "D:\\deepslate dungeons\\legacy-documentations\\GAMEPAGE_README.md": {
+    "mtime": 1780853033.4706826,
+    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "semantic_hash": ""
+  },
+  "D:\\deepslate dungeons\\legacy-documentations\\GAMEPAGE_SUMMARY.md": {
+    "mtime": 1780853033.4539797,
+    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "semantic_hash": ""
+  },
+  "D:\\deepslate dungeons\\legacy-documentations\\GamePage_Integration_Guide.md": {
+    "mtime": 1780853033.0746684,
+    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "semantic_hash": ""
+  },
+  "D:\\deepslate dungeons\\legacy-documentations\\GamePage_Progress.md": {
+    "mtime": 1780853034.1999002,
+    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "semantic_hash": ""
+  },
+  "D:\\deepslate dungeons\\legacy-documentations\\LOOPS.md": {
+    "mtime": 1786687182.5528667,
+    "ast_hash": "cfd7f7b0f2ea40501a55b00de41d71bc",
+    "semantic_hash": ""
+  },
+  "D:\\deepslate dungeons\\legacy-documentations\\posthog-setup-report.md": {
+    "mtime": 1778324112.305062,
+    "ast_hash": "15f0e371a3798e07eaf10b3f142e6b7d",
+    "semantic_hash": ""
+  },
+  "D:\\deepslate dungeons\\review.d\\README.md": {
+    "mtime": 1795112064.1571703,
+    "ast_hash": "850c2e23782ab6146103b743954c1ad2",
+    "semantic_hash": ""
+  },
+  "D:\\deepslate dungeons\\review.d\\errorHandler.md": {
+    "mtime": 1795112699.0549288,
+    "ast_hash": "e88f67dbc996be0b60635f6b70dbd7b0",
+    "semantic_hash": ""
+  },
+  "D:\\deepslate dungeons\\review.d\\gameFetchPipeline.md": {
+    "mtime": 1795112522.4589283,
+    "ast_hash": "9b57be85e8f57a6b042cd7de1709bc43",
+    "semantic_hash": ""
+  },
+  "D:\\deepslate dungeons\\review.d\\hotnessCache.md": {
+    "mtime": 1795112660.145965,
+    "ast_hash": "0ae618b2a1d937b4962e66e7b05ddfff",
+    "semantic_hash": ""
+  },
+  "D:\\deepslate dungeons\\review.d\\playScreen.md": {
+    "mtime": 1795112978.756823,
+    "ast_hash": "b27344d0d32a73e8bd69a3cea3b0e956",
+    "semantic_hash": ""
+  },
+  "D:\\deepslate dungeons\\review.d\\workers.md": {
+    "mtime": 1795112737.5494936,
+    "ast_hash": "139e20bd224427057968fcb9afff6bea",
+    "semantic_hash": ""
+  },
+  "D:\\deepslate dungeons\\review.md": {
+    "mtime": 1795118326.2574399,
+    "ast_hash": "d60dda4344670e0cecba84144d312003",
+    "semantic_hash": ""
+  },
+  "D:\\deepslate dungeons\\.clerk\\.tmp\\keyless.json": {
+    "mtime": 1779877945.794526,
+    "ast_hash": "60928a3967ff6c5ecca88caadb86ebbe",
+    "semantic_hash": ""
+  },
+  "D:\\deepslate dungeons\\next-env.d.ts": {
+    "mtime": 1797614534.0886753,
+    "ast_hash": "d0f8375ae1199dc7acd3977fc33b78b8",
+    "semantic_hash": ""
+  },
+  "D:\\deepslate dungeons\\.clerk\\.tmp\\README.md": {
+    "mtime": 1779877945.7933364,
+    "ast_hash": "4836f69292e3b5045ec81cee9ed0b2cf",
+    "semantic_hash": ""
   }
 }

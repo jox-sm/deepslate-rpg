@@ -15,7 +15,7 @@
 [![PostHog](https://img.shields.io/badge/PostHog-analytics-1d4aff)](https://posthog.com)
 [![Zod](https://img.shields.io/badge/Zod-4-3e67b1)](https://zod.dev)
 
-> **45 GitHub issues (#48–#95) · dependency-mapped · knowledge-graphed · fully documented in [`documentations/issues/`](documentations/issues/)**
+> **46 GitHub issues (#48–#96) · dependency-mapped · knowledge-graphed · indexed in [`documentations/issues/`](documentations/issues/)**
 
 ---
 
@@ -27,6 +27,7 @@
 - [Architecture](#architecture)
 - [Data flow](#data-flow)
 - [Project structure](#project-structure)
+- [GitHub language breakdown](#github-language-breakdown)
 - [UI design system](#ui-design-system)
 - [Issue landscape](#issue-landscape)
 - [What's unfinished](#whats-unfinished)
@@ -60,7 +61,7 @@ Hit publish and the data flows through an Upstash-Redis-backed queue into the ri
 
 ### Current status
 
-The app ships a working create-flow (wizard → API → worker → DB), a home page with a paginated cards grid, the **GamePage detail view** (`/game/[uuid]`), the **Play screen** (`/play`) with catalog-game seeding and an in-memory **save vault** (zustand) plus a **Save button** that downloads a whole-vault JSON file (importable back into the scenario list), a client **likes store** with optimistic updates, the **hotness cache**, and an **AI server integration** that relays to a FastAPI backend (also available via Docker + docker-compose — see `Dockerfile` here and `docker-compose.yml` in the AI repo). Clerk powers authentication and Convex is an opt-in realtime scaffold (not on the primary write path). The largest remaining gaps are production hardening items — audit logging, WAF + request signing, monitoring/alerting, and transactional guarantees across Postgres + MongoDB.
+The app ships a game creation flow, paginated campaign cards, the **GamePage detail view** (`/game/[uuid]`), and the **Play screen** (`/play`) with catalog-game seeding and an in-memory save vault. Cover uploads store a full WebP plus a tiny preview; cards use the preview while the full image loads. Queue work runs inline where needed and through an on-demand worker pool that stops after 20 seconds without work. The app also includes optimistic likes, the hotness cache, and a FastAPI relay for play requests. Clerk handles authentication; Convex remains an opt-in realtime scaffold outside the primary write path. Production hardening gaps include audit logging, WAF and request signing, monitoring, and transactional guarantees across Postgres and MongoDB.
 
 ---
 
@@ -156,7 +157,8 @@ Full dependency list: [`package.json`](package.json).
 │                          BACKEND SERVICES                                 │
 │                                                                           │
 │  ┌────────────────────────────────────────────────────────────────────┐  │
-│  │                     Background Worker                              │  │
+│  │                   On-demand Worker Pool                            │  │
+│  │  POST /api/workers or queue writes wake the pool                   │  │
 │  │  utilities/pull.ts — drainLikes / drainGames                       │  │
 │  │  lib/GamesInsert.ts — processGamesQueue()                          │  │
 │  │  → Dequeues jobs from Upstash Redis                                │  │
@@ -189,19 +191,12 @@ Full dependency list: [`package.json`](package.json).
 │  │  │ games:list      │  │ game:{uuid}    │  │ cache:ids (sorted)  │  │  │
 │  │  │ (paginated)     │  │ (single game)  │  │ for pagination     │  │  │
 │  │  └─────────────────┘  └────────────────┘  └─────────────────────┘  │  │
-│  │  warmUpCache() populates all three on startup                       │  │
+│  │  warmUpCache() runs on a cache miss or worker tick                  │  │
 │  └────────────────────────────────────────────────────────────────────┘  │
 └──────────────────────────────────────────────────────────────────────────┘
 ```
 
-**Core abstractions** (most-connected nodes per knowledge graph):
-
-- `classifyError()` — 62 edges (unified error classification across all modules)
-- `cn()` — 31 edges (class-merge helper used everywhere)
-- `retry()` — 30 edges (DB/Redis resilience wrapper)
-- `tryApiRoute()` — 22 edges (request boundary wrapper)
-- `validateJWTMiddleware()` — 20 edges (auth gate)
-- `@upstash/redis SDK` — 15 edges (cache + queue)
+The generated [Graphify report](graphify-out/GRAPH_REPORT.md) summarizes the current code graph and its connected modules.
 
 ---
 
@@ -211,11 +206,13 @@ Full dependency list: [`package.json`](package.json).
 
 ```
 CreateForm wizard
-  → POST /api/push (validate, generate UUID v7, push to Redis queue, withIdempotency)
-  → Background worker (utilities/pull.ts → lib/GamesInsert.ts: processGamesQueue)
+  → POST /api/convertUrl (full WebP plus tiny preview URL)
+  → POST /api/push or /api/push/pushGames (validate, idempotency, enqueue)
+  → inline drains and/or on-demand worker pool (utilities/pull.ts, lib/GamesInsert.ts)
     → insertGame() to Neon PostgreSQL (catalog: name, desc, tags, likes)
     → Game.insertMany() to MongoDB (nested: characters, maps, items)
-    → warmUpCache() backfills Redis
+    → tiny_image stored with the catalog record; Redis caches preview URLs
+    → warmUpCache() primes Redis when requested
   → Client polls or redirects to home page
 ```
 
@@ -312,7 +309,8 @@ deepslate dungeons/
 │       ├── convertUrl/           # POST (image upload), POST ConvertGameImages
 │       ├── ai-server/            # [...path] relay to FastAPI
 │       ├── drain/                # GET (queue drain)
-│       └── test/                 # Test supabase auth
+│       ├── workers/              # GET status, POST wake for on-demand workers
+│       └── test-supabase-auth/   # Supabase auth smoke route
 │
 ├── components/
 │   ├── adventures/               # CreateForm wizard, CardsGrid, ProfileCard
@@ -320,7 +318,7 @@ deepslate dungeons/
 │   ├── background/               # Sidebar, ProfileMenu, layout shells
 │   ├── game/                     # GamePage + Play: GameHeader, CharacterTabs, MapList,
 │   │                             #   ItemGrid, PlayScreen, PlayGate, ScenarioEntry
-│   └── shared/                   # FittedImage (next/image wrapper)
+│   └── shared/                   # FittedImage (next/image + tiny preview)
 │
 ├── convex/                       # Convex schema + functions (opt-in realtime)
 │   ├── schema.ts                 # games, characters, maps, items tables
@@ -344,6 +342,7 @@ deepslate dungeons/
 │   ├── playClient.ts             # Play-flow calls (queue/output/memory/counter)
 │   ├── gameSeed.ts               # Catalog-game session seed (sessionStorage, single-use)
 │   ├── saveFile.ts               # Save-vault snapshot build/download/import
+│   ├── workers/                  # On-demand queue, fetch, and cache ticks
 │   └── middleware/
 │       └── rate-limit.ts         # Bottleneck.Group per-IP
 │
@@ -353,6 +352,7 @@ deepslate dungeons/
 │
 ├── utilities/
 │   ├── clientUtilities/          # Browser-only helpers (useGameCache, useGamePreload)
+│   ├── tinyPreview.ts            # Tiny WebP uploads and Redis URL lookup
 │   ├── imagesUtils.ts            # WebP conversion (quality 80), base64, upload controller
 │   ├── hotnessCache.ts           # Binary-search hotness cache + pako-gzip
 │   ├── hotnessCacheWithRetry.ts  # redisWithExponentialRetry()
@@ -374,7 +374,7 @@ deepslate dungeons/
 │
 ├── ui/
 │   ├── primitives/               # Button, Card, Input, Textarea, Label, ErrorPageShell
-│   └── notifications/            # use-toast, toaster (Radix-based)
+│   └── notifications/            # Sonner-backed use-toast and toaster
 │
 ├── exceptions/                   # Importable error pages
 │   ├── errorPages/               # NotFound (404), ServerError (500), Forbidden (403),
@@ -401,21 +401,28 @@ deepslate dungeons/
 │   ├── problems/                 # Security audit + known performance issues
 │   ├── features/                 # Feature specs (GamePage, DataStructures)
 │   ├── discussions/              # Security discussions (CSRF, idempotency, etc.)
-│   └── issues/                   # 45 documented GitHub issues (#48–#95)
+│   └── issues/                   # 46 documented GitHub issues (#48–#96)
 │
 ├── graphify-out/                 # Auto-extracted knowledge graph
-│   ├── GRAPH_REPORT.md           # Full audit (1,297 nodes, 2,238 edges, 108 communities)
+│   ├── GRAPH_REPORT.md           # Current project graph report
 │   ├── graph.html                # Interactive browser graph
 │   ├── graph.json                # Raw graph data
 │   └── .graphify_labels.json     # Human-readable community labels
 │
-├── .agents/skills/               # Project-local agent skills
+├── .agents/skills/               # Bundled agent skills (omitted from language stats)
+├── .claude/skills/               # Companion skill copies
+├── .opencode/plugins/            # Development tooling plugins
+├── .graphifyignore               # Excludes skills and Archify output from Graphify
 ├── proxy.ts                      # Clerk middleware (route protection)
 ├── next.config.ts                # Supabase hostname, next/image qualities [75, 85]
 ├── instrumentation-client.ts     # PostHog client init
 ├── package.json
 └── README.md                     # ← you are here
 ```
+
+## GitHub language breakdown
+
+The GitHub language bar is configured to reflect application source. JavaScript, JSX, and JavaScript module files are excluded; generated Convex output, first-party project Markdown, and bundled agent/tooling trees are omitted as well. TypeScript and TSX application files remain detectable. npm dependencies live in ignored `node_modules/`, so they do not enter the repository's language counts.
 
 ---
 
@@ -458,7 +465,7 @@ Full design system: [`documentations/documentations/04-UI_DESIGN_SYSTEM.md`](doc
 
 ## Issue landscape
 
-**45 documented issues (#48–#95) · dependency-mapped · knowledge-graphed · fully documented in [`documentations/issues/`](documentations/issues/)** with: problem description, root cause, solution, code examples, dependency tracking, and verification checklists. These docs are kept as the historical record of how each problem was analyzed and resolved — they are **not** modified when the code catches up.
+**46 documented issues (#48–#96) · dependency-mapped · knowledge-graphed · indexed in [`documentations/issues/`](documentations/issues/)** with problem descriptions, root causes, solutions, dependencies, and verification notes. Closed issue reports remain historical records; the index is updated as new issues are added.
 
 ### Dependency graph
 
@@ -565,7 +572,7 @@ From [`documentations/problems/01-SECURITY_VULNERABILITIES.md`](documentations/p
 
 ### 🟨 Knowledge graph blind spots
 
-The auto-extracted graph ([`graphify-out/GRAPH_REPORT.md`](graphify-out/GRAPH_REPORT.md)) flagged **462 isolated nodes** with one or fewer connections (e.g. `.svg` assets, plugin package metadata). These are files, types, and utilities that may lack documentation or integration tracking. See the full report for the isolated node list.
+The auto-extracted graph ([`graphify-out/GRAPH_REPORT.md`](graphify-out/GRAPH_REPORT.md)) records the current project modules and their connections. Use its report for the current graph metrics and node details.
 
 ---
 
@@ -609,43 +616,13 @@ The codebase is auto-extracted into a navigable knowledge graph via [graphify](h
 
 | Metric | Value |
 |--------|-------|
-| Nodes | 1,297 |
-| Edges | 2,238 |
-| Communities | 108 (81 shown, 27 thin omitted) |
-| Extraction confidence | 94% extracted, 6% inferred |
-| Import cycles | None detected |
+| Nodes | 2,980 |
+| Edges | 4,552 |
+| Communities | 224 (187 shown, 37 thin omitted) |
+| Extraction confidence | 98% extracted, 2% inferred |
+| Scope | Project code and docs; bundled skills, the skills lockfile, and Archify output excluded |
 
-### God nodes (most-connected abstractions)
-
-| Node | Connections | What |
-|------|-------------|------|
-| `classifyError()` | 62 | Unified error classification across all lib/utilities modules |
-| `cn()` | 31 | Class-merge helper used throughout the UI |
-| `retry()` | 30 | DB/Redis resilience wrapper |
-| `tryApiRoute()` | 22 | Request boundary wrapper for API routes |
-| `validateJWTMiddleware()` | 20 | Auth gate for API routes |
-| `Known Issues & Performance Problems` | 17 | Central problems doc reference |
-| `compilerOptions` | 16 | TypeScript config |
-| `UI/UX & Design System Issues` | 16 | Central design-system issues doc |
-| `redisWithExponentialRetry()` | 15 | Redis retry wrapper |
-| `@upstash/redis SDK` | 15 | Cache + queue client |
-
-### Community hubs (auto-discovered, top cohesion)
-
-| Community | Cohesion | Theme |
-|-----------|----------|-------|
-| Convex Migration Helper Config | 1.00 | Migration helper skill config |
-| Proxy Relay Route | 0.70 | `/api/ai-server` relay to FastAPI |
-| API Proxy Route | 0.60 | AI-server proxy verbs |
-| Security & Auth Issues | 0.48 | Auth gaps, CSRF, idempotency scoping |
-| PostHog Analytics Setup | 0.52 | PostHog integration |
-| Clerk Staff Authorization | 0.31 | `requireStaff()` RBAC |
-| Cache Warmup & Hotness Cache | 0.16 | `cache-warmup.ts` + `hotnessCache.ts` |
-| Play Screen & Scenarios | 0.14 | `PlayScreen`, `ScenarioEntry` |
-| Game Detail Page Components | 0.11 | `GameHeader`, `CharacterTabs`, `MapList`, `ItemGrid` |
-| Game Fetch & Auth Hooks | 0.06 | Read path hooks + auth |
-
-Open [`graphify-out/graph.html`](graphify-out/graph.html) in a browser for interactive exploration, or read [`graphify-out/GRAPH_REPORT.md`](graphify-out/GRAPH_REPORT.md) for the full audit.
+The interactive graph is [`graphify-out/graph.html`](graphify-out/graph.html); the generated report is [`graphify-out/GRAPH_REPORT.md`](graphify-out/GRAPH_REPORT.md). Graphify excludes `.agents/`, `.claude/`, `.archify/`, and `skills-lock.json` through [`.graphifyignore`](.graphifyignore).
 
 ---
 
@@ -680,7 +657,7 @@ documentations/
 ├── discussions/                 # Security discussions
 │   └── security/                # CSRF, idempotency, JWT, authorization, rate limiting
 │
-└── issues/                      # 45 documented GitHub issues (#48–#95)
+└── issues/                      # 46 documented GitHub issues (#48–#96)
     ├── README.md                # Full index with dependency graph + status tracker
     └── *.md                     # Individual issues
 ```
@@ -720,6 +697,9 @@ AI_SERVER_URL=http://127.0.0.1:8000
 # App URL (used for internal drain self-calls)
 NEXT_PUBLIC_APP_URL=http://localhost:3000
 
+# On-demand worker pool idle shutdown (default: 20 seconds)
+WORKER_IDLE_TIMEOUT_MS=20000
+
 # Analytics
 NEXT_PUBLIC_POSTHOG_PROJECT_TOKEN=phc_...
 NEXT_PUBLIC_POSTHOG_HOST=https://us.i.posthog.com
@@ -736,7 +716,7 @@ npm run dev          # Start Next.js dev server (Turbopack, hot reload)
 npm run build        # Production build with type-checking
 npm run start        # Run production server
 npm run lint         # ESLint across all source files
-npm test             # Vitest suite (113 tests)
+npm test             # Run the Vitest suite
 
 # Convex (optional, requires separate terminal)
 npx convex dev       # Local Convex deployment with hot reload
@@ -816,9 +796,9 @@ runtime and are **not** in the final image.
 
 | File | What |
 |------|------|
-| [`graphify-out/GRAPH_REPORT.md`](graphify-out/GRAPH_REPORT.md) | Full audit (1,297 nodes, 108 communities) |
+| [`graphify-out/GRAPH_REPORT.md`](graphify-out/GRAPH_REPORT.md) | Current summary (2,980 nodes, 224 communities) |
 | [`graphify-out/graph.html`](graphify-out/graph.html) | Interactive graph in browser |
-| [`graphify-out/graph.json`](graphify-out/graph.json) | Raw graph data (2,238 edges) |
+| [`graphify-out/graph.json`](graphify-out/graph.json) | Raw graph data (4,552 edges) |
 
 ### Authoritative external docs
 
